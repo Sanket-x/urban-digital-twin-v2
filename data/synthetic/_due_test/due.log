@@ -1,0 +1,169 @@
+> Executing step 0
+>> Running router on trips.xml
+>>> Begin time: 2026-10-13 02:18:08.643794
+>>> End time: 2026-10-13 02:18:09.016371
+>>> Duration: 0:00:00.372577
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:09.016371
+>>> End time: 2026-10-13 02:18:11.906300
+>>> Duration: 0:00:02.889929
+<<
+< Step 0 ended (duration: 0:00:03.262506)
+------------------
+
+> Executing step 1
+>> Running router on 000/trips_000.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:11.908547
+>>> End time: 2026-10-13 02:18:12.451678
+>>> Duration: 0:00:00.543131
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:12.451678
+>>> End time: 2026-10-13 02:18:16.193971
+>>> Duration: 0:00:03.742293
+<<
+< Step 1 ended (duration: 0:00:04.285424)
+------------------
+
+> Executing step 2
+>> Running router on 001/trips_001.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:16.195955
+>>> End time: 2026-10-13 02:18:16.741477
+>>> Duration: 0:00:00.545522
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:16.741477
+>>> End time: 2026-10-13 02:18:21.471672
+>>> Duration: 0:00:04.730195
+<<
+< Step 2 ended (duration: 0:00:05.275717)
+------------------
+
+> Executing step 3
+>> Running router on 002/trips_002.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:21.475655
+>>> End time: 2026-10-13 02:18:21.987204
+>>> Duration: 0:00:00.511549
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:21.987204
+>>> End time: 2026-10-13 02:18:28.362633
+>>> Duration: 0:00:06.375429
+<<
+< Step 3 ended (duration: 0:00:06.886978)
+------------------
+
+> Executing step 4
+>> Running router on 003/trips_003.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:28.364579
+>>> End time: 2026-10-13 02:18:28.869385
+>>> Duration: 0:00:00.504806
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:28.869385
+>>> End time: 2026-10-13 02:18:32.235079
+>>> Duration: 0:00:03.365694
+<<
+< Step 4 ended (duration: 0:00:03.870500)
+------------------
+
+> Executing step 5
+>> Running router on 004/trips_004.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:32.239630
+>>> End time: 2026-10-13 02:18:32.781162
+>>> Duration: 0:00:00.541532
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:32.782161
+>>> End time: 2026-10-13 02:18:35.880473
+>>> Duration: 0:00:03.098312
+<<
+< Step 5 ended (duration: 0:00:03.641849)
+------------------
+
+> Executing step 6
+>> Running router on 005/trips_005.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:35.883500
+>>> End time: 2026-10-13 02:18:36.412571
+>>> Duration: 0:00:00.529071
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:36.412571
+>>> End time: 2026-10-13 02:18:40.415810
+>>> Duration: 0:00:04.003239
+<<
+< Step 6 ended (duration: 0:00:04.532310)
+------------------
+
+> Executing step 7
+>> Running router on 006/trips_006.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:40.417766
+>>> End time: 2026-10-13 02:18:41.011846
+>>> Duration: 0:00:00.594080
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:41.011846
+>>> End time: 2026-10-13 02:18:44.547079
+>>> Duration: 0:00:03.535233
+<<
+< Step 7 ended (duration: 0:00:04.129313)
+------------------
+
+> Executing step 8
+>> Running router on 007/trips_007.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:44.548078
+>>> End time: 2026-10-13 02:18:45.059392
+>>> Duration: 0:00:00.511314
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:45.059392
+>>> End time: 2026-10-13 02:18:48.835186
+>>> Duration: 0:00:03.775794
+<<
+< Step 8 ended (duration: 0:00:04.287108)
+------------------
+
+> Executing step 9
+>> Running router on 008/trips_008.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:48.836572
+>>> End time: 2026-10-13 02:18:49.371043
+>>> Duration: 0:00:00.534471
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:49.371043
+>>> End time: 2026-10-13 02:18:55.057607
+>>> Duration: 0:00:05.686564
+<<
+< Step 9 ended (duration: 0:00:06.221035)
+------------------
+
+> Executing step 10
+>> Running router on 009/trips_009.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:55.058768
+>>> End time: 2026-10-13 02:18:55.614399
+>>> Duration: 0:00:00.555631
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:18:55.614399
+>>> End time: 2026-10-13 02:18:59.714578
+>>> Duration: 0:00:04.100179
+<<
+< Step 10 ended (duration: 0:00:04.655810)
+------------------
+
+> Executing step 11
+>> Running router on 010/trips_010.rou.alt.xml.gz
+>>> Begin time: 2026-10-13 02:18:59.717579
+>>> End time: 2026-10-13 02:19:00.225220
+>>> Duration: 0:00:00.507641
+<<
+>> Running simulation
+>>> Begin time: 2026-10-13 02:19:00.225220
+>>> End time: 2026-10-13 02:19:03.691281
+>>> Duration: 0:00:03.466061
+<<
+< Step 11 ended (duration: 0:00:03.973702)
+------------------
+
+dua-iterate ended (duration: 0:00:55.048487)

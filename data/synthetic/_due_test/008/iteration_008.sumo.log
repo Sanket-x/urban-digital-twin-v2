@@ -1,0 +1,20 @@
+Loading net-file from '008/../../../../networks/greater_noida/network.net.xml' ... done (40ms).
+Loading additional-files from '008/../edgedata.add.xml' ... done (2ms).
+Loading route-files incrementally from '008/trips_008.rou.xml.gz'
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+Warning: Teleporting vehicle 'veh938'; waited too long (yield), lane='415522928#1_0', time=2074.00.
+Warning: Vehicle 'veh938' ends teleporting on edge '1383930059#1', time=2074.00.
+Warning: Teleporting vehicle 'veh1388'; waited too long (yield), lane='415522928#1_0', time=2781.00.
+Warning: Vehicle 'veh1388' ends teleporting on edge '1383930059#1', time=2781.00.
+Simulation ended at time: 5400.00.
+Reason: The final simulation step has been reached.
+Performance:
+ Duration: 3.41s
+ Real time factor: 1581.72
+ UPS: 265719.097832
+Vehicles:
+ Inserted: 1907
+ Running: 0
+ Waiting: 0
+ Teleports: 2 (Yield: 2)

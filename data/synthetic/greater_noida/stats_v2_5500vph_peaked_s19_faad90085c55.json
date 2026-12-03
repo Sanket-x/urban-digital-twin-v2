@@ -1,0 +1,1 @@
+{"trips": 5413, "routed": 5413, "dropped": 0, "generation": {"by_type": {"truck": 366, "two_wheeler": 2432, "car": 1914, "auto": 530, "bus": 171}, "event_trips": 0, "odd_even_removed": 0, "bus_shift_cars": 0, "bus_shift_buses": 0, "truck_delayed": 0, "truck_dropped": 0, "total": 5413}}

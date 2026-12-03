@@ -1,0 +1,58 @@
+Loading net-file from '006/../../../../networks/greater_noida/network.net.xml' ... done (35ms).
+Loading additional-files from '006/../edgedata.add.xml' ... done (2ms).
+Loading route-files incrementally from '006/trips_006.rou.xml.gz'
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+Warning: Teleporting vehicle 'veh938'; waited too long (yield), lane='415522928#1_0', time=2074.00.
+Warning: Vehicle 'veh938' ends teleporting on edge '1383930059#1', time=2074.00.
+Warning: Teleporting vehicle 'veh441'; waited too long (yield), lane='-87176949_0', time=2375.00.
+Warning: Teleporting vehicle 'veh1089'; waited too long (jam), lane='415522928#1_0', time=2380.00.
+Warning: Vehicle 'veh1089' ends teleporting on edge '63575327', time=2383.00.
+Warning: Vehicle 'veh441' ends teleporting on edge '-415522928#1', time=2384.00.
+Warning: Teleporting vehicle 'veh900'; waited too long (jam), lane=':cluster_12813483615_6537514246_1_0', time=2410.00.
+Warning: Vehicle 'veh900' ends teleporting on edge '-87176893', time=2413.00.
+Warning: Teleporting vehicle 'veh480'; waited too long (yield), lane='-87176949_0', time=2916.00.
+Warning: Vehicle 'veh480' ends teleporting on edge '-415522928#1', time=2919.00.
+Warning: Teleporting vehicle 'veh996'; waited too long (yield), lane='87159138#7_0', time=2967.00.
+Warning: Vehicle 'veh996' ends teleporting on edge '-415522928#1', time=2969.00.
+Warning: Teleporting vehicle 'veh1153'; waited too long (jam), lane=':cluster_12813483615_6537514246_4_0', time=2977.00.
+Warning: Vehicle 'veh1153' ends teleporting on edge '-1267002450#0', time=2977.00.
+Warning: Teleporting vehicle 'veh1247'; waited too long (yield), lane='87176930_0', time=3001.00.
+Warning: Vehicle 'veh1247' ends teleporting on edge '87159138#7', time=3015.00.
+Warning: Teleporting vehicle 'veh1245'; waited too long (yield), lane='87159138#6_0', time=3020.00.
+Warning: Teleporting vehicle 'veh1465'; waited too long (yield), lane='415522928#1_0', time=3133.00.
+Warning: Vehicle 'veh1465' ends teleporting on edge '-87176893', time=3135.00.
+Warning: Teleporting vehicle 'veh1494'; waited too long (jam), lane=':784810212_1_0', time=3138.00.
+Warning: Teleporting vehicle 'veh1485'; waited too long (jam), lane='1224011864_0', time=3157.00.
+Warning: Vehicle 'veh1494' ends teleporting on edge '753900886', time=3162.00.
+Warning: Teleporting vehicle 'veh1538'; waited too long (yield), lane='188049690_0', time=3212.00.
+Warning: Teleporting vehicle 'veh1583'; waited too long (yield), lane='63223279_0', time=3234.00.
+Warning: Vehicle 'veh1485' ends teleporting on edge '63575327', time=3261.00.
+Warning: Teleporting vehicle 'veh1107'; waited too long (jam), lane='87159138#7_0', time=3271.00.
+Warning: Vehicle 'veh1245' ends teleporting on edge '87159138#7', time=3271.00.
+Warning: Vehicle 'veh1107' ends teleporting on edge '-87176893', time=3274.00.
+Warning: Teleporting vehicle 'veh570'; waited too long (yield), lane='1383930058_0', time=3282.00.
+Warning: Teleporting vehicle 'veh798'; waited too long (yield), lane='-87176949_0', time=3283.00.
+Warning: Vehicle 'veh570' ends teleporting on edge '-415522928#1', time=3284.00.
+Warning: Vehicle 'veh798' ends teleporting on edge '-1267002450#0', time=3285.00.
+Warning: Teleporting vehicle 'veh1407'; waited too long (yield), lane='1267002450#0_0', time=3286.00.
+Warning: Vehicle 'veh1407' ends teleporting on edge '1383930059#0', time=3286.00.
+Warning: Vehicle 'veh1583' ends teleporting on edge '1392918733#1', time=3305.00.
+Warning: Teleporting vehicle 'veh1403'; waited too long (yield), lane='87159138#6_0', time=3325.00.
+Warning: Vehicle 'veh1538' ends teleporting on edge '-87159138#6', time=3391.00.
+Warning: Vehicle 'veh1403' ends teleporting on edge '87159138#7', time=3420.00.
+Warning: Teleporting vehicle 'veh1567'; waited too long (yield), lane='188049690_0', time=3516.00.
+Warning: Vehicle 'veh1567' ends teleporting on edge '1392918733#1', time=3550.00.
+Warning: Teleporting vehicle 'veh1589'; waited too long (yield), lane='188049690_0', time=3821.00.
+Warning: Vehicle 'veh1589' ends teleporting on edge '1392918733#1', time=3868.00.
+Simulation ended at time: 5400.00.
+Reason: The final simulation step has been reached.
+Performance:
+ Duration: 3.69s
+ Real time factor: 1465.4
+ UPS: 300471.370421
+Vehicles:
+ Inserted: 1907
+ Running: 0
+ Waiting: 0
+ Teleports: 21 (Jam: 6, Yield: 15)

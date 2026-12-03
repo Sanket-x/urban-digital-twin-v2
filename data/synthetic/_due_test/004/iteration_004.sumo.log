@@ -1,0 +1,30 @@
+Loading net-file from '004/../../../../networks/greater_noida/network.net.xml' ... done (38ms).
+Loading additional-files from '004/../edgedata.add.xml' ... done (1ms).
+Loading route-files incrementally from '004/trips_004.rou.xml.gz'
+Loading done.
+Simulation version 1.27.1 started with time: 0.00.
+Warning: Teleporting vehicle 'veh405'; waited too long (jam), lane='415522928#1_0', time=1211.00.
+Warning: Vehicle 'veh405' ends teleporting on edge '-1267002450#0', time=1214.00.
+Warning: Teleporting vehicle 'veh938'; waited too long (yield), lane='415522928#1_0', time=2076.00.
+Warning: Vehicle 'veh938' ends teleporting on edge '1383930059#1', time=2076.00.
+Warning: Teleporting vehicle 'veh461'; waited too long (yield), lane='-87176949_0', time=2376.00.
+Warning: Teleporting vehicle 'veh1089'; waited too long (jam), lane='415522928#1_0', time=2380.00.
+Warning: Vehicle 'veh1089' ends teleporting on edge '63575327', time=2383.00.
+Warning: Vehicle 'veh461' ends teleporting on edge '-415522928#1', time=2385.00.
+Warning: Teleporting vehicle 'veh900'; waited too long (jam), lane=':cluster_12813483615_6537514246_1_0', time=2421.00.
+Warning: Vehicle 'veh900' ends teleporting on edge '-87176893', time=2424.00.
+Warning: Teleporting vehicle 'veh1153'; waited too long (yield), lane='415522928#1_0', time=2685.00.
+Warning: Vehicle 'veh1153' ends teleporting on edge '1383930059#1', time=2685.00.
+Warning: Teleporting vehicle 'veh1388'; waited too long (yield), lane='415522928#1_0', time=2991.00.
+Warning: Vehicle 'veh1388' ends teleporting on edge '1383930059#1', time=2991.00.
+Simulation ended at time: 5400.00.
+Reason: The final simulation step has been reached.
+Performance:
+ Duration: 3.06s
+ Real time factor: 1767.59
+ UPS: 339745.662848
+Vehicles:
+ Inserted: 1907
+ Running: 2
+ Waiting: 0
+ Teleports: 7 (Jam: 3, Yield: 4)
