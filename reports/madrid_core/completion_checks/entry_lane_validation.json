@@ -1,0 +1,89 @@
+{
+  "change": "Use allowed instead of free departure lane on entries identified from seed 1 insertion logs.",
+  "entry_edges": [
+    "1002417847",
+    "1146841668",
+    "309138890",
+    "371751534",
+    "4297258",
+    "4297462",
+    "4828462"
+  ],
+  "vehicles_with_changed_departure_lane_policy": 17025,
+  "required_roads_under_geh5_each_seed": 29,
+  "required_collision_events_each_seed": 0,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "fresh_spatial_validation": false,
+  "inputs": {
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/actuated.add.xml": "0696726de444ddb5402003b722b9f18507e48ddbb523ee48e6600724f0fe4314",
+    "reports/madrid_core/completion_checks/movement_passages.json": "31cb29b4c7063e1032829e27b6a82cf0f47a8bea0d617235628456368ad5b2aa",
+    "experiments/madrid/completion_entry_lanes/allowed_at_queued_entries.rou.xml": "8febd0be3ac3cfff96beb8b47c5919a6fb2b864453e078e4cc7cc34d804fc8be",
+    "scripts/madrid_entry_lane_validation.py": "f4e173df3275d154affe7cc7fda54362675a0df24166f56f8d895d46edfbbbdf"
+  },
+  "comparisons": [
+    {
+      "seed": 1,
+      "frozen": {
+        "roads_under_geh5": 14,
+        "roads": 33,
+        "validation_mae_vph": 302.80492424242425,
+        "not_inserted": 4834,
+        "teleports": 134,
+        "collision_events": 0
+      },
+      "changed": {
+        "roads_under_geh5": 13,
+        "roads": 33,
+        "validation_mae_vph": 310.4791666666667,
+        "not_inserted": 5021,
+        "teleports": 541,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 2,
+      "frozen": {
+        "roads_under_geh5": 14,
+        "roads": 33,
+        "validation_mae_vph": 304.65340909090907,
+        "not_inserted": 5439,
+        "teleports": 139,
+        "collision_events": 0
+      },
+      "changed": {
+        "roads_under_geh5": 17,
+        "roads": 33,
+        "validation_mae_vph": 270.2291666666667,
+        "not_inserted": 3533,
+        "teleports": 134,
+        "collision_events": 0
+      }
+    },
+    {
+      "seed": 3,
+      "frozen": {
+        "roads_under_geh5": 14,
+        "roads": 33,
+        "validation_mae_vph": 306.2291666666667,
+        "not_inserted": 4797,
+        "teleports": 125,
+        "collision_events": 0
+      },
+      "changed": {
+        "roads_under_geh5": 15,
+        "roads": 33,
+        "validation_mae_vph": 284.62310606060606,
+        "not_inserted": 4337,
+        "teleports": 226,
+        "collision_events": 0
+      }
+    }
+  ],
+  "passes_gate": false
+}

@@ -1,0 +1,57 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.streamlit/secrets.toml
+
+# Large raw download (re-creatable with `python cli.py build-network --download`;
+# the clipped extract actually used is committed in data/processed/)
+data/raw/*.osm
+data/raw/*_microsoft_buildings.geojsonl
+data/raw/*_microsoft_buildings.geojsonl.tmp
+
+# Generated synthetic demand (re-created deterministically from seeds)
+data/synthetic/
+
+# Simulation outputs, registry and trained models (re-created by `python cli.py experiment all`)
+experiments/runs/
+experiments/registry.sqlite
+experiments/models/
+experiments/log_*.txt
+
+# Temporary signal-plan candidates written during optimisation
+networks/*/signal_plans/_cand_*
+networks/_*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Web frontend (install with npm install; build with npm run build)
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Local AI-assistant / editor tooling
+.claude/
+site/
+
+# Internal academic preparation material (kept locally, not published)
+docs/TEACHER_BRIEFING.md
+docs/VIVA_QA.md
+docs/CONTRIBUTIONS_TEMPLATE.md
+docs/PRESENTATION_OUTLINE.md
+docs/Teacher_Presentation_AI_Digital_Twin.docx
+docs/TODO_ROADMAP.md
+
+# Madrid open data downloads (re-downloadable; CC BY 4.0, Ayuntamiento de Madrid)
+data/raw/madrid/
+# Madrid processed counts (re-created from data/raw/madrid)
+data/processed/madrid_*.parquet
+# Madrid calibration working files (re-created by the calibration experiment)
+experiments/madrid/

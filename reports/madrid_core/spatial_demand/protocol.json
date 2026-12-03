@@ -1,0 +1,20 @@
+{
+  "selection": "Maximum 5-fold calibration-road GEH pass share; tie by calibration-fold MAE",
+  "candidates": [
+    "ridge_10",
+    "ridge_100",
+    "forest",
+    "extra_trees"
+  ],
+  "fold_seed": 7,
+  "prior": "Unfitted EDM2018 survey route pool",
+  "reference_features": "Only reference training road labels; row itself excluded; no held-out labels",
+  "status": "Demand estimation only; simulated held-out validation remains required",
+  "inputs": {
+    "experiments/madrid/milestones/m1_2026-11-03/network/network.net.xml": "f875d88215fc4e68517576f036b83ccaec21a0490959970168672c3b405b3178",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "scripts/madrid_spatial_demand.py": "71a5f76b40bf1576754498cd15f5c0149cc1a5ab4b1cdb3bb094c08b20181573"
+  }
+}

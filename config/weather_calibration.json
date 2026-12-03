@@ -1,0 +1,31 @@
+{
+  "generated_utc": "2026-10-13T18:13:45+00:00",
+  "method": "queue-discharge headways (positions 4-14) at a fixed-time signal, 1 s steps, seeds [1, 2, 3]; legacy car type",
+  "clear_saturation_flow_veh_h": 1864.4,
+  "presets": {
+    "light_rain": {
+      "tau_multiplier": 1.0,
+      "speed_reduction": 0.03,
+      "capacity_reduction_target": 0.02,
+      "capacity_reduction_achieved": 0.0208,
+      "capacity_reduction_mixed_car_type": 0.0147,
+      "source": "speed: Hranac et al. (2006), FHWA, light rain -2 to -3.6 %; capacity: HCM 2010 Exh. 10-15, rain <= 0.10 in/h, average -2.01 %"
+    },
+    "heavy_rain": {
+      "tau_multiplier": 1.2747,
+      "speed_reduction": 0.06,
+      "capacity_reduction_target": 0.14,
+      "capacity_reduction_achieved": 0.1422,
+      "capacity_reduction_mixed_car_type": 0.1447,
+      "source": "speed: SHRP 2-L08 factor 0.94 at 55 mi/h (heavy rain > 0.25 in/h); capacity: HCM 2010 Exh. 10-15, rain > 0.25 in/h, average -14.13 %"
+    },
+    "fog": {
+      "tau_multiplier": 1.1926,
+      "speed_reduction": 0.05,
+      "capacity_reduction_target": 0.105,
+      "capacity_reduction_achieved": 0.1077,
+      "capacity_reduction_mixed_car_type": 0.1092,
+      "source": "speed: SHRP 2-L08 factor 0.95 at 55 mi/h (visibility < 0.25 mi); capacity: HCM 2010 Exh. 10-15, visibility < 0.25 mi, -10.49 %"
+    }
+  }
+}

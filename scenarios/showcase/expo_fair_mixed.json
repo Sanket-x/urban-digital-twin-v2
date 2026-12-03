@@ -1,0 +1,36 @@
+{
+  "network_id": "greater_noida",
+  "seed": 1,
+  "demand_level": null,
+  "signal_plan": "default",
+  "response": {
+    "name": "none",
+    "compliance": 1.0,
+    "period": 120,
+    "min_gain": 0.1,
+    "split": []
+  },
+  "extra_incidents": [],
+  "events": [
+    {
+      "poi": "expo_india_expo_mart",
+      "start": 9000,
+      "end": 12600,
+      "vehicles": 1500,
+      "direction": "to",
+      "mix": "default"
+    }
+  ],
+  "policy": null,
+  "emergency": null,
+  "day_type": "weekday",
+  "incident": null,
+  "name": "Showcase trade fair at India Expo Mart (mixed traffic)",
+  "vehicles_per_hour": 3600,
+  "demand_profile": "diurnal",
+  "demand_duration": 12600,
+  "max_duration": 14400,
+  "clock_start": 7.5,
+  "vehicle_mix": "india_mixed",
+  "weather": "clear"
+}

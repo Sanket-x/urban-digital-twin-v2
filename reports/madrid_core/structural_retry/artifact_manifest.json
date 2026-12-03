@@ -1,0 +1,16 @@
+{
+  "auxiliary_counters.csv": "95a056247ed67f17d482b17db5dbc94be81bd4df76c88add74b3ba165e792f7f",
+  "checks.json": "56c5340d2f170810b7d102b35a7077b731b50c1913518ed916de0ffb8875e688",
+  "crossvalidated_counts.csv": "49d2bff572fcfc6b31061fd47f120cb6be32105ac84888264ac253f4a62ee596",
+  "cv_checkpoint.json": "73c0b4496173cb60919440941f6123391fbfbb7871aa3c45b029bc6b8ef4efef",
+  "estimates.csv": "e69a81d64ac84660d501228ca0767a6511f2a4aa13677c148ff6988e23a7b20b",
+  "evidence.json": "b498d24caf50ca5d11cb0ab0a113e1cc30bfee888b55394f67d48834eef8522b",
+  "fitted_routes.rou.xml": "ba2c43558f540e9ae0d95ba54d5177a8acac0949de2f492810502399e3fe53f1",
+  "heldout_by_seed.csv": "f556cbec10fdad7f869fe3e7735cb2d2fe1ba167694b18537242225994c747c1",
+  "measurement_audit.csv": "6fb8f42c5d9ea45381b0fa99925c61c1518506fff3c3c7ff3efb4ab44a9512b7",
+  "protocol.json": "8d1ddf8156830e27592d3f71ee91e9bed36301884eaadf44f44f45913561cc3f",
+  "RESULTS.md": "14f07dd88dc8f0f5e34483edd17ec17b9e865173265b905f80ef67f2a0d26a53",
+  "selection.json": "3d9b29faa77047825c13ec779e1c3400bf7b02273ccb9ef426e7a8a0de467cd9",
+  "simulation_comparison.csv": "b0312021c071fad36f62c03e03c01561e60e234b561a93ab3af96f62703eca48",
+  "summary.json": "b7cdb16167d32373168eba70015b08ebe80d05ab0e02a9811d5c09ac0fc9049e"
+}

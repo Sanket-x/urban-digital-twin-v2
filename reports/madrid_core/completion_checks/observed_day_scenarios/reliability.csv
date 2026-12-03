@@ -1,0 +1,5 @@
+arm,comparisons,wins,mean_delay_change_veh_h,worst_delay_change_veh_h,largest_unserved_increase,collision_events
+closure_none,4,0,-6.9928437500000005,-1.0543555555555528,184,0
+closure_split_25,4,0,1.8990097222222202,5.330277777777781,-11,0
+signal_actuated,4,4,-132.5463888888889,-14.14239444444444,0,0
+workzone_slowdown,4,0,0.46952847222221816,0.8735611111111439,0,0

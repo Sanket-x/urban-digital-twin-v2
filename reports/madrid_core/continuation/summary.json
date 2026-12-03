@@ -1,0 +1,109 @@
+{
+  "inputs": {
+    "reports/madrid_core/route_validation/evidence.json": "c4d1a9d9156410c7be6699b9c1d6e9bb2e45b49def39cf8bed607c0703c4ff7f",
+    "reports/madrid_core/wide_safety_check/evidence.json": "3a5b780456113cb4ab3898f4fef2f0941f19c3f7aeb5adf0ea2ceaf17eeb2595",
+    "reports/madrid_core/city_junctions/wide/evidence.json": "a6922ef5e5b3820e633730e0e357e1de778e0092e632c299f92a05ad2ec10134",
+    "reports/madrid_core/city_junctions/wide/junction_audit.json": "9291bfa6e73a851d773e87e0c09fbfb0216877615eaee04635ba4827bed76e07",
+    "reports/madrid_core/route_quality_fit/evidence.json": "d4d20ce6eb4ab935afe4da411731ba996df278876fb9237fd11a29fc3941204c",
+    "reports/madrid_core/regional_prior/evidence.json": "da9e4f63590dc65dc984ec3d8bfeed1c8b2dd96b3b699522e3412137698f3182",
+    "reports/madrid_core/regional_local_fit/evidence.json": "af45844e9b4397605b09b32e6150f12f0c8d018057f77a382d8360efc409f2a7",
+    "reports/madrid_core/candidate_validation/route_quality/evidence.json": "270c0fd33b63867730d61e4560b876d57de391d281bfc411bb286bea350cff9e",
+    "reports/madrid_core/candidate_validation/boundary_counters/evidence.json": "f5a9ac00db997f82d5af601b9609ab1defabb36671e929b8f15d94b8639621a1",
+    "scripts/madrid_continuation_report.py": "71fd6f278149630f36b5c5711d7502f701194f989de8757ff596811534ba8d5a",
+    "scripts/madrid_followup_report.py": "cb8dcf811170e31e3bfdd7745c6bbbeae74f58bb48066e454f6af29003e446dd",
+    "reports/madrid_core/validation/core_tests.xml": "5bc2e08a445653144ec06b789c5b363dc00732d4eb89372613a9039106f49a54",
+    "reports/madrid_core/stratified_intervals/registration.json": "0838b2bb7259882bf061fd4548758797b87f1fe69224e3a48c5aaa4b66192a4e",
+    "reports/madrid_core/confirmation_october/registration.json": "cfa66f09716004f053147480d63196c054a1777dd98a36b18de2357c721daae8",
+    "config/madrid_october_confirmation.json": "6d6a6791d83bc21bb21e9a4d4c78f9c33c26980df6ab5f00f13cf0b21126fbef",
+    "scripts/madrid_october_resume.py": "b4604040600a564fb7a306d45ef841d8458a952f5f563fd1cce2bc9644bbbfb2",
+    "reports/madrid_core/october_resume/STATUS.json": "aa267fc71d24216c31ef1292f486079056ff8daa0daebb0618373e75ee2a193e",
+    "reports/madrid_core/stratified_intervals/october_evidence.json": "76bb0f088d7b8d7ba631764b702e186958f85a7d7c12d2fba1005570be396341",
+    "reports/madrid_core/confirmation_october/evidence.json": "4095734b4055ae186f496328434c84dbdfc86340916b5f48d6fe723988cefa4c",
+    "reports/madrid_core/confirmation_october/secondary_diagnostics.json": "75cb9dc409dded4323b575e4d4338565552e09fdcfeb13a9b6d55d1d38d47838",
+    "reports/madrid_core/stratified_intervals/OCTOBER_RESULTS.md": "30d314ae5128e2c5313b548abd999e85a617c30fb36446386384b57778f4f593",
+    "reports/madrid_core/stratified_intervals/OCTOBER_STATUS.json": "c5f2f38d4b77cf4e3d63bb45ba5cbc514de4db335ce59f217de04bc25b0a6a9e",
+    "reports/madrid_core/spatial_push/evidence.json": "d14b1913671a59b807f68e4e67901507d0c98d32b44465657f3d045f8ba78fc7",
+    "reports/madrid_core/structural_retry/summary.json": "b7cdb16167d32373168eba70015b08ebe80d05ab0e02a9811d5c09ac0fc9049e"
+  },
+  "junctions_audited": 8,
+  "signal_associations": 7,
+  "priorities_field_verified": false,
+  "regional_share_selected": 0.0,
+  "cycle_repair_seed_shares": [
+    0.42424242424242425,
+    0.42424242424242425,
+    0.42424242424242425
+  ],
+  "spatial_target_passed": false,
+  "spatial_push_completed": true,
+  "october_confirmation_complete": true,
+  "october_original_checks_passed": true,
+  "october_day_night_checks_passed": true,
+  "october_all_tasks_and_periods_have_31_days": true,
+  "application_files_unchanged": true,
+  "checks": {
+    "passed": 169,
+    "skipped": 5,
+    "failed": 0
+  },
+  "app_model_replaced": false,
+  "latest_structural_retry": {
+    "inputs": {
+      "reports/madrid_core/structural_retry/evidence.json": "b498d24caf50ca5d11cb0ab0a113e1cc30bfee888b55394f67d48834eef8522b",
+      "reports/madrid_core/movement_fit/evidence.json": "0fbba03da3e726879581532ef154f5b0536c141825bdb3b56e652546796f00e0",
+      "reports/madrid_core/candidate_validation/movement_counts/evidence.json": "e545a5975307e4be119244bcf5603063163a7890cb975da1ca9ef76ec6dd8bda",
+      "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/geh_by_edge.csv": "2b7c9a2e1ad3748c44c9dd2058f8addebee03e088767eda0aa27bd7d166956d7",
+      "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/geh_by_edge.csv": "010365a78b598110f1131dc7afe83d16d65376ed4417d853461b7587f12d261c",
+      "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/geh_by_edge.csv": "5ca0cdc4ab85d72bdaf8890b1244ae5a408fa1fa699a51f4e7cf18eeb34a09b6",
+      "reports/madrid_core/structural_retry/checks.json": "56c5340d2f170810b7d102b35a7077b731b50c1913518ed916de0ffb8875e688",
+      "reports/madrid_core/continuation/resume_baseline.json": "97edc38b2afcceff96097295bfe6bc6ac54c90f5316d25039567626ebf2b17d4",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+      "scripts/madrid_structural_retry_report.py": "bf92bee6b1fcd44da2aa686bef74b6d84e9b8b9306b2583ca6703764cdd76c76"
+    },
+    "spatial_target_passed": false,
+    "required_passing_roads": 29,
+    "unchanged_heldout_roads": 33,
+    "grouping_selected": "independent",
+    "movement_selected": "named_turns_unqualified_total",
+    "runs": [
+      {
+        "seed": 1,
+        "calibration_pass": 0.6641221374045801,
+        "heldout_pass": 0.42424242424242425,
+        "passing_roads": 14,
+        "collisions": 0,
+        "teleports": 134,
+        "not_inserted": 4834,
+        "waiting_veh_h": 556.7621916666667
+      },
+      {
+        "seed": 2,
+        "calibration_pass": 0.6793893129770993,
+        "heldout_pass": 0.42424242424242425,
+        "passing_roads": 14,
+        "collisions": 0,
+        "teleports": 139,
+        "not_inserted": 5439,
+        "waiting_veh_h": 653.1446416666668
+      },
+      {
+        "seed": 3,
+        "calibration_pass": 0.6564885496183206,
+        "heldout_pass": 0.42424242424242425,
+        "passing_roads": 14,
+        "collisions": 0,
+        "teleports": 125,
+        "not_inserted": 4797,
+        "waiting_veh_h": 603.2586083333334
+      }
+    ],
+    "checks": {
+      "passed": 177,
+      "skipped": 5,
+      "failed": 0
+    },
+    "application_files_unchanged": true,
+    "protected_files_checked": 117,
+    "app_model_replaced": false
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "temporary_weight": 0.0,
+    "cv_geh_lt5_share": 0.3816793893129771,
+    "cv_mae_vph": 281.10537053760635,
+    "optimizer_failures": []
+  },
+  {
+    "temporary_weight": 0.1,
+    "cv_geh_lt5_share": 0.3816793893129771,
+    "cv_mae_vph": 280.87980700048575,
+    "optimizer_failures": []
+  },
+  {
+    "temporary_weight": 1.0,
+    "cv_geh_lt5_share": 0.3816793893129771,
+    "cv_mae_vph": 279.79546360309735,
+    "optimizer_failures": []
+  },
+  {
+    "temporary_weight": 10.0,
+    "cv_geh_lt5_share": 0.37404580152671757,
+    "cv_mae_vph": 276.4600686915503,
+    "optimizer_failures": []
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "network_id": "greater_noida",
+  "seed": 1,
+  "demand_level": null,
+  "signal_plan": "default",
+  "response": {
+    "name": "none",
+    "compliance": 1.0,
+    "period": 120,
+    "min_gain": 0.1,
+    "split": []
+  },
+  "extra_incidents": [
+    {
+      "edges": [
+        "652138105"
+      ],
+      "start": 2700,
+      "end": 9000,
+      "kind": "slowdown",
+      "lanes": 0,
+      "speed": 2.78,
+      "tls": []
+    }
+  ],
+  "events": [],
+  "policy": null,
+  "emergency": null,
+  "day_type": "weekday",
+  "incident": {
+    "edges": [
+      "63223299#0"
+    ],
+    "start": 3600,
+    "end": 7200,
+    "kind": "lane_closure",
+    "lanes": 1,
+    "speed": 2.78,
+    "tls": []
+  },
+  "name": "Showcase monsoon evening (mixed traffic)",
+  "vehicles_per_hour": 3600,
+  "demand_profile": "diurnal",
+  "demand_duration": 12600,
+  "max_duration": 14400,
+  "clock_start": 16.5,
+  "vehicle_mix": "india_mixed",
+  "weather": "heavy_rain"
+}

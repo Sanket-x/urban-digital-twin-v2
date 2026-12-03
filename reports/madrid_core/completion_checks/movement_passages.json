@@ -1,0 +1,242 @@
+{
+  "frozen_hourly_edge_flows_reproduced": true,
+  "seed": 1,
+  "rows": [
+    {
+      "detector": 5592,
+      "movement": [
+        "-282463898#0",
+        "-67497997#2"
+      ],
+      "possible_lane_connections": [
+        [
+          {
+            "from_lane": "-282463898#0_1",
+            "to_lane": "-67497997#2_0",
+            "direction": "s"
+          }
+        ]
+      ],
+      "measured_vph": 587.25,
+      "simulated_vph": 430,
+      "split": "calibration"
+    },
+    {
+      "detector": 11350,
+      "movement": [
+        "-282463898#0",
+        "11497851#0"
+      ],
+      "possible_lane_connections": [
+        [
+          {
+            "from_lane": "-282463898#0_0",
+            "to_lane": "11497851#0_0",
+            "direction": "r"
+          }
+        ]
+      ],
+      "measured_vph": 475.625,
+      "simulated_vph": 320,
+      "split": "calibration"
+    },
+    {
+      "detector": 4626,
+      "movement": [
+        "255327663#5",
+        "14585940#1"
+      ],
+      "possible_lane_connections": [
+        [
+          {
+            "from_lane": "255327663#5_0",
+            "to_lane": "14585940#1_0",
+            "direction": "l"
+          }
+        ]
+      ],
+      "measured_vph": 122.625,
+      "simulated_vph": 94,
+      "split": "calibration"
+    },
+    {
+      "detector": 5545,
+      "movement": [
+        "44334522#1",
+        "241927854#1",
+        "-419117853#1"
+      ],
+      "possible_lane_connections": [
+        [
+          {
+            "from_lane": "44334522#1_0",
+            "to_lane": "241927854#1_0",
+            "direction": "s"
+          },
+          {
+            "from_lane": "44334522#1_1",
+            "to_lane": "241927854#1_1",
+            "direction": "s"
+          },
+          {
+            "from_lane": "44334522#1_2",
+            "to_lane": "241927854#1_2",
+            "direction": "s"
+          },
+          {
+            "from_lane": "44334522#1_3",
+            "to_lane": "241927854#1_3",
+            "direction": "s"
+          }
+        ],
+        [
+          {
+            "from_lane": "241927854#1_3",
+            "to_lane": "-419117853#1_1",
+            "direction": "l"
+          }
+        ]
+      ],
+      "measured_vph": 401.75,
+      "simulated_vph": 48,
+      "split": "calibration"
+    },
+    {
+      "detector": 11352,
+      "movement": [
+        "355507708#1",
+        "355524172#0",
+        "44298326"
+      ],
+      "possible_lane_connections": [
+        [
+          {
+            "from_lane": "355507708#1_0",
+            "to_lane": "355524172#0_0",
+            "direction": "s"
+          },
+          {
+            "from_lane": "355507708#1_1",
+            "to_lane": "355524172#0_1",
+            "direction": "s"
+          },
+          {
+            "from_lane": "355507708#1_2",
+            "to_lane": "355524172#0_2",
+            "direction": "s"
+          }
+        ],
+        [
+          {
+            "from_lane": "355524172#0_1",
+            "to_lane": "44298326_0",
+            "direction": "l"
+          },
+          {
+            "from_lane": "355524172#0_2",
+            "to_lane": "44298326_1",
+            "direction": "l"
+          }
+        ]
+      ],
+      "measured_vph": 340.125,
+      "simulated_vph": 334,
+      "split": "held-out diagnosis"
+    },
+    {
+      "detector": 5575,
+      "edge": "44334522#1",
+      "measured_vph": 940.5,
+      "simulated_total_edge_entries_vph": 265.0,
+      "split": "calibration",
+      "interpretation": "Unqualified counter. Whole-edge equivalence remains unverified."
+    },
+    {
+      "detector": 3912,
+      "edge": "355507708#1",
+      "measured_vph": 1298.5,
+      "simulated_total_edge_entries_vph": 1481.0,
+      "split": "held-out diagnosis",
+      "interpretation": "Unqualified counter. Whole-edge equivalence remains unverified."
+    }
+  ],
+  "entry_audit": {
+    "scheduled": 54581,
+    "not_seen_in_vehicle_output": 4834,
+    "missed_by_entry": [
+      {
+        "edge": "1002417847",
+        "name": "Avenida de Alberto Alcocer",
+        "lanes": 4,
+        "scheduled": 2246,
+        "never_inserted": 1220
+      },
+      {
+        "edge": "4828462",
+        "name": "Avenida de la Gran V\u00eda de Hortaleza",
+        "lanes": 2,
+        "scheduled": 2429,
+        "never_inserted": 1096
+      },
+      {
+        "edge": "1146841668",
+        "name": "Calle del Pr\u00edncipe de Vergara",
+        "lanes": 4,
+        "scheduled": 1873,
+        "never_inserted": 715
+      },
+      {
+        "edge": "4297258",
+        "name": "",
+        "lanes": 1,
+        "scheduled": 1170,
+        "never_inserted": 501
+      },
+      {
+        "edge": "4297462",
+        "name": "",
+        "lanes": 1,
+        "scheduled": 3423,
+        "never_inserted": 483
+      },
+      {
+        "edge": "309138890",
+        "name": "Avenida de la Paz",
+        "lanes": 3,
+        "scheduled": 4246,
+        "never_inserted": 482
+      },
+      {
+        "edge": "371751534",
+        "name": "",
+        "lanes": 1,
+        "scheduled": 1638,
+        "never_inserted": 337
+      }
+    ]
+  },
+  "clock": "Approach exit in 08:00\u201309:00, with a recorded final turn. Exact historical detector position on lane unknown.",
+  "physical_lane_coverage_verified": false,
+  "used_to_fit_or_rank_candidate": false,
+  "generation_inputs": {
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/vtype.add.xml": "76178523e980c0f5b8775574bd379d99db4b6c01df6e8846045e9974d9b96359",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/edgedata.add.xml": "8dd943cec17b3e6e9a88dcf2db5e86ca2247229ea6c153e528e2244c975e38be",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/actuated.add.xml": "0696726de444ddb5402003b722b9f18507e48ddbb523ee48e6600724f0fe4314",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/command.json": "f80875e22f557dc5f053affed9ba8233dc486710ff8b459bef7287467a48965b",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/sim_edgedata.xml": "f7f61388c770820c8288fe4e22cbb46c6752763e07bb19c628e2bb19f5eb3a70",
+    "scripts/madrid_movement_passages.py": "276c34ba9d1b93b4a73f396dba691a7aa85c3cf1b68c945ccbef4e9431787acd"
+  },
+  "inputs": {
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/vtype.add.xml": "76178523e980c0f5b8775574bd379d99db4b6c01df6e8846045e9974d9b96359",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/edgedata.add.xml": "8dd943cec17b3e6e9a88dcf2db5e86ca2247229ea6c153e528e2244c975e38be",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/actuated.add.xml": "0696726de444ddb5402003b722b9f18507e48ddbb523ee48e6600724f0fe4314",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/command.json": "f80875e22f557dc5f053affed9ba8233dc486710ff8b459bef7287467a48965b",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/sim_edgedata.xml": "f7f61388c770820c8288fe4e22cbb46c6752763e07bb19c628e2bb19f5eb3a70",
+    "scripts/madrid_movement_passages.py": "3316eb2c7c6b3e11962f700586546fbecc3c43311d8e8954445b423338e13de8",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb"
+  }
+}

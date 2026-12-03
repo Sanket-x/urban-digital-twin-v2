@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "scripts/madrid_wide_safety_check.py": "426797f9d5423ee24a9636031bf201e954e1cc59b163c0963717d978d95993b7",
+    "reports/madrid_core/wide_route_validation/evidence.json": "29cc2d0dbe0af1aed4b118ba05749f7cce7ee538d31845ccc24bec86f36601ca",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+    "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235"
+  },
+  "trials": [
+    [
+      "tau12",
+      {
+        "tau": 1.2,
+        "sigma": 0
+      }
+    ],
+    [
+      "tau15",
+      {
+        "tau": 1.5,
+        "sigma": 0
+      }
+    ],
+    [
+      "tau12_sigma03",
+      {
+        "tau": 1.2,
+        "sigma": 0.3
+      }
+    ]
+  ],
+  "selection": "Zero collisions, then calibration-road GEH share and MAE",
+  "heldout_labels_used_for_selection": false,
+  "repeat_seeds": [
+    2,
+    3
+  ],
+  "all_other_settings_fixed": {
+    "tau": 1.0,
+    "minGap": 2.21,
+    "sigma": 0,
+    "accel": 3.2,
+    "lcStrategic": 5,
+    "lcCooperative": 1,
+    "lcAssertive": 1.0,
+    "lcSpeedGain": 1,
+    "jmTimegapMinor": 1.0,
+    "impatience": 0
+  },
+  "app_model_replaced": false
+}

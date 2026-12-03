@@ -1,0 +1,53 @@
+{
+  "selection": "5-fold CV on the 131 calibration roads only; maximum GEH pass share then minimum MAE",
+  "candidates": [
+    [
+      0.01,
+      0.1
+    ],
+    [
+      0.01,
+      10.0
+    ],
+    [
+      0.01,
+      1000.0
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.1,
+      10.0
+    ],
+    [
+      0.1,
+      1000.0
+    ],
+    [
+      1.0,
+      0.1
+    ],
+    [
+      1.0,
+      10.0
+    ],
+    [
+      1.0,
+      1000.0
+    ]
+  ],
+  "fold_seed": 7,
+  "holdout_roads": 33,
+  "inference_only": true,
+  "app_model_replaced": false,
+  "inputs": {
+    "experiments/madrid/milestones/m1_2026-11-03/network/network.net.xml": "f875d88215fc4e68517576f036b83ccaec21a0490959970168672c3b405b3178",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "scripts/madrid_flow_reconstruction.py": "65ad6f8a72ca59390526d5f690a03b0d24e9b0b0b0029fc8f5826a57da907cbc",
+    "src/experiments/flow_reconstruction.py": "67e44b01934ae7b4233071e9fb0c6a5b70cfda466301be44e5f0e196d18f0b43"
+  }
+}

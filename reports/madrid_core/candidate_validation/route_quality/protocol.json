@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "scripts/madrid_candidate_validate.py": "eaf794ad0821920cdf50441ea5c2e52399185d288d1d5eb271302b17183f8f4f",
+    "reports/madrid_core/route_quality_fit/evidence.json": "d4d20ce6eb4ab935afe4da411731ba996df278876fb9237fd11a29fc3941204c",
+    "reports/madrid_core/route_quality_fit/fitted_routes.rou.xml": "2bed7390e74be38e86b5fecee5900f30e0e81c706718239c08e87a99d9c7d162",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/fitted_0700_0800.rou.xml": "f9e186b56031a0445444a2ae991667986ee670c50f6f6f74f753807fdc8e4f0e",
+    "experiments/madrid/candidate_validation_2026-11-16/route_quality/vehicles.rou.xml": "d1950c7e2ee0b5b3b9def054f4fcc19933a9124c9d7d9555266cb358da7d8e06",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+    "experiments/madrid/candidate_validation_2026-11-16/route_quality/actuated.add.xml": "d5b7424f99b3f7dc186b44baa5b584ec0fadfb47d51f312d68a22b3f9defe99d"
+  },
+  "candidate": "route_quality",
+  "vehicles": 53337,
+  "selection": "Zero collision events, then calibration-road GEH share and MAE",
+  "heldout_counts_fit_or_select": false,
+  "params": {
+    "tau": 1.2,
+    "minGap": 2.21,
+    "sigma": 0.3,
+    "accel": 3.2,
+    "lcStrategic": 5,
+    "lcCooperative": 1,
+    "lcAssertive": 1.0,
+    "lcSpeedGain": 1,
+    "jmTimegapMinor": 1.0,
+    "impatience": 0
+  },
+  "step_seconds": 0.5,
+  "warmup_minutes": 60,
+  "teleport_timeout_seconds": 300,
+  "merge_priority_status": "Geometry hypothesis remains unverified; source-backed signal alternatives tested separately",
+  "seed_checks": [
+    2,
+    3
+  ],
+  "app_model_replaced": false
+}

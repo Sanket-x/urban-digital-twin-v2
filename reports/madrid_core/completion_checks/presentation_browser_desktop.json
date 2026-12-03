@@ -1,0 +1,76 @@
+{
+  "browser": "157.0.8103.79",
+  "checks": {
+    "city-switch": {
+      "passed": true,
+      "evidence": "Switched cities in both directions and opened the Madrid validation results"
+    },
+    "measured-traffic": {
+      "passed": true,
+      "evidence": "Changed day and measurement, played, paused and sought in the observed record"
+    },
+    "live-replay": {
+      "passed": true,
+      "evidence": {
+        "run": "madrid_core-6648f1977f75",
+        "replay": "Seek, restart, congestion layer and panel toggle"
+      }
+    },
+    "incident": {
+      "passed": true,
+      "evidence": {
+        "job": "done",
+        "rankings": 7
+      }
+    },
+    "traffic-day": {
+      "passed": true,
+      "evidence": "Recorded 24-hour replay, pause, timeline and restart"
+    },
+    "detour": {
+      "passed": true,
+      "evidence": {
+        "job": "done",
+        "rankings": 10
+      }
+    },
+    "compare": {
+      "passed": true,
+      "evidence": "Swapped scenarios and reloaded the comparison metrics"
+    },
+    "commute": {
+      "passed": true,
+      "evidence": {
+        "rows": 98,
+        "route_segments": 28
+      }
+    },
+    "ai-tabs": {
+      "passed": true,
+      "evidence": "Opened all four research tabs"
+    },
+    "what-if": {
+      "passed": true,
+      "evidence": {
+        "status": "ok",
+        "run": "madrid_core-f08a9e79664f"
+      }
+    },
+    "experiments-csv": {
+      "passed": true,
+      "evidence": "The filtered CSV contains the selected run"
+    },
+    "platform-geh": {
+      "passed": true,
+      "evidence": "Uploaded counts, displayed GEH and rejected a malformed interval"
+    },
+    "print-report": {
+      "passed": true,
+      "evidence": "Report generated, print command invoked and PDF rendered"
+    },
+    "guided-tour": {
+      "passed": true,
+      "evidence": "Next, previous, pause and play"
+    }
+  }
+}

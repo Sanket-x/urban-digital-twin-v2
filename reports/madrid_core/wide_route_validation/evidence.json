@@ -1,0 +1,235 @@
+{
+  "protocol": {
+    "inputs": {
+      "scripts/madrid_wide_route_validate.py": "db0d391ffe2a108fc3b520ee24ffd6c00dff4c34a688fa1dfc2712aa9c1df7f2",
+      "reports/madrid_core/wide_route_fit/fitted_routes.rou.xml": "a92a80258c10bd1aff2e80cd578ad67d3cf297d608bd276df2afd95a2a58ea9d",
+      "reports/madrid_core/wide_route_fit/evidence.json": "d1b453ac14a2d33315e323281eeb695ffa91943d1612f1fe5032c27e4aec347a",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+      "experiments/madrid/milestones/m1_2026-11-03/demand/fitted_0700_0800.rou.xml": "f9e186b56031a0445444a2ae991667986ee670c50f6f6f74f753807fdc8e4f0e",
+      "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+      "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+      "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+      "experiments/madrid/wide_route_validation_2026-11-16/actuated.add.xml": "eba8d2592eec59b8074c83ffb88747cdee8a5ab24d69a2d0d022b7a3db0b6d58"
+    },
+    "selection": "Zero collision events, then calibration GEH share, then calibration MAE",
+    "heldout_counts_used_for_selection": false,
+    "vehicles": 53016,
+    "step_seconds": 0.5,
+    "warmup_minutes": 60,
+    "teleport_timeout_seconds": 300,
+    "seed_checks": [
+      2,
+      3
+    ],
+    "topology_status": "Eight zipper merges are a geometry hypothesis requiring field-rule verification",
+    "app_model_replaced": false
+  },
+  "candidates": [
+    {
+      "run": "original",
+      "seed": 1,
+      "parameters": {
+        "tau": 1.0,
+        "minGap": 2.21,
+        "sigma": 0,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 154.625,
+      "collision_events": 0,
+      "teleports": 112,
+      "teleport_reasons": {
+        "total": "112",
+        "jam": "18",
+        "yield": "17",
+        "wrongLane": "77"
+      },
+      "not_inserted": 3116,
+      "still_running": 838,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 406.58777222222227,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.7633587786259542,
+          "mae_vph": 129.31917938931298
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.48484848484848486,
+          "mae_vph": 271.4412878787879
+        }
+      }
+    },
+    {
+      "run": "retimed",
+      "seed": 1,
+      "parameters": {
+        "tau": 1.0,
+        "minGap": 2.21,
+        "sigma": 0,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/wide_route_validation_2026-11-16/actuated.add.xml": "eba8d2592eec59b8074c83ffb88747cdee8a5ab24d69a2d0d022b7a3db0b6d58",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 154.625,
+      "collision_events": 0,
+      "teleports": 108,
+      "teleport_reasons": {
+        "total": "108",
+        "jam": "12",
+        "yield": "15",
+        "wrongLane": "81"
+      },
+      "not_inserted": 3113,
+      "still_running": 808,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 397.9130666666667,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.7557251908396947,
+          "mae_vph": 129.30391221374046
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.48484848484848486,
+          "mae_vph": 271.47159090909093
+        }
+      }
+    }
+  ],
+  "selected": "original",
+  "seed_checks": [
+    {
+      "run": "original_seed3",
+      "seed": 3,
+      "parameters": {
+        "tau": 1.0,
+        "minGap": 2.21,
+        "sigma": 0,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 149.92200000000048,
+      "collision_events": 1,
+      "teleports": 114,
+      "teleport_reasons": {
+        "total": "114",
+        "jam": "17",
+        "yield": "16",
+        "wrongLane": "81"
+      },
+      "not_inserted": 3004,
+      "still_running": 728,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 371.89039722222213,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.7633587786259542,
+          "mae_vph": 125.2256679389313
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.48484848484848486,
+          "mae_vph": 270.2291666666667
+        }
+      }
+    },
+    {
+      "run": "original_seed2",
+      "seed": 2,
+      "parameters": {
+        "tau": 1.0,
+        "minGap": 2.21,
+        "sigma": 0,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 168.67200000000048,
+      "collision_events": 0,
+      "teleports": 357,
+      "teleport_reasons": {
+        "total": "357",
+        "jam": "134",
+        "yield": "132",
+        "wrongLane": "91"
+      },
+      "not_inserted": 3060,
+      "still_running": 1359,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 603.4054666666666,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.6412213740458015,
+          "mae_vph": 152.23902671755727
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.48484848484848486,
+          "mae_vph": 270.83522727272725
+        }
+      }
+    }
+  ],
+  "spatial_target_passed": false,
+  "app_model_replaced": false
+}

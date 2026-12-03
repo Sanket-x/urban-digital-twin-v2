@@ -1,0 +1,46 @@
+{
+  "od_source": "SUMO routeSampler fitted to real detector counts, weekday 07:30-09:00 (v3)",
+  "routes": 4759,
+  "od_pairs": 3384,
+  "vehicles_in_window": 42855,
+  "am_peak_vph": 28570,
+  "levels": {
+    "low": 2300,
+    "medium": 4600,
+    "peak": 6300
+  },
+  "profiles": {
+    "low": "uniform",
+    "medium": "uniform",
+    "peak": "peaked"
+  },
+  "day_curve": {
+    "detectors": 177,
+    "days": 183,
+    "weekday_peak_hour": 9,
+    "weekday_peak_vph_detectors": 136541.0,
+    "weekend_peak_hour": 13,
+    "weekend_peak_vph_detectors": 101233.0
+  },
+  "calibration": {
+    "calibration": {
+      "edges": 131,
+      "geh_lt5_share": 0.04580152671755725,
+      "geh_median": 19.364916731037084,
+      "observed_total_vph": 103259.5625,
+      "simulated_total_vph": 35247.0,
+      "r2": 0.6992077476286913
+    },
+    "validation": {
+      "edges": 33,
+      "geh_lt5_share": 0.12121212121212122,
+      "geh_median": 12.946297198549352,
+      "observed_total_vph": 25057.1875,
+      "simulated_total_vph": 8425.0,
+      "r2": 0.4902672981206144
+    }
+  },
+  "calibrated": false,
+  "levels_rule": "10 % below the breakdown onset of the M0 sweep (7000 veh/h: a seed with >= 10 teleports)",
+  "peak_share_of_measured": 0.221
+}

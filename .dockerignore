@@ -1,0 +1,26 @@
+# Keep the build context small: dependencies are installed inside the image,
+# and generated outputs are re-created (or mounted as a volume).
+.git/
+.github/
+.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.claude/
+frontend/node_modules/
+frontend/dist/
+site/
+data/synthetic/
+data/raw/madrid/
+data/raw/edm2018/
+data/raw/madrid_places/
+data/raw/madrid_region/
+300352-180-meteorologicos-horarios-csv*.csv
+experiments/runs/
+experiments/models/
+experiments/madrid/
+experiments/registry.sqlite
+experiments/log_*.txt
+docs/*.docx
+docs/*.pdf

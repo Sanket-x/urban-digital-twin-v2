@@ -1,0 +1,19 @@
+{
+  "registered_at_utc": "2026-11-16T09:38:52.677073+00:00",
+  "inputs": {
+    "config/madrid_interval_transfer_confirmation.json": "18ea05da113ee3d40f92b60e2d905fdae8e102a8f9f1dc464b3dec464eabd3f9",
+    "scripts/madrid_interval_confirmation.py": "d1ca66f31aaf15f948e036c135b6270eee4f2a0e3373a2b9419ab4faa0c07ece",
+    "data/processed/madrid_big_counts.parquet": "e3621fed1974dfbc5f5b2deede5981708677492370e8b5fdcc8e9fd88642c4a2",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "src/experiments/madrid_validation.py": "330b34bd9606fcfeabc076e64837cebdbdfa85981870dd2c27413ba55aeeb71b",
+    "scripts/madrid_online_intervals.py": "22fba404a8f82281b20ca4f4f65a1d111a23155905622268b5a54500147b1861"
+  },
+  "models": {
+    "reports/madrid_core/validation/models/real_count_15min.joblib": "663533f1a90d3a673209082c5cae8be148e8c0d1c5b4f668308a2f679d65d210",
+    "reports/madrid_core/validation/models/real_count_30min.joblib": "df05d2a4afaa792b0992c9b3e339983c08ab52dc22ad77b1cec5696ea0798ba9",
+    "reports/madrid_core/validation/models/real_ocupacion_15min.joblib": "60f413835c80ae3484774908283512355f383f55814274c8df94f53f0b096225",
+    "reports/madrid_core/validation/models/real_ocupacion_30min.joblib": "64467c55dbe719c93e5c56e967acbae73d7f294f3b25f3d4b4b9d986cdc4ae8a",
+    "reports/madrid_core/validation/models/real_vmed_15min.joblib": "75ad5a7911a0d04655ead345e773d17351f8734dd1a90bf669990def247b8c9d",
+    "reports/madrid_core/validation/models/real_vmed_30min.joblib": "6453eeb469dc977b720e67ec8ea7b9b812c65dc0bfb64d0baa06b01dae6aeb2d"
+  }
+}

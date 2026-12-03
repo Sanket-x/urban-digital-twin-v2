@@ -1,0 +1,39 @@
+{
+  "source_stop": "https://www.openstreetmap.org/node/12297828078",
+  "node": "4539460337",
+  "minor_approach": "13029019#1",
+  "main_approach": "149789875",
+  "map_tags": {
+    "direction": "forward",
+    "highway": "stop"
+  },
+  "before_type": "zipper",
+  "after_type": "priority_stop",
+  "changed_connections": [
+    [
+      "13029019#1",
+      "1052240659",
+      0,
+      0
+    ],
+    [
+      "149789875",
+      "1052240659",
+      0,
+      0
+    ]
+  ],
+  "selects_by_heldout": false,
+  "scope": "One source-mapped stop at the boundary of two approaching streets",
+  "inputs": {
+    "data/raw/madrid_core_v5.osm": "cc5e199b0ac1deb501e9865be169e5c2e045b1294214f15c309199941c6b8418",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/actuated.add.xml": "0696726de444ddb5402003b722b9f18507e48ddbb523ee48e6600724f0fe4314",
+    "experiments/madrid/completion_stop_sign/priority.nod.xml": "32476c468b971a0f7a1150ee15557e28fc3cd4abd9e6413e579c48fb76570850",
+    "experiments/madrid/completion_stop_sign/corrected.net.xml": "8ec9b4748631657690f6b2868d28db6def1c7606116446c54bb8ba4466623ebf",
+    "experiments/madrid/completion_stop_sign/with_mapped_stop.net.xml": "17587c901503bcb0e26474fc93c8cab85d76f5306e4fe1d79ff42ffcb5c6fe55",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/result.json": "f6d446c542294d7165e410fecb2e1108ffce7a1dbaab6ab291129603ce6fff50",
+    "scripts/madrid_stop_sign_validation.py": "3272e113c7824ebda5f19281226c24acf84afd0bfb36f22eb501eb97cb01bfe9"
+  }
+}

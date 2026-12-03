@@ -1,0 +1,13 @@
+{
+  "source": "Overpass API (highway ways)",
+  "url": "https://overpass-api.de/api/interpreter",
+  "bbox_lon_lat": [
+    -3.68221,
+    40.44345,
+    -3.6588,
+    40.46161
+  ],
+  "downloaded_utc": "2026-11-03T10:32:43+00:00",
+  "bytes": 1451690,
+  "license": "ODbL 1.0 - (c) OpenStreetMap contributors - https://www.openstreetmap.org/copyright"
+}

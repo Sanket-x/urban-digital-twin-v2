@@ -1,0 +1,69 @@
+{
+  "registered_at_utc": "2026-11-16T18:49:31.486592+00:00",
+  "inputs": {
+    "scripts/madrid_structural_retry.py": "05c15c9719b734b013d8d879b0c470e8d245bddbb0623c0956beaf4b69586df4",
+    "src/experiments/route_groups.py": "afef5dbe82ab85c97ecd07503bb6e2df5dad4977a40e8f01407d6e83214dbc7d",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "reports/madrid_core/boundary_counter_fit/evidence.json": "52afedabe07596a88ecc35e01d49fe870ccffe11877252d9ec6ae2b26a8a9d47",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "src/experiments/local_route_problem.py": "77a2b78ec2b8dbc31b33a038e4852b1569e3ed8d928e2a6accb4114189e91245",
+    "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+    "scripts/madrid_boundary_counter_fit.py": "464a508f86e3b500b64f7c376e89c868b9a7ff91cd770b96c71f76fd74c15aa6",
+    "scripts/madrid_endpoint_fit.py": "471a4a41860fe91ff8016f00a5b8619921953b8fa08c811dc4f27855bd776e16",
+    "experiments/madrid/v6/base_wa/pool.rou.xml": "1b598495203003778bef4f90076af41c3884138ffc4d5413c3bd48053d1ccf83",
+    "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+    "reports/madrid_core/wide_sensor_fit/estimates.csv": "63fb4f3d30909e30434b3a229c1fb2ed1092bd1b4a326f5224547b4549442759",
+    "reports/madrid_core/wide_sensor_fit/crossvalidated_counts.csv": "fd20e5c77a4499bbccf7eeeea35d7e4db89286368aed4101d8ffdc28a088162d"
+  },
+  "candidates": [
+    {
+      "mode": "independent",
+      "quarantine_turn_counters": false
+    },
+    {
+      "mode": "independent",
+      "quarantine_turn_counters": true
+    },
+    {
+      "mode": "exact_od",
+      "quarantine_turn_counters": false
+    },
+    {
+      "mode": "exact_od",
+      "quarantine_turn_counters": true
+    },
+    {
+      "mode": "zone_250",
+      "quarantine_turn_counters": false
+    },
+    {
+      "mode": "zone_250",
+      "quarantine_turn_counters": true
+    },
+    {
+      "mode": "zone_500",
+      "quarantine_turn_counters": false
+    },
+    {
+      "mode": "zone_500",
+      "quarantine_turn_counters": true
+    }
+  ],
+  "selection": "Original five calibration-road folds; GEH<5 share, then MAE; all folds converged",
+  "quarantine_rule": "Any original road with a source detector name containing the word GIRO",
+  "quarantine_scope": "Exclude ambiguous roads from fitting only; all 131 CV roads still scored",
+  "group_prior": "Keep prior route shares within each directed endpoint group; adjust group demand",
+  "auxiliary_weight": 10,
+  "pseudo_weight": 30,
+  "entropy_regularization": 0.03,
+  "holdout_counts_fit_or_select": false,
+  "original_targets_changed": false,
+  "scoring_changed": false,
+  "app_model_replaced": false,
+  "proceed_to_sumo_if": "Selected candidate improves on reproduced baseline calibration CV",
+  "limitation": "Named movement counters suggest incompatible total-edge measurements; lane coverage is not field verified"
+}

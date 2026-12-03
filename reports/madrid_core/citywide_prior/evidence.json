@@ -1,0 +1,227 @@
+{
+  "protocol": {
+    "registered_at_utc": "2026-11-16T18:12:11.086019+00:00",
+    "inputs": {
+      "scripts/madrid_citywide_prior.py": "361a691a369a0984d76899e8599da501fd9e756429187eace3f1c6f3771a6282",
+      "src/experiments/regional_prior.py": "ae832efcd407f8976e39d109e9217b29ce72eb3c232150959e99e7e04b888eb3",
+      "scripts/madrid_sparse_route_fit.py": "66d29f94caa6361cc3fc8777664ccbf05df4a78e72eabc2f5cc9aedf7523cdc2",
+      "scripts/madrid_citywide_inputs.py": "e6a39842df10be4951792438d2bf68a2969d878de02857015dc0552e3b05fb76",
+      "reports/madrid_core/citywide_inputs/evidence.json": "3054f61481d0719bdcc9f510da3caf30c32799428fec438f505739043419ff47",
+      "scripts/madrid_wide_sensor_fit.py": "106694fbcd2acc1e334d684b4175ad7d4e256b217b3c3b52665174a09e6b10fb",
+      "src/data/madrid.py": "99947903d3bab3adf872c208888ed93fcd6f3e8911eb7aafe3756d548b627b5a",
+      "experiments/madrid/edm/region_orig.net.xml": "09ec48e7e637aa8972565cab9655670ccaa32741e473ebb20b44ef07b4978cdc",
+      "experiments/madrid/edm/prior_v1/region_routes.rou.xml": "800f1f9921b034ad1e86506903c985e9682cbd8e7fda6da90f1a1c10b0e22b0e",
+      "experiments/madrid/edm/prior_v3/prior_trips.csv": "600dd74bec39ef1de67898549ba936c6a79b412e015f00b48344df3d2bc56bc0",
+      "data/raw/edm2018/viajes.parquet": "4936872b96f7468ad6bbbd2faedeb5587b3decbdd2832ad8da8ba937694905a7",
+      "data/raw/edm2018/ZT1259.geojson": "a30673d5db3cc32389a22a18d54e29b040ed87ea6eccfdfeba45771572aac6e7",
+      "reports/madrid_core/citywide_inputs/detectors.csv": "e26481e3c806331413e9c9263f7c91c297ce39838915282aab96d72bd2f9ebbc",
+      "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+      "reports/madrid_core/citywide_inputs/morning_counts.parquet": "a7363e54efbf975fb900bea046b1eb4cc43a6f1b52a47367510973a43004edd7",
+      "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33"
+    },
+    "regional_labels": "Only 08:00-09:00 April-July weekday counts outside all core detector IDs",
+    "exclusion": "Also exclude any regional edge matched to any core detector, before count aggregation",
+    "geometry": "Same original OSM way; <=20m from shape; <=30deg from wide-network direction",
+    "coarse_group_quality": "Exclude an external group if range/mean of its counter hourly targets exceeds 0.5",
+    "survey_samples": 5,
+    "metadata_check": "All saved pt/trip/weight records must match exactly",
+    "routing_time_assumption": "Cached regional free-flow exit timestamps, not measured journey times",
+    "KL_candidates": [
+      0.003,
+      0.03,
+      0.3
+    ],
+    "selection": "3-fold outside-region-road GEH share, then MAE; seed 11",
+    "OD_multiplier_bounds": [
+      0.2,
+      5
+    ],
+    "core_prior_total_weight_preserved": true,
+    "local_counts_fit_or_select": false,
+    "heldout_counts_fit_or_select": false,
+    "simulated": false,
+    "app_model_replaced": false
+  },
+  "known_metadata_records_verified": 8312,
+  "outside_reference_counters": 2070,
+  "outside_reference_roads": 1833,
+  "excluded_core_detector_ids": 190,
+  "excluded_core_matched_regional_edges": 128,
+  "regional_sampled_trips": 60535,
+  "outside_cv": [
+    {
+      "KL_weight": 0.03,
+      "geh_lt5_share": 0.2700490998363339,
+      "mae_vph": 399.67886466232216,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "primal_objective": 73056.62558844422,
+          "dual_objective": 73056.6255884442,
+          "relative_duality_gap": 1.991867966958032e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 26,
+          "gradient_max": 5.826593429958393e-08,
+          "solver": "matrix-free trust-krylov dual"
+        },
+        {
+          "success": true,
+          "primal_objective": 74050.45071854781,
+          "dual_objective": 74050.45071854783,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "A bad approximation caused failure to predict improvement.",
+          "iterations": 33,
+          "gradient_max": 2.2028976154331303e-07,
+          "solver": "matrix-free trust-krylov dual"
+        },
+        {
+          "success": true,
+          "primal_objective": 73013.40475683587,
+          "dual_objective": 73013.40475683585,
+          "relative_duality_gap": 1.9930470681144934e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 30,
+          "gradient_max": 1.0917643677998967e-08,
+          "solver": "matrix-free trust-krylov dual"
+        }
+      ]
+    },
+    {
+      "KL_weight": 0.3,
+      "geh_lt5_share": 0.2591380250954719,
+      "mae_vph": 376.6918537197021,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "primal_objective": 169324.41444580088,
+          "dual_objective": 169324.41444580076,
+          "relative_duality_gap": 6.875282705566257e-16,
+          "optimizer_message": "A bad approximation caused failure to predict improvement.",
+          "iterations": 20,
+          "gradient_max": 1.4714688270078824e-06,
+          "solver": "matrix-free trust-krylov dual"
+        },
+        {
+          "success": true,
+          "primal_objective": 182531.13579089683,
+          "dual_objective": 182531.13579089683,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 21,
+          "gradient_max": 1.4567191897185694e-09,
+          "solver": "matrix-free trust-krylov dual"
+        },
+        {
+          "success": true,
+          "primal_objective": 174919.90060976383,
+          "dual_objective": 174919.90060976383,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "A bad approximation caused failure to predict improvement.",
+          "iterations": 37,
+          "gradient_max": 1.5432829414407934e-06,
+          "solver": "matrix-free trust-krylov dual"
+        }
+      ]
+    },
+    {
+      "KL_weight": 0.003,
+      "geh_lt5_share": 0.2624113475177305,
+      "mae_vph": 423.2692064771073,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "primal_objective": 56163.194683181995,
+          "dual_objective": 56163.19468318196,
+          "relative_duality_gap": 6.477514015386132e-16,
+          "optimizer_message": "A bad approximation caused failure to predict improvement.",
+          "iterations": 84,
+          "gradient_max": 7.773356975881995e-07,
+          "solver": "matrix-free trust-krylov dual"
+        },
+        {
+          "success": true,
+          "primal_objective": 54744.25092749185,
+          "dual_objective": 54744.25092749185,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 76,
+          "gradient_max": 1.0705259345655804e-08,
+          "solver": "matrix-free trust-krylov dual"
+        },
+        {
+          "success": true,
+          "primal_objective": 55142.06555251038,
+          "dual_objective": 55142.065552510365,
+          "relative_duality_gap": 2.638986240823611e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 77,
+          "gradient_max": 4.623237193079888e-08,
+          "solver": "matrix-free trust-krylov dual"
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "KL_weight": 0.03,
+    "geh_lt5_share": 0.2700490998363339,
+    "mae_vph": 399.67886466232216,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 73056.62558844422,
+        "dual_objective": 73056.6255884442,
+        "relative_duality_gap": 1.991867966958032e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 26,
+        "gradient_max": 5.826593429958393e-08,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 74050.45071854781,
+        "dual_objective": 74050.45071854783,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "A bad approximation caused failure to predict improvement.",
+        "iterations": 33,
+        "gradient_max": 2.2028976154331303e-07,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 73013.40475683587,
+        "dual_objective": 73013.40475683585,
+        "relative_duality_gap": 1.9930470681144934e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 30,
+        "gradient_max": 1.0917643677998967e-08,
+        "solver": "matrix-free trust-krylov dual"
+      }
+    ]
+  },
+  "fit": {
+    "success": true,
+    "primal_objective": 143911.16959327026,
+    "dual_objective": 143911.1695932703,
+    "relative_duality_gap": 0.0,
+    "optimizer_message": "Optimization terminated successfully.",
+    "iterations": 31,
+    "gradient_max": 1.1236078734100374e-09,
+    "solver": "matrix-free trust-krylov dual"
+  },
+  "matched_local_prior_weight_share": 0.8239647337706199,
+  "prior_total_weight_before": 79107.5669,
+  "prior_total_weight_after": 79107.56689999999,
+  "local_prior_sha256": "8a2cbfe3e4dee4fd5be0bae07b5af834c09b275c0d1e6c6b26776e12881f4adb",
+  "simulated": false,
+  "app_model_replaced": false,
+  "limitations": [
+    "2018 survey support remains",
+    "Regional passage times are free-flow estimates",
+    "Long regional edges approximate counter positions",
+    "Local validation still required"
+  ]
+}

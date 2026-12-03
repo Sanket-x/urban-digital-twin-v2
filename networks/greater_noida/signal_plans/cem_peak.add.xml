@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <tlLogic id="1013469188" type="static" programID="cem_peak" offset="4">
+    <phase duration="29" state="GrrG" />
+    <phase duration="3" state="yrry" />
+    <phase duration="26" state="rGGr" />
+    <phase duration="3" state="ryyr" />
+  </tlLogic>
+  <tlLogic id="1013469238" type="static" programID="cem_peak" offset="4">
+    <phase duration="28" state="GgrrGG" />
+    <phase duration="3" state="yyrrGy" />
+    <phase duration="27" state="rrGGGr" />
+    <phase duration="3" state="rryyGr" />
+  </tlLogic>
+  <tlLogic id="1013469303" type="static" programID="cem_peak" offset="5">
+    <phase duration="28" state="GGGgrr" />
+    <phase duration="3" state="Gyyyrr" />
+    <phase duration="27" state="GrrrGG" />
+    <phase duration="3" state="Grrryy" />
+  </tlLogic>
+  <tlLogic id="1013469380" type="static" programID="cem_peak" offset="5">
+    <phase duration="27" state="GgrrGG" />
+    <phase duration="3" state="yyrrGy" />
+    <phase duration="28" state="rrGGGr" />
+    <phase duration="3" state="rryyGr" />
+  </tlLogic>
+  <tlLogic id="1013673974" type="static" programID="cem_peak" offset="9">
+    <phase duration="24" state="GGGgrr" />
+    <phase duration="3" state="Gyyyrr" />
+    <phase duration="31" state="GrrrGG" />
+    <phase duration="3" state="Grrryy" />
+  </tlLogic>
+  <tlLogic id="1013677758" type="static" programID="cem_peak" offset="0">
+    <phase duration="26" state="GrrG" />
+    <phase duration="3" state="yrry" />
+    <phase duration="29" state="rGGr" />
+    <phase duration="3" state="ryyr" />
+  </tlLogic>
+  <tlLogic id="4165778710" type="static" programID="cem_peak" offset="4">
+    <phase duration="38" state="rrrGGgrrrGGg" />
+    <phase duration="3" state="rrryyyrrryyy" />
+    <phase duration="17" state="GGgrrrGGgrrr" />
+    <phase duration="3" state="yyyrrryyyrrr" />
+  </tlLogic>
+  <tlLogic id="787112197" type="static" programID="cem_peak" offset="0">
+    <phase duration="29" state="GrrG" />
+    <phase duration="3" state="yrry" />
+    <phase duration="26" state="rGGr" />
+    <phase duration="3" state="ryyr" />
+  </tlLogic>
+  <tlLogic id="cluster_1007506262_1007507641_1007508429_1007508471" type="static" programID="cem_peak" offset="5">
+    <phase duration="23" state="GgrrGG" />
+    <phase duration="3" state="yyrryy" />
+    <phase duration="1" state="rrrrrr" />
+    <phase duration="30" state="rrGGGr" />
+    <phase duration="3" state="rryyyr" />
+    <phase duration="1" state="rrrrrr" />
+  </tlLogic>
+  <tlLogic id="cluster_12813483615_6537514246" type="static" programID="cem_peak" offset="2">
+    <phase duration="28" state="GgrrrGG" />
+    <phase duration="3" state="yyrrryy" />
+    <phase duration="27" state="rrGGGrr" />
+    <phase duration="3" state="rryyyrr" />
+  </tlLogic>
+</additional>

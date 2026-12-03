@@ -1,0 +1,16 @@
+{
+  "browser": "157.0.8103.79",
+  "checks": {
+    "narrow-menu": {
+      "passed": true,
+      "evidence": "Opened the narrow-screen menu, navigated to Data & Platform and closed the menu"
+    },
+    "rainy-what-if": {
+      "passed": true,
+      "evidence": {
+        "rain": "madrid_core-17adac208607",
+        "clear_reference": "madrid_core-cfa8ea57f43c"
+      }
+    }
+  }
+}

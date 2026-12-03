@@ -1,0 +1,27 @@
+{
+  "runs": [
+    {
+      "seed": 1,
+      "original": {
+        "roads_under_geh5": 14,
+        "roads": 33,
+        "validation_mae_vph": 302.80492424242425,
+        "not_inserted": 4834,
+        "teleports": 134,
+        "collision_events": 0
+      },
+      "trial": {
+        "roads_under_geh5": 16,
+        "roads": 33,
+        "validation_mae_vph": 274.5625,
+        "not_inserted": 4034,
+        "teleports": 253,
+        "collision_events": 0
+      },
+      "original_calibration_share": 0.6641221374045801,
+      "trial_calibration_share": 0.6106870229007634
+    }
+  ],
+  "advanced_after_seed1": false,
+  "original_validation_gate_met": false
+}

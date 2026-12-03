@@ -1,0 +1,81 @@
+{
+  "status": "exploratory; proposed after inspecting the original September coverage",
+  "protocol": "80th percentile of last 7 days' observed absolute residuals; daily update before issuance day; no future labels",
+  "point_models_refitted": false,
+  "app_model_replaced": false,
+  "results": [
+    {
+      "target": "count",
+      "horizon_minutes": 15,
+      "fixed_august_coverage": 0.7897358815631311,
+      "adaptive_coverage": 0.7962097389141236,
+      "adaptive_mean_width": 32.47238130456876,
+      "fixed_mean_width": 31.693457075796086,
+      "n": 455061
+    },
+    {
+      "target": "count",
+      "horizon_minutes": 30,
+      "fixed_august_coverage": 0.841683962825377,
+      "adaptive_coverage": 0.7984854293633692,
+      "adaptive_mean_width": 34.96628438718971,
+      "fixed_mean_width": 41.623111154760004,
+      "n": 453858
+    },
+    {
+      "target": "ocupacion",
+      "horizon_minutes": 15,
+      "fixed_august_coverage": 0.7474624281140331,
+      "adaptive_coverage": 0.7902786659370942,
+      "adaptive_mean_width": 3.8200608122403317,
+      "fixed_mean_width": 3.2047563235254595,
+      "n": 455061
+    },
+    {
+      "target": "ocupacion",
+      "horizon_minutes": 30,
+      "fixed_august_coverage": 0.7659972943079113,
+      "adaptive_coverage": 0.7917674691202975,
+      "adaptive_mean_width": 4.020446824898929,
+      "fixed_mean_width": 3.594622000988874,
+      "n": 453858
+    },
+    {
+      "target": "vmed",
+      "horizon_minutes": 15,
+      "fixed_august_coverage": 0.7808756919979869,
+      "adaptive_coverage": 0.7927730246602919,
+      "adaptive_mean_width": 7.981570455442552,
+      "fixed_mean_width": 7.5182353457346105,
+      "n": 49675
+    },
+    {
+      "target": "vmed",
+      "horizon_minutes": 30,
+      "fixed_august_coverage": 0.7892651369655311,
+      "adaptive_coverage": 0.7939148893156778,
+      "adaptive_mean_width": 8.858608504482596,
+      "fixed_mean_width": 8.648172693611103,
+      "n": 49465
+    }
+  ],
+  "limitations": [
+    "No formal coverage guarantee under drift",
+    "Needs confirmation on a new time period",
+    "Past test observations update uncertainty only after they become available"
+  ],
+  "inputs": {
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "scripts/madrid_online_intervals.py": "22fba404a8f82281b20ca4f4f65a1d111a23155905622268b5a54500147b1861",
+    "src/experiments/madrid_validation.py": "330b34bd9606fcfeabc076e64837cebdbdfa85981870dd2c27413ba55aeeb71b",
+    "reports/madrid_core/validation/evidence.json": "31b975fc336c8fe3c6278c8b4326ea136fb44beb764bec6f3b58e8e7ef074c0f"
+  },
+  "models": {
+    "reports/madrid_core/validation/models/real_count_15min.joblib": "663533f1a90d3a673209082c5cae8be148e8c0d1c5b4f668308a2f679d65d210",
+    "reports/madrid_core/validation/models/real_count_30min.joblib": "df05d2a4afaa792b0992c9b3e339983c08ab52dc22ad77b1cec5696ea0798ba9",
+    "reports/madrid_core/validation/models/real_ocupacion_15min.joblib": "60f413835c80ae3484774908283512355f383f55814274c8df94f53f0b096225",
+    "reports/madrid_core/validation/models/real_ocupacion_30min.joblib": "64467c55dbe719c93e5c56e967acbae73d7f294f3b25f3d4b4b9d986cdc4ae8a",
+    "reports/madrid_core/validation/models/real_vmed_15min.joblib": "75ad5a7911a0d04655ead345e773d17351f8734dd1a90bf669990def247b8c9d",
+    "reports/madrid_core/validation/models/real_vmed_30min.joblib": "6453eeb469dc977b720e67ec8ea7b9b812c65dc0bfb64d0baa06b01dae6aeb2d"
+  }
+}

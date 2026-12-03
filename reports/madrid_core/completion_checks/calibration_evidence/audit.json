@@ -1,0 +1,154 @@
+{
+  "movement_delivery": [
+    {
+      "detector": 5592,
+      "measured_vph": 587.25,
+      "recorded_movement_08_09_vph": 430,
+      "scheduled_08_09_routes_via_movement": 578,
+      "that_started_by_simulation_end": 503,
+      "that_reached_movement_by_simulation_end": 450
+    },
+    {
+      "detector": 11350,
+      "measured_vph": 475.625,
+      "recorded_movement_08_09_vph": 320,
+      "scheduled_08_09_routes_via_movement": 457,
+      "that_started_by_simulation_end": 396,
+      "that_reached_movement_by_simulation_end": 336
+    },
+    {
+      "detector": 4626,
+      "measured_vph": 122.625,
+      "recorded_movement_08_09_vph": 94,
+      "scheduled_08_09_routes_via_movement": 95,
+      "that_started_by_simulation_end": 95,
+      "that_reached_movement_by_simulation_end": 95
+    },
+    {
+      "detector": 5545,
+      "measured_vph": 401.75,
+      "recorded_movement_08_09_vph": 48,
+      "scheduled_08_09_routes_via_movement": 355,
+      "that_started_by_simulation_end": 179,
+      "that_reached_movement_by_simulation_end": 56
+    }
+  ],
+  "junction_metadata": [
+    {
+      "junction": "1506821254",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "1052240648#2": {
+          "lanes": "3"
+        },
+        "13025248#1": {}
+      }
+    },
+    {
+      "junction": "102582373",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "11506719#4": {
+          "lanes": "4"
+        },
+        "29144138": {
+          "lanes": "2"
+        }
+      }
+    },
+    {
+      "junction": "4539460337",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "13029019#1": {},
+        "149789875": {}
+      }
+    },
+    {
+      "junction": "616736700",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "1052240664#1": {
+          "lanes": "4"
+        },
+        "358265077": {
+          "lanes": "1"
+        }
+      }
+    },
+    {
+      "junction": "25925691",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "43798324": {
+          "lanes": "4"
+        },
+        "8014193#2": {
+          "lanes": "2"
+        }
+      }
+    },
+    {
+      "junction": "25925621",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "11506719#0": {
+          "lanes": "4"
+        },
+        "172218070#2": {
+          "lanes": "2"
+        }
+      }
+    },
+    {
+      "junction": "98989162",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "317919403#2": {
+          "lanes": "2"
+        },
+        "45756880#1": {
+          "lanes": "4"
+        }
+      }
+    },
+    {
+      "junction": "102582376",
+      "node_tags": {},
+      "original_junction_type": "priority",
+      "frozen_junction_type": "zipper",
+      "incoming_ways": {
+        "44884580": {
+          "lanes": "4"
+        },
+        "44884582#3": {
+          "lanes": "2"
+        }
+      }
+    }
+  ],
+  "evidence_limit": "Route intentions are not traffic observations. Map tags and lawful SUMO paths do not give controller logs or detector lane assignments.",
+  "inputs": {
+    "reports/madrid_core/completion_checks/movement_passages.json": "31cb29b4c7063e1032829e27b6a82cf0f47a8bea0d617235628456368ad5b2aa",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/movement_passages/driven.rou.xml": "50cb15c762aab476f70299752ffb70339110424cea449843f45576e7fc0e43ac",
+    "data/raw/madrid_core_v5.osm": "cc5e199b0ac1deb501e9865be169e5c2e045b1294214f15c309199941c6b8418",
+    "reports/madrid_core/merge_verification_sites.json": "9e15e5a7ba082ab90fea7db85fac47f706ee0d8534389402b6eccf30ee5b5e86",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "scripts/madrid_calibration_evidence.py": "37c69bb26d062bfd291c4d9cb8acf3309098bdf3ca7ac18e224a257d9277e985"
+  }
+}

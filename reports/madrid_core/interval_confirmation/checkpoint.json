@@ -1,0 +1,206 @@
+[
+  {
+    "coverage": 0.7980355289406236,
+    "mean_width": 32.52078772722165,
+    "days": 30,
+    "detectors": 321,
+    "n": 802557,
+    "daily_coverage_ci95": [
+      0.7902554502470662,
+      0.8074416069248233
+    ],
+    "daytime_coverage": 0.7225444760399723,
+    "night_coverage": 0.8861317968020131,
+    "point_forecast": {
+      "mae": 12.069022303957938,
+      "rmse": 23.838211956550047,
+      "r2": 0.9808765344331613,
+      "n": 802557
+    },
+    "target": "count",
+    "horizon_minutes": 15,
+    "quality": {
+      "raw_rows": 5519688,
+      "usable_values": 4807655,
+      "excluded_values": 712033,
+      "detectors": 331,
+      "first": "2026-04-01 00:00:00",
+      "last": "2026-09-30 23:45:00",
+      "full_integration_required": true,
+      "unsupported_detector_rows": 1982,
+      "purged_boundary_rows": 633,
+      "scored_rows": 4803372
+    },
+    "passed": true
+  },
+  {
+    "coverage": 0.7999927602804018,
+    "mean_width": 34.94901599564912,
+    "days": 30,
+    "detectors": 321,
+    "n": 801136,
+    "daily_coverage_ci95": [
+      0.7920265367398198,
+      0.8095088878649136
+    ],
+    "daytime_coverage": 0.7274348204173615,
+    "night_coverage": 0.885564045995272,
+    "point_forecast": {
+      "mae": 13.131379613827619,
+      "rmse": 26.613488513698037,
+      "r2": 0.9761118802603321,
+      "n": 801136
+    },
+    "target": "count",
+    "horizon_minutes": 30,
+    "quality": {
+      "raw_rows": 5519688,
+      "usable_values": 4807655,
+      "excluded_values": 712033,
+      "detectors": 331,
+      "first": "2026-04-01 00:00:00",
+      "last": "2026-09-30 23:45:00",
+      "full_integration_required": true,
+      "unsupported_detector_rows": 1982,
+      "purged_boundary_rows": 1263,
+      "scored_rows": 4797466
+    },
+    "passed": true
+  },
+  {
+    "coverage": 0.7916123091568574,
+    "mean_width": 3.523587238126635,
+    "days": 30,
+    "detectors": 321,
+    "n": 802557,
+    "daily_coverage_ci95": [
+      0.7756796104598652,
+      0.8127405486853923
+    ],
+    "daytime_coverage": 0.6923708754532056,
+    "night_coverage": 0.9074247079852467,
+    "point_forecast": {
+      "mae": 1.8476511659150987,
+      "rmse": 4.247641634781592,
+      "r2": 0.7754697303575145,
+      "n": 802557
+    },
+    "target": "ocupacion",
+    "horizon_minutes": 15,
+    "quality": {
+      "raw_rows": 5519688,
+      "usable_values": 4807655,
+      "excluded_values": 712033,
+      "detectors": 331,
+      "first": "2026-04-01 00:00:00",
+      "last": "2026-09-30 23:45:00",
+      "full_integration_required": true,
+      "unsupported_detector_rows": 1982,
+      "purged_boundary_rows": 633,
+      "scored_rows": 4803372
+    },
+    "passed": true
+  },
+  {
+    "coverage": 0.7928716222963392,
+    "mean_width": 3.701058873972806,
+    "days": 30,
+    "detectors": 321,
+    "n": 801136,
+    "daily_coverage_ci95": [
+      0.7767634925311874,
+      0.8138707323703966
+    ],
+    "daytime_coverage": 0.6938064691730502,
+    "night_coverage": 0.9097042189535994,
+    "point_forecast": {
+      "mae": 1.9495764016154489,
+      "rmse": 4.526243144868107,
+      "r2": 0.7447550432095218,
+      "n": 801136
+    },
+    "target": "ocupacion",
+    "horizon_minutes": 30,
+    "quality": {
+      "raw_rows": 5519688,
+      "usable_values": 4807655,
+      "excluded_values": 712033,
+      "detectors": 331,
+      "first": "2026-04-01 00:00:00",
+      "last": "2026-09-30 23:45:00",
+      "full_integration_required": true,
+      "unsupported_detector_rows": 1982,
+      "purged_boundary_rows": 1263,
+      "scored_rows": 4797466
+    },
+    "passed": true
+  },
+  {
+    "coverage": 0.7894227980276516,
+    "mean_width": 8.406829286081262,
+    "days": 30,
+    "detectors": 20,
+    "n": 51715,
+    "daily_coverage_ci95": [
+      0.7595161665342866,
+      0.8181133925602381
+    ],
+    "daytime_coverage": 0.8102720533465754,
+    "night_coverage": 0.7644332964883939,
+    "point_forecast": {
+      "mae": 3.3018963464694786,
+      "rmse": 5.995817277354194,
+      "r2": 0.8880736252251559,
+      "n": 51715
+    },
+    "target": "vmed",
+    "horizon_minutes": 15,
+    "quality": {
+      "raw_rows": 5519688,
+      "usable_values": 330124,
+      "excluded_values": 5189564,
+      "detectors": 331,
+      "first": "2026-04-01 00:00:00",
+      "last": "2026-09-30 23:45:00",
+      "full_integration_required": true,
+      "unsupported_detector_rows": 5176447,
+      "purged_boundary_rows": 633,
+      "scored_rows": 328586
+    },
+    "passed": true
+  },
+  {
+    "coverage": 0.7905826203364181,
+    "mean_width": 10.009578243994492,
+    "days": 30,
+    "detectors": 20,
+    "n": 51543,
+    "daily_coverage_ci95": [
+      0.7595697319880376,
+      0.8202842442133623
+    ],
+    "daytime_coverage": 0.7993948024207903,
+    "night_coverage": 0.7800281413891613,
+    "point_forecast": {
+      "mae": 3.851526937822995,
+      "rmse": 7.020441363140877,
+      "r2": 0.8457464750498619,
+      "n": 51543
+    },
+    "target": "vmed",
+    "horizon_minutes": 30,
+    "quality": {
+      "raw_rows": 5519688,
+      "usable_values": 330124,
+      "excluded_values": 5189564,
+      "detectors": 331,
+      "first": "2026-04-01 00:00:00",
+      "last": "2026-09-30 23:45:00",
+      "full_integration_required": true,
+      "unsupported_detector_rows": 5176447,
+      "purged_boundary_rows": 1263,
+      "scored_rows": 327822
+    },
+    "passed": true
+  }
+]

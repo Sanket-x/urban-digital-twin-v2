@@ -1,0 +1,5 @@
+{
+  "_note": "Madrid showcase runs (scripts/madrid_runs.py showcase). Closure: Calle del Principe de Vergara, the busiest 3-lane urban arterial with a detector (mean weekday 08:00-09:00 flow 1638 veh/h). Ambulance: Gran Via de Hortaleza -> Avenida de Alberto Alcocer, 1.5 km through 7 signals.",
+  "closure_edges": ["137355366#1"],
+  "ambulance": ["4828462", "11102078"]
+}

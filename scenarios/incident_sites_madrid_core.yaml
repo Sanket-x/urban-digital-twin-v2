@@ -1,0 +1,95 @@
+# Madrid incident sites, held out from the forecasting data (E1): the showcase closure and
+# the busiest roads at peak (E10 candidates). Written by scripts/madrid_ml.py roads.
+network_id: madrid_core
+sites:
+- id: showcase
+  edge: 137355366#1
+  label: Calle del Príncipe de Vergara (96 m)
+  lat: 40.45732
+  lon: -3.67699
+  start: 600
+  end: 2400
+- id: busy_1
+  edge: '43798322'
+  label: Calle de Costa Rica (238 m)
+  lat: 40.4593
+  lon: -3.66769
+  start: 600
+  end: 2400
+- id: busy_2
+  edge: 4683661#2
+  label: Avenida de Ramón y Cajal (338 m)
+  lat: 40.45337
+  lon: -3.66251
+  start: 600
+  end: 2400
+- id: busy_3
+  edge: '219295615'
+  label: Calle de Costa Rica (277 m)
+  lat: 40.4589
+  lon: -3.66915
+  start: 600
+  end: 2400
+- id: busy_4
+  edge: 267650993#1
+  label: Calle del Padre Claret (209 m)
+  lat: 40.44933
+  lon: -3.66419
+  start: 600
+  end: 2400
+- id: busy_5
+  edge: 44168192#1
+  label: Avenida de Ramón y Cajal (299 m)
+  lat: 40.45287
+  lon: -3.66396
+  start: 600
+  end: 2400
+- id: busy_6
+  edge: '11102353'
+  label: Calle de Costa Rica (257 m)
+  lat: 40.45854
+  lon: -3.67623
+  start: 600
+  end: 2400
+- id: busy_7
+  edge: '4297189'
+  label: Puente de Costa Rica (130 m)
+  lat: 40.46009
+  lon: -3.66503
+  start: 600
+  end: 2400
+- id: busy_8
+  edge: '44334521'
+  label: Avenida de Alberto Alcocer (262 m)
+  lat: 40.45864
+  lon: -3.67776
+  start: 600
+  end: 2400
+- id: busy_9
+  edge: '43798328'
+  label: Calle de Costa Rica (221 m)
+  lat: 40.45858
+  lon: -3.66995
+  start: 600
+  end: 2400
+- id: busy_10
+  edge: 43798334#1
+  label: Calle del Príncipe de Vergara (299 m)
+  lat: 40.4532
+  lon: -3.67734
+  start: 600
+  end: 2400
+- id: busy_11
+  edge: 43798329#1
+  label: Calle de Costa Rica (162 m)
+  lat: 40.4584
+  lon: -3.67256
+  start: 600
+  end: 2400
+- id: busy_12
+  edge: 13026108#2
+  label: Calle de Nicaragua (255 m)
+  lat: 40.4578
+  lon: -3.67034
+  start: 600
+  end: 2400

@@ -1,0 +1,28 @@
+# Incident (road closure) sites used in the controlled experiments.
+# Selected by screening the 10 most-used non-roundabout edges at peak demand
+# (see docs/METHODOLOGY.md, "Closure-site selection"): one mild, one
+# moderate and one severe site, all with few trips that lose every route.
+# Coordinates are WGS84 midpoints of the SUMO edge (OSM geometry).
+network_id: greater_noida
+sites:
+  - id: mild
+    edge: "652138105"
+    label: "Tertiary connector (575 m), NE of Pari Chowk"
+    lat: 28.47102
+    lon: 77.51281
+    start: 600
+    end: 2400
+  - id: moderate
+    edge: "63223299#0"
+    label: "Tertiary sector road leaving a roundabout, N of Pari Chowk"
+    lat: 28.47237
+    lon: 77.51588
+    start: 600
+    end: 2400
+  - id: severe
+    edge: "1392918733#0"
+    label: "Secondary road leaving the Pari Chowk roundabout"
+    lat: 28.46566
+    lon: 77.51100
+    start: 600
+    end: 2400

@@ -1,0 +1,9 @@
+{
+  "browser": "157.0.8103.79",
+  "checks": {
+    "live-map-controls": {
+      "passed": true,
+      "evidence": "Toggled vehicle, queue, signal and place layers, pollutants, colours, basemap mode and road details"
+    }
+  }
+}

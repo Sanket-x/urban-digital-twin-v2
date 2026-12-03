@@ -1,0 +1,37 @@
+{
+  "intervention": "Use departure lanes that minimise later lane changes at queued multi-lane artificial boundary edges <15 m",
+  "boundary_edges": {
+    "1002417847": {
+      "edge": "1002417847",
+      "name": "Avenida de Alberto Alcocer",
+      "lanes": 4,
+      "scheduled": 2246,
+      "never_inserted": 1220,
+      "length_m": 9.58
+    },
+    "1146841668": {
+      "edge": "1146841668",
+      "name": "Calle del Pr\u00edncipe de Vergara",
+      "lanes": 4,
+      "scheduled": 1873,
+      "never_inserted": 715,
+      "length_m": 11.76
+    }
+  },
+  "vehicles_affected": 4119,
+  "progress_rule": "Proceed past seed 1 when calibration passes at least as many roads, total missed entries fall, teleports do not increase, and there are zero collisions",
+  "validation_minimum": 29,
+  "validation_roads": 33,
+  "heldout_labels_used_for_selection": false,
+  "inputs": {
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/actuated.add.xml": "0696726de444ddb5402003b722b9f18507e48ddbb523ee48e6600724f0fe4314",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/completion_short_entries/route_aware_departure.rou.xml": "ab180e33ad6eb7443101dedd02eefe7159caa8826ca29194987e20a5bcba7d14",
+    "reports/madrid_core/completion_checks/movement_passages.json": "31cb29b4c7063e1032829e27b6a82cf0f47a8bea0d617235628456368ad5b2aa",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/result.json": "f6d446c542294d7165e410fecb2e1108ffce7a1dbaab6ab291129603ce6fff50",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/result.json": "a7917892124f58940c7a15f68dc99737e06d5524ae71dbac3756b91a004a3733",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/result.json": "3c8e0bd4dd5f3f7512f0748f3b6ff87c64e1346162c63b7e76db85e05ab8b5b3",
+    "scripts/madrid_short_entry_validation.py": "62252531c55984691fd087d448de86948782549294e8eaf3e34d07f368a2b412"
+  }
+}

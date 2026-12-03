@@ -1,0 +1,7 @@
+site,demand_level,response,compliance,period,min_gain
+mild,medium,dynamic,1.0,180.0,0.1
+mild,peak,dynamic,0.25,180.0,0.25
+moderate,medium,dynamic,0.5,180.0,0.1
+moderate,peak,dynamic,0.75,180.0,0.25
+severe,medium,broadcast,,,
+severe,peak,none,,,

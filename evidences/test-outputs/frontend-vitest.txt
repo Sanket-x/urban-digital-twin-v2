@@ -1,0 +1,9 @@
+
+ RUN  v4.1.12 D:/Projectss/urban-digital-twin/frontend
+
+
+ Test Files  3 passed (3)
+      Tests  15 passed (15)
+   Start at  07:55:00
+   Duration  1.36s (transform 275ms, setup 0ms, import 581ms, tests 107ms, environment 0ms)
+

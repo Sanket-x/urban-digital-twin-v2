@@ -1,0 +1,55 @@
+{
+  "inputs": {
+    "scripts/madrid_scenario_stress.py": "482a1298df83a55665e8ef8aca94c637a0654b43e05ca7d122b8c478a4c25528",
+    "config/madrid.yaml": "c29e414d044d49c4d8a75be27be8353c7de17e439431f741d303e3c3b8f3f64c",
+    "scenarios/incident_sites_madrid_core.yaml": "00ddd7fa04d32df96358881b354c4113e92fb8a9c1ac320bd9241bb970cf7fac",
+    "networks/madrid_core/observed_demand.json": "fdb5a014a82e80e2c47e068c0c51182d8ab7eba581a81fdcd5c908da190bfe05",
+    "networks/madrid_core/network.net.xml": "8eab65b82984b0bedb5c4cd2b5474240def1764b09cdbc1b504ad2e42fca1d8b",
+    "networks/madrid_core/demand_routes.csv": "3a27d9a4451bbad4330c867720ff0f446dc78229763aab6d842ecaa676d71479",
+    "networks/madrid_core/signal_plans/actuated.add.xml": "37277b9d9d1cf25a3a1496f4f5c9eaf1624c3f8935b45bf24904682289029990",
+    "src/simulation/runner.py": "b4e75d968d9502e7c188dcd7177d3e1c4a867b1d3aac1dbe8d96b47ebba502a7",
+    "src/data/demand.py": "992c3374c463dba3beb666a4bab4245855cf99bf52c64711eab7414b78e59fc9",
+    "src/simulation/vtypes.py": "3b05a777f1018c7637587a4acde5ffc5d0a0ea28f221eea989eaa8d9eee81648",
+    "config/weather_calibration.json": "9c64dd6b542dd810efe42161c3b8ef26a74e960638991817d13b486e6d0d33ed"
+  },
+  "seeds": [
+    11,
+    12,
+    13
+  ],
+  "contexts": {
+    "clear": [
+      1.0,
+      "clear"
+    ],
+    "demand_plus_10": [
+      1.1,
+      "clear"
+    ],
+    "demand_plus_20": [
+      1.2,
+      "clear"
+    ],
+    "light_rain": [
+      1.0,
+      "light_rain"
+    ],
+    "heavy_rain": [
+      1.0,
+      "heavy_rain"
+    ]
+  },
+  "site": {
+    "id": "showcase",
+    "edge": "137355366#1",
+    "label": "Calle del Príncipe de Vergara (96 m)",
+    "lat": 40.45732,
+    "lon": -3.67699,
+    "start": 600,
+    "end": 2400
+  },
+  "nominal_vph": 6300,
+  "network_calibrated": false,
+  "weather": "Presets, no measured wet-hour calibration",
+  "comparison": "Same context and seed; delay improves and unserved trips do not increase"
+}

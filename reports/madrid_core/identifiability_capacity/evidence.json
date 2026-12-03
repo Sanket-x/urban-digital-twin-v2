@@ -1,0 +1,261 @@
+{
+  "protocol": {
+    "constraint": "All 131 calibration-road GEH values below 5; nonnegative path flows",
+    "geh_constraint": 4.999,
+    "total_demand_upper_bound_veh_h": 47542.82385,
+    "cap_basis": "1.5 times the calibration-fitted hourly demand, without using held-out counts",
+    "link_capacity": "Generous upper bound of 2200 veh/h/lane on every road; does not model signal capacity or establish simulated feasibility",
+    "routes": 5817,
+    "heldout_counts_used_in_constraints": false,
+    "inputs": {
+      "experiments/madrid/milestones/m1_2026-11-03/demand/fitted_0800_0900.rou.xml": "4a8824da4a7cb1179ff8f8f9a817dca970f7492023c756a18d344f97d5150f8a",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+      "experiments/madrid/milestones/m1_2026-11-03/network/network.net.xml": "f875d88215fc4e68517576f036b83ccaec21a0490959970168672c3b405b3178",
+      "scripts/madrid_identifiability_capacity.py": "ac142b34c0c5e950d0f49f8d40b39f1e2ccb1c01fc2033b8ac8df3bc775ee54f"
+    }
+  },
+  "calibration_feasible": true,
+  "roads": [
+    {
+      "edge": "-1052240647#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2111.070413227175,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "-11477601#3",
+      "minimum_vph": 0.0,
+      "maximum_vph": 1715.9798025675218,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "-11506260#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 4001.26747628754,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "-23573002#0",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2200.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "-246703514#0",
+      "minimum_vph": 0.0,
+      "maximum_vph": 4483.909927737703,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "-419117853#0",
+      "minimum_vph": 0.0,
+      "maximum_vph": 4400.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "-67497991#1",
+      "minimum_vph": 331.8481636404665,
+      "maximum_vph": 1801.2674762875404,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "1118034049#3",
+      "minimum_vph": 125.01136385236889,
+      "maximum_vph": 8800.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "11506260#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 4105.4321406474555,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "1223750178",
+      "minimum_vph": 0.0,
+      "maximum_vph": 6600.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "1344405350#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 1981.6308936681792,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "15101241#5",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2199.9999999999995,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "154695627#0",
+      "minimum_vph": 434.55101638071903,
+      "maximum_vph": 2242.682302319684,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "23377658#0",
+      "minimum_vph": 0.0,
+      "maximum_vph": 4278.69509912907,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "23377678#2",
+      "minimum_vph": 0.0,
+      "maximum_vph": 4400.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "23573002#5",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2200.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "241922429#1",
+      "minimum_vph": 142.17069306834395,
+      "maximum_vph": 6600.000000000001,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "24534549#0",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2200.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "246703514#0",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2360.742901694918,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "255327677#3",
+      "minimum_vph": 0.0,
+      "maximum_vph": 1002.1638639313203,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "29144148",
+      "minimum_vph": 0.0,
+      "maximum_vph": 3336.2719961874936,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "29156986#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 3740.077326042819,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "302574189",
+      "minimum_vph": 2177.809578523699,
+      "maximum_vph": 5235.647978761587,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "321514362#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2660.800917178668,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "355507708#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 5195.714985191753,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "355524165#0",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2104.5756732211444,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "359880600#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 275.45497126879513,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "423507432",
+      "minimum_vph": 80.27866544606664,
+      "maximum_vph": 568.7176574242012,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "43798330",
+      "minimum_vph": 848.8199533542083,
+      "maximum_vph": 1819.9259882526073,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "44168192#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 6600.0,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "44884584#9",
+      "minimum_vph": 0.0,
+      "maximum_vph": 2901.2402883748746,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "67497991#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 3668.9250901597798,
+      "minimum_solved": true,
+      "maximum_solved": true
+    },
+    {
+      "edge": "67497997#1",
+      "minimum_vph": 0.0,
+      "maximum_vph": 3904.3906749487496,
+      "minimum_solved": true,
+      "maximum_solved": true
+    }
+  ],
+  "roads_with_range_over_200_vph": 33,
+  "median_range_width_vph": 2901.2402883748746,
+  "interpretation": "Different nonnegative route-flow assignments fit the same known counters but disagree on missing roads; additional information or justified priors are needed",
+  "limitations": [
+    "Conditional on the fixed route pool and demand cap",
+    "Ranges are not confidence intervals",
+    "This does not show that every possible estimator must fail"
+  ],
+  "app_model_replaced": false
+}

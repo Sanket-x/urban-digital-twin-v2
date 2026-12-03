@@ -1,0 +1,39 @@
+{
+  "cv": [
+    {
+      "model": "corridor_per_lane",
+      "geh_lt5_share": 0.35877862595419846,
+      "mae_vph": 266.1763663718954
+    },
+    {
+      "model": "ridge_log_100",
+      "geh_lt5_share": 0.3282442748091603,
+      "mae_vph": 287.88138544850335
+    },
+    {
+      "model": "forest_log",
+      "geh_lt5_share": 0.35877862595419846,
+      "mae_vph": 278.3598973295628
+    },
+    {
+      "model": "extra_log",
+      "geh_lt5_share": 0.32061068702290074,
+      "mae_vph": 267.71360628878125
+    },
+    {
+      "model": "extra_raw",
+      "geh_lt5_share": 0.4122137404580153,
+      "mae_vph": 263.09461567561516
+    },
+    {
+      "model": "hist_poisson",
+      "geh_lt5_share": 0.32061068702290074,
+      "mae_vph": 289.3241980652651
+    }
+  ],
+  "selected": {
+    "model": "extra_raw",
+    "geh_lt5_share": 0.4122137404580153,
+    "mae_vph": 263.09461567561516
+  }
+}

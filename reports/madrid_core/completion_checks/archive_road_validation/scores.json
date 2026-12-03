@@ -1,0 +1,23 @@
+{
+  "stations_mapped": 186,
+  "unused_stations": 8,
+  "eligible_stations": 2,
+  "roads_scored": 0,
+  "per_seed": [
+    {
+      "seed": 1,
+      "roads_scored": 0,
+      "under_geh_5": 0
+    },
+    {
+      "seed": 2,
+      "roads_scored": 0,
+      "under_geh_5": 0
+    },
+    {
+      "seed": 3,
+      "roads_scored": 0,
+      "under_geh_5": 0
+    }
+  ]
+}

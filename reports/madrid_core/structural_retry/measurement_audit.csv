@@ -1,0 +1,8 @@
+id,tipo_elem,nombre,lon,lat,direction,method,edge,edge_type,dist_m,edge_bearing,candidates,set,explicit_turn_counter
+5592,URB,ALFONSO XIII E-O(FRENTE) (PL.JOSE Ma SOLER-STA MªMAGDALENA),-3.6688130854488,40.45960255404677,E-O,direction_code,-282463898#0,highway.tertiary,2.22,310.5,2,calibration,False
+11350,URB,ALFONSO XIII (GIRO A STA MªMAGDALENA)JOSE MªSOLER-STA MªMAGDA.),-3.66879200097376,40.45962446070473,,nearest,-282463898#0,highway.tertiary,0.8,310.5,2,calibration,True
+3912,URB,Ramon y Cajal E-O - Pº de los Jacintos -Alfonso XIII,-3.66649444844553,40.45240243941892,E-O,direction_code,355507708#1,highway.secondary,1.23,261.0,4,validation,False
+11352,URB,Ramon y Cajal E-O(Giro izqda a Alfonso XIII) - Pº de los Jacintos -Alfonso XIII,-3.6664722728952,40.45236025708575,E-O,direction_code,355507708#1,highway.secondary,3.7,261.0,4,validation,True
+4626,URB,(TACTICO) GIRO IZQUIERDA EUGENIO SALAZAR,-3.67344033467796,40.44462711281283,,nearest,255327663#5,highway.tertiary,1.1,51.8,6,calibration,True
+5545,URB,Alberto Alcocer E-O - V.Andrés Belaunde-Pº Habana(Giro E-S),-3.68113646064586,40.45859362010748,E-O,direction_code,44334522#1,highway.secondary,5.54,268.9,2,calibration,True
+5575,URB,Alberto Alcocer E-O - Víctor Andrés Belaunde-Pº de la Habana,-3.680864337172,40.45867210464212,E-O,direction_code,44334522#1,highway.secondary,2.54,268.9,3,calibration,False

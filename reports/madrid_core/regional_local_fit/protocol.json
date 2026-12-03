@@ -1,0 +1,50 @@
+{
+  "inputs": {
+    "scripts/madrid_regional_local_fit.py": "a09cd6e68e1c26f99f2174c3fc5f2cefd79659837eb7b5c4900d3290eb3613ff",
+    "src/experiments/local_route_problem.py": "77a2b78ec2b8dbc31b33a038e4852b1569e3ed8d928e2a6accb4114189e91245",
+    "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+    "reports/madrid_core/regional_prior/evidence.json": "da9e4f63590dc65dc984ec3d8bfeed1c8b2dd96b3b699522e3412137698f3182",
+    "reports/madrid_core/regional_prior/updated_survey_prior.rou.xml": "25ef4125cefd6a1de0bb77bfd7591c56c99e16c6ec62bae94b14baad686215ae",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+    "experiments/madrid/v6/base_wa/pool.rou.xml": "1b598495203003778bef4f90076af41c3884138ffc4d5413c3bd48053d1ccf83",
+    "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+    "reports/madrid_core/wide_sensor_fit/crossvalidated_counts.csv": "fd20e5c77a4499bbccf7eeeea35d7e4db89286368aed4101d8ffdc28a088162d",
+    "reports/madrid_core/wide_sensor_fit/estimates.csv": "63fb4f3d30909e30434b3a229c1fb2ed1092bd1b4a326f5224547b4549442759"
+  },
+  "candidates": [
+    {
+      "regional_share": 0.0,
+      "pseudo_weight": 3.0
+    },
+    {
+      "regional_share": 0.0,
+      "pseudo_weight": 30.0
+    },
+    {
+      "regional_share": 0.5,
+      "pseudo_weight": 3.0
+    },
+    {
+      "regional_share": 0.5,
+      "pseudo_weight": 30.0
+    },
+    {
+      "regional_share": 1.0,
+      "pseudo_weight": 3.0
+    },
+    {
+      "regional_share": 1.0,
+      "pseudo_weight": 30.0
+    }
+  ],
+  "selection": "5-fold original calibration-road GEH share, then MAE, seed 7",
+  "regional_stage": "Uses only outside counters; no local calibration or held-out labels",
+  "local_pseudo_counts": "Fold-excluded estimator for CV, excluded-road estimator for final fit",
+  "heldout_counts_fit_or_select": false,
+  "KL_weight": 0.03,
+  "temporary_weight": 1,
+  "scope": "Development route estimation; actual SUMO validation required",
+  "app_model_replaced": false
+}

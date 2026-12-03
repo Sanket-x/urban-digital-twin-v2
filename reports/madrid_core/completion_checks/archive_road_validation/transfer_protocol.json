@@ -1,0 +1,88 @@
+{
+  "study": "Additional geographically independent check for source-coded M-30 transfers",
+  "window": "08:00\u201309:00 Madrid local time on nonholiday weekdays, April\u2013October 2026",
+  "interpretation": "Historical label availability was checked in development; road match uses map topology and code only. Times overlap the fit at other roads.",
+  "minimum_complete_mornings": 8,
+  "station_code_source": "https://datos.madrid.es/FWProjects/egob/Catalogo/Transporte/Trafico/Ficheros/ManualVisualizaci%C3%B3nUbicaci%C3%B3nDispositivos.pdf",
+  "cohort": [
+    {
+      "id": 10171,
+      "name": "PM20394",
+      "edge": "4297457"
+    }
+  ],
+  "topology_review": [
+    {
+      "id": 10171,
+      "name": "PM20394",
+      "edges": [
+        {
+          "edge": "219295613",
+          "distance_m": 7.25,
+          "bearing": 353.3,
+          "in_roles": [
+            "main"
+          ],
+          "out_roles": [
+            "main"
+          ],
+          "matches_code": false
+        },
+        {
+          "edge": "4297457",
+          "distance_m": 1.03,
+          "bearing": 357.5,
+          "in_roles": [
+            "main"
+          ],
+          "out_roles": [
+            "service"
+          ],
+          "matches_code": true
+        }
+      ]
+    },
+    {
+      "id": 10297,
+      "name": "PM10293",
+      "edges": [
+        {
+          "edge": "178245592",
+          "distance_m": 11.2,
+          "bearing": 162.0,
+          "in_roles": [],
+          "out_roles": [
+            "service"
+          ],
+          "matches_code": false
+        },
+        {
+          "edge": "29144168",
+          "distance_m": 0.3,
+          "bearing": 154.4,
+          "in_roles": [],
+          "out_roles": [
+            "main"
+          ],
+          "matches_code": false
+        }
+      ]
+    }
+  ],
+  "inputs": {
+    "reports/madrid_core/completion_checks/archive_road_validation/protocol.json": "1e2e023a3cf3b02ae60bc2e1e3720be89c8101c884e42ccdf3a78e85185e83b0",
+    "reports/madrid_core/completion_checks/archive_road_validation/station_screen.csv": "7596c2758adee8b914cfcd8923e5c7be944658b1ff3767a754000d5775737104",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "scripts/madrid_transfer_road_validation.py": "798fa7f07ad59ff7644721fdf5007b87b2723d61b2ae52852ab1ad21fb819ba2",
+    "data/raw/madrid/traffic/04-2026.zip": "d9dcd8ed4cf17c75cd28b79704d1e286c7fd7547c056967560fe419277c0476c",
+    "data/raw/madrid/traffic/05-2026.zip": "cf7ed5db95d33623c4dcc31e78c2be6fa1bf4d5958ffca64a13624dc351a6c8b",
+    "data/raw/madrid/traffic/06-2026.zip": "f605b6bda216f99385b6ca8ffdf1ee25c3cf9952bf9dfa4015d38f79d32d023d",
+    "data/raw/madrid/traffic/07-2026.zip": "053a2306b71c5e5d64d05dfa8f1c8508a793fbde808a110e2618b4e0fd7bb27e",
+    "data/raw/madrid/traffic/08-2026.zip": "a5baada19dab854dab8b8c955e3d54ec403c4d35d23c8c69ed708571673140bc",
+    "data/raw/madrid/traffic/09-2026.zip": "3167f6d0e60de2c77fe8deb50f3e17e03e0c7421f7efb8b781b8c583d7d05dfd",
+    "data/raw/madrid/traffic/10-2026.zip": "62ad3308180ff5495ca3978fd5c18e0cec5c9cc20a493740f4a025b96c16f6ed",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/sim_edgedata.xml": "f7f61388c770820c8288fe4e22cbb46c6752763e07bb19c628e2bb19f5eb3a70",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/sim_edgedata.xml": "3cb111bc3979c42471df18c205596e3405265c24cf5a490e27c748681b33a099",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/sim_edgedata.xml": "8ca77ba1456ea00b858cf63caa18a5772f6ff956c57314d27126e8b0e9c5e696"
+  }
+}

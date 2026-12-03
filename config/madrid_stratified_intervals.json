@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "created_date": "2026-11-16",
+  "point_models": "Frozen April-July fits selected with August outcomes; no refit",
+  "method": "Separate daytime and nighttime 80th-percentile absolute residual radii",
+  "daytime": "Forecast target's Madrid local hour >=7 and <20",
+  "window_days": 7,
+  "min_samples": 100,
+  "quantile": 0.8,
+  "quantile_method": "higher",
+  "availability": "Target time strictly before the forecast issue day's midnight",
+  "fallback": "Same-period August residual 80th percentile at the relevant detector cohort",
+  "targets": ["count", "ocupacion", "vmed"],
+  "horizons_minutes": [15, 30],
+  "acceptance_overall_and_each_period": [0.78, 0.82],
+  "development": "September core and previously inspected transfer cohort; retrospective evaluation",
+  "confirmation": "Core detectors, October 1-31, 2026, if official data become available",
+  "confirmation_start": "2026-10-01",
+  "confirmation_end_exclusive": "2026-11-01",
+  "clock_quality": "Exclude ambiguous or nonexistent Europe/Madrid local clock labels",
+  "limitations": ["No formal conditional coverage guarantee under drift", "Same-month development is not independent confirmation"]
+}

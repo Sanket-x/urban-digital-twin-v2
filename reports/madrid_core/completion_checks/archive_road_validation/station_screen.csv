@@ -1,0 +1,194 @@
+id,tipo_elem,nombre,lon,lat,direction,method,edge,edge_type,dist_m,edge_bearing,candidates,way,unused,direction_supported,named_movement,eligible
+6650,M30,PM10341,-3.66342052337203,40.45452336912739,,nearest,178245584,highway.motorway,0.07,175.2,2,178245584,False,False,False,False
+6728,M30,PM20442,-3.6606796420968,40.4457675757983,,nearest,222576014-AddedOnRampEdge,highway.motorway,1.11,338.8,2,222576014,False,False,False,False
+10171,M30,PM20394,-3.66271535015934,40.4515489197079,,nearest,4297457,highway.motorway_link,1.03,357.5,2,4297457,True,False,False,False
+10175,M30,PM10471,-3.66055504055223,40.44434387033162,,nearest,302574189,highway.motorway,0.24,156.9,1,302574189,False,True,False,False
+10079,URB,Marcenado S-N - San Ernesto -Pl.Virgen Guadalupana,-3.67439817367309,40.45071109331639,S-N,direction_code,-11476781#0,highway.residential,0.66,351.0,2,11476781,False,True,False,False
+3606,URB,"Serrano, 218 N-S - Pl. Republica del Salvador-Concha Espina",-3.68091933805558,40.45250586284698,N-S,direction_code,1052240659,highway.tertiary,2.36,185.9,8,1052240659,False,True,False,False
+3474,URB,LOPEZ DE HOYOS E-O(MARCENADO-EUGENIO SALAZAR),-3.67278452295668,40.44507206784196,E-O,direction_code,-255327663#8,highway.tertiary,0.16,230.3,2,255327663,False,True,False,False
+4628,URB,"LOPEZ DE HOYOS, 125 E-O(RAMOS CARRION-MARCENADO)",-3.67092331644569,40.44624786323064,E-O,direction_code,-255327663#14,highway.tertiary,0.11,230.7,2,255327663,False,True,False,False
+3400,URB,"CLARA DEL REY, 23 N-S(SANTA RITA-SANTA HORTENSIA)",-3.66826525621412,40.4453368015844,N-S,direction_code,44884584#5,highway.residential,0.42,192.1,1,44884584,False,True,False,False
+4638,URB,CORAZON DE MARIA S-N(SANTA RITA-RAMOS CARRION),-3.66679019161589,40.44570831469054,S-N,direction_code,1296292679,highway.tertiary,2.82,10.6,2,1296292679,False,True,False,False
+4639,URB,CORAZON DE MARIA S-N(RAMOS CARRION-LUIS SALAZAR),-3.66651612454566,40.44670338603554,S-N,direction_code,925402571#0,highway.tertiary,1.79,11.6,3,925402571,False,True,False,False
+10039,URB,CLARA DEL REY N-S (LUIS SALAZAR -RAMOS CARRION),-3.66779678172266,40.44710563941631,N-S,direction_code,44884584#0,highway.residential,0.75,191.4,1,44884584,False,True,False,False
+4640,URB,RAMOS CARRION E-O (CORAZON DE MARIA -CLARA DEL REY),-3.66722176446982,40.44640648080559,E-O,direction_code,15102834#1,highway.residential,0.68,281.6,1,15102834,False,True,False,False
+4642,URB,"ALFONSO XIII, 35 N-S(RAMON Y CAJAL-LUIS LARRAINZA)",-3.66759824829047,40.45167718455829,N-S,direction_code,44298326,highway.tertiary,1.06,179.3,2,44298326,False,True,False,False
+10041,URB,CANILLAS E-O(CORAZON DE MARIA-CLARA DEL REY),-3.6677680423975,40.44363429057301,E-O,direction_code,15090777#1,highway.residential,0.36,281.3,1,15090777,False,True,False,False
+4647,URB,SANTA HORTENSIA E-O(CORAZON DE MARIA-CLARA DEL REY),-3.66866150210982,40.44441191690282,E-O,nearest,15101241#5,highway.residential,1.93,100.4,1,15101241,False,True,False,False
+10042,URB,CLARA DEL REY N-S (SANTA HORTENSIA -CANILLAS),-3.66881022348911,40.44350103270811,N-S,direction_code,44884584#9,highway.residential,2.66,196.2,1,44884584,False,True,False,False
+5592,URB,ALFONSO XIII E-O(FRENTE) (PL.JOSE Ma SOLER-STA MªMAGDALENA),-3.6688130854488,40.45960255404677,E-O,direction_code,-282463898#0,highway.tertiary,2.22,310.5,2,282463898,False,True,True,False
+5593,URB,ALFONSO XIII E-O (STA.Ma MAGDALENA-CRUCERO 25 DE MAYO),-3.67067914035766,40.46019642991894,E-O,direction_code,-67497997#1,highway.tertiary,0.01,273.7,2,67497997,False,True,False,False
+5594,URB,ALFONSO XIII E-O (PARAGUAY-TORPEDERO TUCUMAN),-3.67276748208717,40.46028241094606,E-O,direction_code,-67497991#1,highway.tertiary,0.26,273.6,2,67497991,False,True,False,False
+5595,URB,ALFONSO XIII O-E (CHILE-PUERTO RICO),-3.67523847511989,40.46033460209116,O-E,direction_code,11506260#1,highway.tertiary,0.73,93.4,2,11506260,False,True,False,False
+5596,URB,ALFONSO XIII O-E (PUERTO RICO-PARAGUAY),-3.67279067119123,40.46023498249571,O-E,direction_code,67497991#1,highway.tertiary,0.78,93.6,2,67497991,False,True,False,False
+5599,URB,COLOMBIA E-O (NICARAGUA-VICTOR DE LA SERNA),-3.67116255138311,40.45695432252745,E-O,direction_code,13026060#3,highway.residential,1.07,260.3,2,13026060,False,True,False,False
+5600,URB,PUERTO RICO N-S (NICARAGUA-COLOMBIA),-3.67443779298976,40.4574992030805,N-S,direction_code,241922432#3,highway.residential,2.67,181.8,1,241922432,False,True,False,False
+5603,URB,URUGUAY O-E (PL.REPUBLICA ECUADOR-PUERTO RICO),-3.67502795865843,40.45513567306723,O-E,direction_code,241764572#2,highway.residential,0.79,94.4,2,241764572,False,True,False,False
+11350,URB,ALFONSO XIII (GIRO A STA MªMAGDALENA)JOSE MªSOLER-STA MªMAGDA.),-3.66879200097376,40.45962446070473,,nearest,-282463898#0,highway.tertiary,0.8,310.5,2,282463898,False,False,True,False
+5621,URB,(TACTICO) PARAGUAY S-N (COSTA RICA-ALFONSO XIII),-3.67169221426067,40.46005320901059,S-N,direction_code,256101492#1,highway.residential,0.06,3.9,2,256101492,False,True,False,False
+6010,URB,Arturo Soria - Emeterio Castaños-Allende Salazar,-3.66336215064066,40.46137975507855,,unmatched,,,,,0,,False,False,False,False
+6011,URB,Arturo Soria - Emilio Rubin-Pablo Vidal,-3.66208886732253,40.46050358575833,,nearest,44334526#1,highway.primary,0.91,132.6,2,44334526,False,False,False,False
+6012,URB,Arturo Soria - Navarro Amandi-López de Hoyos,-3.66027461593225,40.45960581919768,,nearest,551621828#2,highway.primary,0.49,312.1,2,551621828,False,False,False,False
+6013,URB,Arturo Soria - Santo Ángel-López de Hoyos,-3.65896011182473,40.45863244539671,,nearest,1052240670,highway.primary,2.94,327.7,3,1052240670,False,False,False,False
+6029,URB,López de Hoyos - Pedro Salinas-Arturo Soria,-3.66032544935021,40.45807620835856,,nearest,355775234#4,highway.tertiary,0.45,18.5,2,355775234,False,False,False,False
+10112,URB,Arturo Soria - Pablo Vidal - Vicente Muzas,-3.6608250522756,40.45965814329058,,nearest,44168253#0,highway.primary,0.69,132.0,1,44168253,False,True,False,False
+6038,URB,Torrelaguna  - Arturo Baldasano-José Silva,-3.66066063966675,40.45483904799362,,nearest,355775235#7,highway.tertiary,1.32,174.1,2,355775235,False,False,False,False
+6039,URB,Torrelaguna  - Av. Ramón y Cajal-Acceso M30,-3.66061952392751,40.45327036345435,,nearest,23377652#1,highway.tertiary,0.42,177.5,2,23377652,False,False,False,False
+6040,URB,Torrelaguna  - Sorzano-Acceso M30,-3.65947519202028,40.4510183564609,,nearest,23377658#0,highway.tertiary,0.6,316.8,4,23377658,False,False,False,False
+6041,URB,Av. Ramón y Cajal  - Puente M30-Torrelaguna,-3.66234420216313,40.45331433751642,,nearest,44168192#1,highway.secondary,0.72,70.9,2,44168192,False,False,False,False
+6042,URB,José Silva  - Agastia-Torrelaguna,-3.65918846960081,40.45447348211314,,unmatched,,,,,0,,False,False,False,False
+6043,URB,Normas  - M30-Torrelaguna,-3.66179333534448,40.45176783977772,,nearest,354894235,highway.motorway_link,1.83,81.8,2,354894235,False,False,False,False
+10110,URB,Arturo Soria - Navarro Amandi - Emilio Rubin,-3.66135203497327,40.46031502385569,,nearest,154695627#0,highway.primary,1.48,310.6,3,154695627,False,False,False,False
+10168,URB,Arturo Soria - Emilio Rubin - Emeterio Castaños,-3.66274367264502,40.46112223606499,,nearest,11349872,highway.primary,0.5,305.3,1,11349872,False,True,False,False
+5562,URB,Serrano S-N - Rodríguez Marín-Pl.República Ecuador,-3.67823261252647,40.45436153194929,S-N,direction_code,13029189#8,highway.tertiary,3.27,49.8,2,13029189,False,True,False,False
+5563,URB,Uruguay E-O - Chile-Pl.República Ecuador,-3.67624807183194,40.45523157929694,E-O,direction_code,-241764572#1,highway.residential,0.54,274.2,2,241764572,False,True,False,False
+5567,URB,Fray Bernardino Sahagún O-E - Manuel Benedito-Menendez Pidal,-3.68202476476413,40.46091027974022,O-E,direction_code,47276276#1,highway.residential,1.62,123.9,6,47276276,False,True,False,False
+5569,URB,Pº de la Habana S-N - Ntra.Sra.de Luján-Honduras,-3.68142514191437,40.45935583288131,S-N,direction_code,241924364#3,highway.tertiary,0.24,26.9,2,241924364,False,True,False,False
+5571,URB,Pº de la Habana N-S - Honduras -Domingo Fernández,-3.68145520600418,40.4593892290875,N-S,direction_code,-241924364#3,highway.tertiary,0.97,206.9,2,241924364,False,True,False,False
+5617,URB,Pte Costa Rica E-O(Entrada Túnel) - Arturo Soria-José Mª Soler,-3.66632799463554,40.4596593424961,E-O,direction_code,43798322,highway.secondary,0.32,250.0,5,43798322,False,True,False,False
+5618,URB,Pte Costa Rica O-E(Salida Túnel) - José MªSoler-Arturo Soria,-3.6662265346038,40.45961691929011,O-E,direction_code,246705624,highway.secondary,3.06,71.9,3,246705624,False,True,False,False
+7093,URB,Acceso M-30(Túnel)E-O - M-30-Pl.José MªSoler,-3.66721351825222,40.4599849181573,E-O,direction_code,29144160,highway.motorway_link,3.9,210.7,2,29144160,False,True,False,False
+5586,URB,Acceso M-30 N-E(Superficie) - M-30 Norte-Pl.José Mª Soler,-3.66734062686532,40.4601736086182,,nearest,166028522,highway.motorway_link,0.61,211.4,2,166028522,False,False,False,False
+7092,URB,Acceso M-30 N-E(Túnel) - M-30 Norte-Pl.José Mª Soler,-3.66718667147962,40.4601051386737,,nearest,29144160,highway.motorway_link,0.87,210.7,4,29144160,False,False,False,False
+5619,URB,Acceso M-30 S-E(Túnel) - M-30 Sur-Pl.José Mª Soler,-3.66709771874728,40.4600715751512,,nearest,29144163,highway.motorway_link,0.49,210.2,4,29144163,False,False,False,False
+6653,M30,PM10344,-3.6635731152302,40.45446354712477,,nearest,29144170,highway.motorway_link,1.16,177.7,2,29144170,False,False,False,False
+6654,M30,PM10401,-3.66268997613051,40.44983775339322,,nearest,246705627,highway.motorway,1.47,168.9,1,246705627,False,True,False,False
+6655,M30,PM10402,-3.66294816479109,40.44980228734966,,nearest,246705619,highway.motorway,0.2,170.3,1,246705619,False,True,False,False
+6656,M30,,-3.66132047593148,40.44568127568839,,nearest,302574189,highway.motorway,1.01,162.3,1,302574189,False,True,False,False
+6657,M30,,-3.66155452451051,40.44566559790415,,nearest,192162068,highway.motorway,0.88,164.9,3,192162068,True,False,False,False
+6726,M30,PM20412,-3.66231028074641,40.45033081173731,,nearest,241919502,highway.motorway,1.66,351.8,2,241919502,False,False,False,False
+6727,M30,PM20441,-3.66093589530049,40.4456585444421,,nearest,112081136,highway.motorway,3.02,338.8,1,112081136,True,True,False,True
+3910,URB,"Ramon y Cajal, 7 E-O - Principe Vergara-Marcenado",-3.67570449112669,40.45166558813806,E-O,direction_code,317919404#0,highway.secondary,1.35,270.8,2,317919404,False,True,False,False
+3911,URB,"Principe Vergara, 207 S-N - Pradillo-Ramon y Cajal",-3.67768229804357,40.45017043438015,S-N,direction_code,31783668#1,highway.secondary,0.34,5.2,2,31783668,False,True,False,False
+3460,URB,"Alfonso XIII, 51 N-S - Alhelies-Ramon y Cajal",-3.66736231209613,40.45303712551161,N-S,direction_code,-44168188#1,highway.tertiary,0.84,188.7,2,44168188,False,True,False,False
+3461,URB,"Ramon y Cajal, 69 O-E - Gabriel Galan-Alfonso XIII",-3.6684267354175,40.45239203587277,O-E,direction_code,355524169#1,highway.secondary,1.83,96.6,2,355524169,False,True,False,False
+3912,URB,Ramon y Cajal E-O - Pº de los Jacintos -Alfonso XIII,-3.66649444844553,40.45240243941892,E-O,direction_code,355507708#1,highway.secondary,1.23,261.0,1,355507708,False,True,False,False
+3913,URB,Principe Vergara N-S - Pl. Republica Ecuador-Concha Espina,-3.67745115195773,40.45310461789502,N-S,direction_code,-43798334#1,highway.secondary,1.54,185.7,2,43798334,False,True,False,False
+3917,URB,Ramon y Cajal E-O - Principe Vergara-Rodriguez Marin,-3.67822463792592,40.45169669643742,E-O,direction_code,-355524165#0,highway.secondary,0.94,271.0,2,355524165,False,True,False,False
+3919,URB,Ramon y Cajal O-E - La Pedriza-Padre Claret,-3.66647243580769,40.45227429407131,O-E,direction_code,45756905#2,highway.secondary,0.62,85.2,1,45756905,False,True,False,False
+3920,URB,Alfonso XIII S-N - Carlos Pereira-Ramon y Caja,-3.66753224247289,40.45138808630325,S-N,direction_code,-44298326,highway.tertiary,2.49,359.3,2,44298326,False,True,False,False
+3921,URB,Ramon y Cajal(En el Puente) E-O - M-30 -Pº de los Jacintos,-3.66388979236326,40.45300783538192,E-O,direction_code,4683661#2,highway.secondary,1.05,251.0,1,4683661,False,True,False,False
+3922,URB,Padre Claret S-N - Carlos Pereyra-Ramon y Cajal,-3.66548952151846,40.45200131359,S-N,direction_code,355524174#0,highway.residential,0.36,355.6,1,355524174,False,True,False,False
+3923,URB,Principe Vergara S-N - Sanchez Pacheco-Pl. Cataluña,-3.67803440238758,40.44691477766,S-N,direction_code,1118034049#3,highway.secondary,0.85,5.4,1,1118034049,False,True,False,False
+3924,URB,Doctor Arce S-N - Estevez-Pl. Cataluña,-3.6801890307997,40.4477284292019,S-N,direction_code,341243691#4,highway.tertiary,1.57,46.7,4,341243691,False,True,False,False
+3604,URB,(TACTICO) Pl. Cataluña S-N - Extensiones Grupo 7,-3.67754754828595,40.44879349124124,S-N,direction_code,44336481#1,highway.tertiary,1.48,12.0,5,44336481,False,True,False,False
+11352,URB,Ramon y Cajal E-O(Giro izqda a Alfonso XIII) - Pº de los Jacintos -Alfonso XIII,-3.6664722728952,40.45236025708575,E-O,direction_code,355507708#1,highway.secondary,3.7,261.0,2,355507708,False,True,True,False
+3605,URB,(TACTICO) Alhelies E-O - Alfonso XIII-Los Narcisos,-3.66659062361282,40.45489195663916,E-O,direction_code,13027992#4,highway.residential,1.43,270.7,2,13027992,False,True,False,False
+10078,URB,Puerto Rico N-S - Uruguay -Pl. Virgen Guadalupana,-3.67453073490926,40.45277397565359,N-S,direction_code,241922432#6,highway.residential,0.1,184.1,1,241922432,False,True,False,False
+3741,URB,LOPEZ DE HOYOS O-E(CARTAGENA-JUAN B. TOLEDO),-3.67517940547873,40.44336714501468,O-E,unmatched,,,,,0,,False,False,False,False
+4625,URB,LOPEZ DE HOYOS E-O(JUAN B. TOLEDO-CARTAGENA),-3.67542883427902,40.44321370983441,E-O,unmatched,,,,,0,,False,False,False,False
+4626,URB,(TACTICO) GIRO IZQUIERDA EUGENIO SALAZAR,-3.67344033467796,40.44462711281283,,nearest,255327663#5,highway.tertiary,1.1,51.8,2,255327663,False,False,True,False
+3689,URB,SANTA HORTENSIA O-E(CLARA DEL REY-CORAZON DE MARIA),-3.66755661995709,40.4442449794389,O-E,direction_code,15101241#8,highway.residential,1.09,102.4,2,15101241,False,True,False,False
+5597,URB,ALFONSO XIII O-E (PARAGUAY-RICARDO CALVO),-3.67072626032148,40.46014389510284,O-E,direction_code,67497997#1,highway.tertiary,0.34,93.7,2,67497997,False,True,False,False
+3773,URB,COLOMBIA O-E (PUERTO RICO-VICTOR DE LA SERNA),-3.67310927280464,40.45695639208343,O-E,direction_code,-137355360#0,highway.residential,1.25,93.6,2,137355360,False,True,False,False
+5601,URB,PUERTO RICO N-S (COLOMBIA-URUGUAY),-3.67421516875843,40.45570735839866,N-S,direction_code,241922432#4,highway.residential,0.26,174.1,1,241922432,False,True,False,False
+6661,M30,PM40463,-3.66356939958395,40.44369789227295,,nearest,77833840,highway.motorway_link,8.4,246.4,1,77833840,False,True,False,False
+6027,URB,Entrada desde M30  - M-30-Arturo Soria,-3.66329252134815,40.46073315577375,,nearest,357539272#0,highway.primary_link,0.7,65.8,1,357539272,False,True,False,False
+4629,URB,"LOPEZ DE HOYOS, 188 O-E(CLARA DEL REY-PANTOJA)",-3.66930082261887,40.44736080773171,O-E,direction_code,255327663#20,highway.tertiary,0.07,45.1,2,255327663,False,True,False,False
+4631,URB,"LOPEZ DE HOYOS, 202 O-E(CLARA DEL REY-CORAZON DE MARIA)",-3.66777711826859,40.44838497314482,O-E,direction_code,255327663#22,highway.tertiary,0.14,54.9,2,255327663,False,True,False,False
+4644,URB,"PRADILLO, 20 O-E(PL.CATALUNA-MARCENADO)",-3.67483602126608,40.44865179097475,O-E,direction_code,14580416#5,highway.tertiary,0.23,90.9,1,14580416,False,True,False,False
+10265,M30,PM10472,-3.6607848678303,40.44427817443004,,nearest,192162071,highway.motorway,0.6,155.4,1,192162071,False,True,False,False
+11282,URB,STA MARIA MAGDALENA N-S,-3.66967754790283,40.46060058420386,N-S,direction_code,-11497851#1,highway.residential,0.14,156.2,2,11497851,False,True,False,False
+5577,URB,Potosi E-O - Víctor Andrés Belaunde-Herreros de Tejada,-3.68016813475239,40.45669275043618,E-O,direction_code,13024990#3,highway.residential,0.63,253.6,2,13024990,False,True,False,False
+5578,URB,Potosi O-E - Pº de la Habana-Ramiro Girón,-3.68077627064116,40.45646682145652,O-E,direction_code,13025073#0,highway.residential,1.93,62.6,4,13025073,False,True,False,False
+4643,URB,(AFOROS) ALFONSO XIII S-N(LOPEZ DE HOYOS-PRADILLO),-3.66726207393535,40.45031841213959,S-N,direction_code,13026808#0,highway.tertiary,10.51,334.6,3,13026808,False,True,False,False
+4645,URB,MARCENADO N-S(SAN ERNESTO-PRADILLO),-3.67400604504767,40.4490888015383,N-S,direction_code,1344405350#1,highway.tertiary,0.8,161.0,4,1344405350,False,True,False,False
+10049,URB,Serrano 206 S-N - Cinca - Turia,-3.68190782898808,40.4507970049718,S-N,direction_code,-11477601#3,highway.tertiary,0.03,27.2,6,11477601,False,True,False,False
+5551,URB,Av.Pio XII S-N - Alfonso XIII-Madre de Dios,-3.67643424916296,40.46083926050918,S-N,direction_code,27098556#1,highway.secondary,1.0,9.2,2,27098556,False,True,False,False
+5611,URB,Rodríguez Marín S-N - Acceso Serrano S-N,-3.6788817222214,40.4530328039303,S-N,direction_code,13025660#4,highway.residential,1.33,356.9,1,13025660,False,True,False,False
+6722,M30,PM20321,-3.66364553042255,40.45721076299096,,nearest,178245552,highway.motorway,0.77,347.2,2,178245552,False,False,False,False
+6723,M30,PM20322,-3.66345123041021,40.45729064733685,,nearest,222576019,highway.motorway,0.23,347.8,1,222576019,False,True,False,False
+10176,M30,PM40462,-3.6626577015445,40.44398063415759,,nearest,15101834,highway.motorway_link,9.28,246.9,1,15101834,False,True,False,False
+3817,M30,PM10486,-3.66129517221836,40.44336470475632,,unmatched,,,,,0,,False,False,False,False
+3914,URB,Ramón y Cajal O-E - Principe Vergara-Marcenado,-3.67676064970623,40.45161857563584,O-E,direction_code,-317919404#0,highway.secondary,0.7,90.8,2,317919404,False,True,False,False
+3915,URB,Principe Vergara N-S - Concha Espina-Pl. Cataluña,-3.67770082714543,40.45088723585656,N-S,direction_code,-31783668#1,highway.secondary,1.7,185.6,2,31783668,False,True,False,False
+3916,URB,Concha Espinal O-E - Rodriguez Marin-Principe Vergara,-3.67860097177425,40.45163361994704,O-E,direction_code,355524165#0,highway.secondary,1.37,91.1,2,355524165,False,True,False,False
+3918,URB,Alfonso XIII S-N - Ramon y Cajal-Pintor Ribera,-3.66727709353987,40.45308096196933,S-N,direction_code,44168188#1,highway.tertiary,0.78,8.7,2,44168188,False,True,False,False
+10050,URB,Cinca 6 E-O - Sil - Serrano,-3.68158973957016,40.44998565988263,E-O,direction_code,350062640#2,highway.residential,0.5,297.6,4,350062640,False,True,False,False
+3909,URB,"Concha Espina, 57 O-E - Serrano-Rodriguez Marin",-3.68012872841603,40.45161877660541,O-E,direction_code,131504884#1,highway.secondary,1.12,90.8,2,131504884,False,True,False,False
+3926,URB,"Concha Espina, 57 E-O - Rodriguez Marin-Serrano",-3.68009432398302,40.45171177567173,E-O,direction_code,-131504884#1,highway.secondary,0.37,270.8,2,131504884,False,True,False,False
+3927,URB,Pl. Cataluña (Isleta Central) O-E - Dr.Arce-Principe Vergara,-3.67873635540665,40.44864727312289,O-E,direction_code,11477904,highway.tertiary,2.47,80.9,2,11477904,False,True,False,False
+10076,URB,Ramón y Cajal E-O - Pardo Bazán-Pl.Virgen Guadalupana,-3.67264777600102,40.45190416644114,E-O,direction_code,-317919411,highway.secondary,0.4,252.7,2,317919411,False,True,False,False
+10436,URB,José Silva - Torrelaguna - San Nemesio,-3.65999492782998,40.454005099644,,nearest,23377678#2,highway.secondary,0.17,57.4,2,23377678,False,False,False,False
+5546,URB,Principe de Vergara N-S - Potosi-Pl.República Ecuador,-3.67709537170501,40.45653665638697,N-S,direction_code,1052240648#1,highway.secondary,0.99,185.6,2,1052240648,False,True,False,False
+5547,URB,Principe de Vergara S-N - Concha Espina-Pl.República Ecuador,-3.67743636059054,40.45243437809988,S-N,direction_code,43798334#1,highway.secondary,0.04,5.7,2,43798334,False,True,False,False
+5548,URB,Principe de Vergara S-N - Pl.República Ecuador-Colombia,-3.67705815515712,40.45592800814657,S-N,direction_code,43798333#1,highway.secondary,1.8,5.3,2,43798333,False,True,False,False
+5579,URB,Potosi E-O - Bolivia-Víctor Andrés Belaunde,-3.67909525873994,40.45693249908895,E-O,direction_code,13024990#1,highway.residential,0.73,254.2,2,13024990,False,True,False,False
+5581,URB,Alberto Alcocer O-E - Pº de la Habana-Víctor Andrés Belaunde,-3.68149107749641,40.4585299638283,O-E,direction_code,241922429#1,highway.secondary,1.74,89.3,2,241922429,False,True,False,False
+6981,URB,Costa Rica O-E(Túnel) - Principe de Vergara-Puerto Rico,-3.6758390682664,40.45852753369996,O-E,direction_code,11102353,highway.secondary,0.28,93.3,4,11102353,False,True,False,False
+3690,URB,"PRADILLO, 59 E-O(PANTOJA-NUREMBERG)",-3.67274779264552,40.44888040245043,E-O,direction_code,-23573002#0,highway.tertiary,1.41,260.0,4,23573002,False,True,False,False
+10438,URB,Torrelaguna - Acc. M30 - Rafael Bergamin,-3.66012483189027,40.45156200325102,,nearest,355507711#2,highway.tertiary,1.25,141.1,2,355507711,False,False,False,False
+5544,URB,Principe de Vergara N-S - Pl.Perú-Pl.República Dominicana,-3.67668976968424,40.45989895054779,N-S,direction_code,-246703514#0,highway.secondary,1.92,185.2,2,246703514,False,True,False,False
+5545,URB,Alberto Alcocer E-O - V.Andrés Belaunde-Pº Habana(Giro E-S),-3.68113646064586,40.45859362010748,E-O,direction_code,44334522#1,highway.secondary,5.54,268.9,2,44334522,False,True,True,False
+5549,URB,(AFOROS)Principe de Vergara S-N - Colombia-Pl.República Dominicana,-3.67686685775373,40.45750308050794,S-N,direction_code,1052240650#1,highway.secondary,0.55,5.4,2,1052240650,False,True,False,False
+5572,URB,Pº de la Habana N-S - Veracruz-Romero Girón,-3.68120543965812,40.45719339965338,N-S,direction_code,-419117853#0,highway.tertiary,0.96,148.8,2,419117853,False,True,False,False
+5573,URB,Pº de la Habana S-N - Herreros de Tejada-Ramón de Santillán,-3.68163806418601,40.45580424562487,S-N,direction_code,423507432,highway.tertiary,1.16,44.7,2,423507432,False,True,False,False
+5574,URB,Pº de la Habana S-N - Veracruz-Alberto Alcocer,-3.68155552672643,40.45769164662566,S-N,direction_code,419117853#0,highway.tertiary,0.78,325.9,5,419117853,False,True,False,False
+5575,URB,Alberto Alcocer E-O - Víctor Andrés Belaunde-Pº de la Habana,-3.680864337172,40.45867210464212,E-O,direction_code,44334522#1,highway.secondary,2.54,268.9,1,44334522,False,True,False,False
+5589,URB,Alfonso XIII O-E - Ricardo Calvo-Pl.José Mª Soler,-3.66932706096167,40.45985403275616,O-E,direction_code,67497998,highway.tertiary,0.28,118.1,2,67497998,False,True,False,False
+5590,URB,Alfonso XIII S-N - Lirios-Pl.José Mª Soler,-3.66702628004201,40.45812011464563,S-N,direction_code,13026897#1,highway.tertiary,0.24,339.8,4,13026897,False,True,False,False
+5607,URB,Costa Rica E-O(Túnel) - Puerto Rico-Chile,-3.67458864146484,40.45854523172462,E-O,direction_code,43798330,highway.secondary,0.64,273.0,3,43798330,False,True,False,False
+5609,URB,Princip de Vergara N-S - Pl.República Dominicana-Potos,-3.67694347140758,40.45797037954473,N-S,direction_code,137355366#1,highway.secondary,2.46,185.6,2,137355366,False,True,False,False
+5610,URB,Serrano N-S - Pl.Ecuador-Rodríguez Marín,-3.678086611925,40.4545174482604,N-S,direction_code,-13029189#8,highway.tertiary,1.24,229.9,2,13029189,False,True,False,False
+5612,URB,Serrano S-N - Pl.República El Salvador-Rodríguez Marín,-3.67970765506513,40.45338391910487,S-N,direction_code,13029189#2,highway.tertiary,2.38,50.1,2,13029189,False,True,False,False
+5616,URB,(AFOROS)Costa Rica E-O(Superficie) - Pl.José Mª Soler-Paraguay,-3.6696555615006,40.45883962078673,E-O,direction_code,218801991#0,highway.secondary_link,0.05,249.8,3,218801991,False,True,False,False
+6651,M30,PM10342,-3.66371762444557,40.45441633578497,,nearest,1223750178,highway.motorway,2.38,175.4,2,1223750178,False,False,False,False
+6724,M30,PM20327,-3.6637705963709,40.45719524355984,,nearest,4684000,highway.motorway_link,2.47,345.1,2,4684000,False,False,False,False
+6725,M30,PM20411,-3.66253966720012,40.45025967399764,,nearest,219295613,highway.motorway,2.64,349.9,3,219295613,False,False,False,False
+10297,M30,PM10293,-3.6653767533352,40.46019178686383,,nearest,29144168,highway.motorway_link,0.3,154.4,2,29144168,True,False,False,False
+5564,URB,Alfonso XIII E-O - Bonetero-Francisco de Goya,-3.67950114887733,40.46033120077443,E-O,direction_code,-11506039#2,highway.tertiary,0.12,269.1,2,11506039,False,True,False,False
+6658,M30,,-3.66180552092191,40.44548326666598,,nearest,4317984,highway.motorway_link,1.49,208.8,2,4317984,True,False,False,False
+5561,URB,Potosi O-E - Bolivia-Principe de Vergara,-3.67778808129705,40.45712834763216,O-E,direction_code,-1052240647#1,highway.residential,0.98,93.5,2,1052240647,False,True,False,False
+3642,URB,Colombia E-O - Chile-Principe de Vergara,-3.67598787407603,40.45710951023592,E-O,direction_code,137355360#2,highway.residential,1.92,273.5,6,137355360,False,True,False,False
+6980,URB,Alberto Alcocer E-O - Bolivia-Víctor Andrés Belaunde,-3.67815962437393,40.4587642472944,E-O,direction_code,272812663,highway.residential,0.88,268.6,2,272812663,False,True,False,False
+3744,URB,Costa Rica E-O - Paraguay-Puerto Rico,-3.67234939288758,40.45850801070932,E-O,direction_code,219296091#1,highway.secondary,1.14,272.8,1,219296091,False,True,False,False
+5588,URB,Víctor de la Serna S-N - Colombia-Nicaragua,-3.67199730189065,40.45775880115263,S-N,direction_code,13025859#3,highway.residential,0.96,1.6,1,13025859,False,True,False,False
+3452,URB,(AFOROS)Principe de Vergara N-S (ES21) - Alberto Alcocer-Potosi,-3.67698619490129,40.45752129659265,N-S,direction_code,137355366#1,highway.secondary,1.6,185.6,2,137355366,False,True,False,False
+5605,URB,COLOMBIA O-E (CHILE-PUERTO RICO),-3.67529907804002,40.45703702857359,O-E,direction_code,-137355360#1,highway.residential,0.22,93.5,2,137355360,False,True,False,False
+6059,URB,Mesena - Emilio Rubin-Navarro Amandi,-3.65950912985655,40.46159511742382,,nearest,770444372#0,highway.residential,11.93,132.9,1,770444372,False,True,False,False
+5543,URB,Av.Pio XII N-S - Macarena-Alfonso XII,-3.67641340074973,40.4614892244054,N-S,direction_code,-27098556#1,highway.secondary,0.18,189.2,3,27098556,False,True,False,False
+5557,URB,Alfonso XIII O-E - Victor Andrés Belaunde-Bolivia,-3.6776813238803,40.46031080516334,O-E,direction_code,419114636#1,highway.tertiary,0.51,89.0,6,419114636,False,True,False,False
+5558,URB,Alfonso XIII E-O - Torpedero Tucumán-Encinas,-3.67510566251493,40.46038096426018,E-O,direction_code,-11506260#1,highway.tertiary,0.04,273.4,2,11506260,False,True,False,False
+5559,URB,Alberto Alcocer O-E - Víctor A.Belaunde-Principe de Vergara,-3.67997227905515,40.45850438612649,O-E,direction_code,29157239,highway.residential,3.61,89.4,2,29157239,False,True,False,False
+5560,URB,Costa Rica E-O - Puerto Rico-Chile(Lateral),-3.67495553679909,40.45861588215964,E-O,direction_code,29156977#0,highway.secondary_link,0.62,272.6,2,29156977,False,True,True,False
+6652,M30,PM10343,-3.6634958208658,40.45446724621053,,nearest,246705623,highway.motorway_link,1.02,176.3,3,246705623,False,False,False,False
+4637,URB,CORAZON DE MARIA N-S(SANTA HORTENSIA-CANILLAS),-3.66738038897793,40.44395047637799,N-S,direction_code,359880602#1,highway.tertiary,1.5,195.3,1,359880602,False,True,False,False
+3398,URB,CORAZON DE MARIA S-N(SANTA HORTENSIA-SANTA RITA),-3.66712265855136,40.44441735081536,S-N,direction_code,14590706#1,highway.tertiary,2.51,12.0,2,14590706,False,True,False,False
+5604,URB,COLOMBIA E-O (PUERTO RICO-VICTOR DE LA SERNA),-3.67327045376136,40.45699982512006,E-O,direction_code,137355360#0,highway.residential,2.13,273.5,2,137355360,False,True,False,False
+7088,URB,Acceso M-30 S-E(Superficie) - M-30 Sur-Pl.José Mª Sole,-3.66726365316962,40.46013214791149,,nearest,178245596,highway.motorway_link,0.79,218.1,4,178245596,False,False,False,False
+5582,URB,Alberto Alcocer E-O(Túnel) - Bolivia-Víctor Andrés Belaunde,-3.67841341682249,40.45868398384037,E-O,direction_code,11102078,highway.secondary,1.28,269.1,3,11102078,False,True,False,False
+3539,M30,PM30462,-3.65906221954291,40.44415238294781,,nearest,77833813,highway.motorway_link,0.23,243.9,1,77833813,False,True,False,False
+3538,M30,PM40442,-3.66033308037902,40.44632887786612,,nearest,48374376,highway.motorway_link,0.51,301.4,1,48374376,False,True,False,False
+4630,URB,"LOPEZ DE HOYOS, 149 E-O(RAMOS CARRION-CLARA DEL REY)",-3.66875787462026,40.44784664123228,E-O,direction_code,-255327663#20,highway.tertiary,1.84,225.1,2,255327663,False,True,False,False
+5602,URB,URUGUAY E-O (VICTOR DE LA SERNA-PUERTO RICO),-3.67314021958724,40.45512254943648,E-O,direction_code,-241764572#5,highway.residential,0.43,271.1,2,241764572,False,True,False,False
+10437,URB,Torrelaguna - Acc. M30 - José Silva,-3.66050837321323,40.45251224794693,,nearest,23377658#6,highway.tertiary,0.02,359.0,2,23377658,False,False,False,False
+10738,URB,López de Hoyos  - Arturo Soria - Asura,-3.65934129724574,40.46040278078744,,nearest,1270450418#2,highway.tertiary,1.7,18.4,1,1270450418,False,True,False,False
+5584,URB,Costa Rica O-E - Principe de Vergara-Puerto Rico,-3.67598387024532,40.45845582593343,O-E,direction_code,29156986#1,highway.secondary_link,1.66,92.6,2,29156986,False,True,False,False
+10264,M30,,-3.66190760407443,40.44552177268989,,nearest,192162058,highway.motorway_link,0.38,218.5,2,192162058,True,False,False,False
+6659,M30,,-3.66147754737569,40.44566761682486,,nearest,31769540,highway.motorway_link,2.3,165.9,3,31769540,True,False,False,False
+6660,M30,,-3.6615596104781,40.44514426097555,,nearest,186227904,highway.motorway_link,0.56,96.8,1,186227904,True,True,False,True
+11283,URB,TORPEDERO TUCUMAN N-S,-3.67350265475253,40.46098267552396,N-S,direction_code,24534549#0,highway.residential,0.79,208.8,1,24534549,False,True,False,False
+5606,URB,Alberto Alcocer O-E - (Túnel)Víctor Andrés Belaunde-Bolivia,-3.68040080472412,40.45856132297776,O-E,direction_code,44334521,highway.secondary,3.1,87.3,7,44334521,False,True,False,False
+9968,URB,LOPEZ DE HOYOS O-E (EUGENIO SALAZAR-MARCENADO),-3.67314716859551,40.44480513013522,O-E,direction_code,255327663#8,highway.tertiary,0.55,50.3,4,255327663,False,True,False,False
+6061,URB,Agastia - Arturo Baldasano-José Silva,-3.65880518361135,40.45487109431308,,unmatched,,,,,0,,False,False,False,False
+7089,URB,Acceso M-30(Superficie) - M-30-Pl.José Mª Soler,-3.66738902692995,40.46005467701566,,nearest,178245596,highway.motorway_link,2.36,218.1,2,178245596,False,False,False,False
+3581,URB,Puerto Rico N-S - Guatemala-Costa Rica,-3.67430296894582,40.45902449688287,N-S,direction_code,11476737#1,highway.residential,0.71,183.7,1,11476737,False,True,False,False
+10824,URB,Torrelaguna - Rafael Bergamin - Treviana,-3.658909988,40.45069675195876,,nearest,-48374625#0,highway.tertiary,11.32,144.9,2,48374625,False,False,False,False
+5591,URB,Costa Rica E-O - M-30-Pl.José Mª Soler,-3.66634946584471,40.45971004709666,E-O,direction_code,1223750179#0,highway.secondary_link,0.1,252.7,4,1223750179,False,True,False,False
+10040,URB,CORAZON DE MARIA N-S(LUIS SALAZAR-RAMOS CARRION),-3.66651347196685,40.44712624323623,N-S,direction_code,321514362#1,highway.tertiary,1.36,191.5,2,321514362,False,True,False,False
+4641,URB,PRADILLO 66 O-E (SATURNINO CALLEJA-GUSTAVO FDEZ. BALBUENA),-3.66885173819248,40.44984040395351,O-E,direction_code,23573002#5,highway.tertiary,1.28,55.4,2,23573002,False,True,False,False
+5598,URB,VICTOR DE LA SERNA S-N (URUGUAY-COLOMBIA),-3.67176853010915,40.45627280876183,S-N,direction_code,13025859#1,highway.residential,2.27,342.4,1,13025859,False,True,False,False
+5587,URB,(AFOROS)Costa Rica  E-O(Túnel) - Pl.José Mª Soler-Paraguay,-3.66971147134356,40.45875302888972,E-O,direction_code,219295615,highway.secondary,0.54,249.4,4,219295615,False,True,False,False
+10048,URB,Serrano 191 N-S - Turia - Cidacos,-3.68197641170015,40.4508379267967,N-S,direction_code,11477601#3,highway.tertiary,0.79,207.2,6,11477601,False,True,False,False
+5580,URB,Víctor Andrés Belaunde N-S - Cochabamba-Potosi,-3.67972313822074,40.45607289951555,N-S,nearest,13024789#1,highway.residential,1.09,344.1,1,13024789,False,True,False,False
+3580,URB,(AFOROS)Costa Rica O-E - Puerto Rico-Victor de la Serna,-3.67331924704984,40.45844766155124,O-E,direction_code,43798329#1,highway.secondary,2.99,92.1,2,43798329,False,True,False,False
+5585,URB,Costa Rica O-E(Lateral) - Victor de la Serna-Pl.José Mª Soler,-3.67110323655089,40.45835058005145,O-E,direction_code,29144148,highway.secondary_link,0.03,86.2,2,29144148,False,True,True,False
+5583,URB,Víctor Andrés Belaunde N-S - Potosi-Alberto Alcocer,-3.68026357836413,40.45777712347188,N-S,nearest,13024789#5,highway.residential,0.82,345.7,1,13024789,False,True,False,False
+5608,URB,Principe de Vergara S-N - Pl.República Dominicana-Alfonso XIII,-3.67669986390734,40.45916481479072,S-N,direction_code,246703514#0,highway.secondary,1.83,4.8,4,246703514,False,True,False,False
+6028,URB,Navarro Amandi - Mesena-Arturo Soria,-3.66018133852367,40.46068955753778,,nearest,350217368#2,highway.tertiary,0.35,221.6,1,350217368,False,True,False,False
+10111,URB,Lopez de Hoyos - Arturo Soria - Asura,-3.65937503288154,40.4604472132992,,nearest,1270450418#2,highway.tertiary,2.55,18.4,1,1270450418,False,True,False,False
+3399,URB,"CORAZON DE MARIA, 33 N-S(SANTA RITA-SANTA HORTENSIA)",-3.66712203878128,40.44488445276544,N-S,direction_code,359880600#1,highway.tertiary,0.84,193.0,2,359880600,False,True,False,False
+5568,URB,Pº de la Habana N-S - José Rdguez.Pinilla-Pl.Presidente Cárdenas,-3.68057889363558,40.46141279919863,N-S,unmatched,,,,,0,,False,False,False,False
+4632,URB,LOPEZ DE HOYOS E-O(ALFONSO XIII-CLARA DEL REY),-3.66724034147537,40.44872291003213,E-O,direction_code,255327677#3,highway.tertiary,0.49,234.6,2,255327677,False,True,False,False
+4633,URB,"(AFOROS) ALFONSO XIII, 18 S-N(LOPEZ DE HOYOS-PRADILLO)",-3.66605680450069,40.44862984340827,S-N,direction_code,966429384#0,highway.residential,0.02,354.4,5,966429384,False,True,False,False
+4627,URB,"LOPEZ DE HOYOS, 133 O-E(MARCENADO-RAMOS CARRION)",-3.67027738827973,40.446633663788,O-E,direction_code,255327663#17,highway.tertiary,1.88,47.4,2,255327663,False,True,False,False

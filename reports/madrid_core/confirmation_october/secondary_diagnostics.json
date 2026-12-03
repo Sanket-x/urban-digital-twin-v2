@@ -1,0 +1,769 @@
+{
+  "status": "completed secondary checks for the registered October confirmation",
+  "selection_performed": false,
+  "point_models_refitted": false,
+  "app_model_replaced": false,
+  "application_files_unchanged": true,
+  "protected_files_checked": 117,
+  "primary_original_passed": true,
+  "primary_day_night_passed": true,
+  "all_tasks_and_periods_have_31_days": true,
+  "two_frozen_runners_agree": true,
+  "data_quality": {
+    "october_raw_rows": 532053,
+    "october_raw_detectors": 184,
+    "october_raw_days": 31,
+    "ambiguous_clock_rows_excluded": 728,
+    "first": "2026-10-01 00:00:00",
+    "last": "2026-10-31 23:45:00"
+  },
+  "results": [
+    {
+      "target": "count",
+      "horizon_minutes": 15,
+      "n": 465483,
+      "detectors": 178,
+      "point_forecast": {
+        "mae": 12.682715560958588,
+        "rmse": 24.08878224155838,
+        "r2": 0.9846602650287838,
+        "n": 465483
+      },
+      "persistence": {
+        "mae": 16.141148548683027,
+        "rmse": 30.39079892946028,
+        "r2": 0.9755841190187152,
+        "n": 465483
+      },
+      "paired_days_vs_persistence": {
+        "days": 31,
+        "mean_daily_mae_difference": -3.434606933317651,
+        "difference_ci95": [
+          -3.8599289491874664,
+          -2.9345711115368123
+        ],
+        "days_improved": 30,
+        "daily_mae": 12.672832578775784
+      },
+      "mae_reduction_percent": 21.426188956092695,
+      "original_intervals": {
+        "target": "count",
+        "horizon_minutes": 15,
+        "coverage": 0.800168856864805,
+        "mean_width": 34.0233958992323,
+        "days": 31,
+        "n": 465483,
+        "detectors": 178,
+        "quality": {
+          "raw_rows": 3708249,
+          "usable_values": 3236008,
+          "excluded_values": 472241,
+          "detectors": 184,
+          "first": "2026-04-01 00:00:00",
+          "last": "2026-10-31 23:45:00",
+          "full_integration_required": true,
+          "unsupported_detector_rows": 122622,
+          "purged_boundary_rows": 365,
+          "scored_rows": 3232478
+        },
+        "passed": true,
+        "day_night_and_bootstrap": {
+          "overall": {
+            "coverage": 0.800168856864805,
+            "mean_width": 34.0233958992323,
+            "n": 465483,
+            "daily_coverage_ci95": [
+              0.7894743607198912,
+              0.8114559349534298
+            ],
+            "days": 31,
+            "passed": true
+          },
+          "daytime": {
+            "coverage": 0.7269524916698096,
+            "mean_width": 35.75382045093863,
+            "n": 257197,
+            "daily_coverage_ci95": [
+              0.7093598242240141,
+              0.7476008288610851
+            ],
+            "days": 31,
+            "passed": false
+          },
+          "night": {
+            "coverage": 0.8905783393987113,
+            "mean_width": 31.88662240785403,
+            "n": 208286,
+            "daily_coverage_ci95": [
+              0.8836996361866043,
+              0.8968365856788115
+            ],
+            "days": 31,
+            "passed": false
+          }
+        }
+      },
+      "stratified_intervals": {
+        "overall": {
+          "coverage": 0.800325683215069,
+          "mean_width": 34.40763713741269,
+          "n": 465483,
+          "daily_coverage_ci95": [
+            0.7918871825903168,
+            0.8091986567579892
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "daytime": {
+          "coverage": 0.7998071517163886,
+          "mean_width": 45.18090021784521,
+          "n": 257197,
+          "daily_coverage_ci95": [
+            0.7854323031348378,
+            0.8163856546120674
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "night": {
+          "coverage": 0.8009659794705357,
+          "mean_width": 21.104530137912004,
+          "n": 208286,
+          "daily_coverage_ci95": [
+            0.7922592256178093,
+            0.8089254031398924
+          ],
+          "days": 31,
+          "passed": true
+        }
+      }
+    },
+    {
+      "target": "count",
+      "horizon_minutes": 30,
+      "n": 464261,
+      "detectors": 178,
+      "point_forecast": {
+        "mae": 14.197250885808376,
+        "rmse": 28.25358980302262,
+        "r2": 0.9787670996247791,
+        "n": 464261
+      },
+      "persistence": {
+        "mae": 21.42830092382425,
+        "rmse": 42.56899028562565,
+        "r2": 0.9517998101375148,
+        "n": 464261
+      },
+      "paired_days_vs_persistence": {
+        "days": 31,
+        "mean_daily_mae_difference": -7.176268833313737,
+        "difference_ci95": [
+          -8.160175781481794,
+          -5.962292756506076
+        ],
+        "days_improved": 30,
+        "daily_mae": 14.204394323093291
+      },
+      "mae_reduction_percent": 33.74532616338378,
+      "original_intervals": {
+        "target": "count",
+        "horizon_minutes": 30,
+        "coverage": 0.8004333769151404,
+        "mean_width": 36.950595737845134,
+        "days": 31,
+        "n": 464261,
+        "detectors": 178,
+        "quality": {
+          "raw_rows": 3708249,
+          "usable_values": 3236008,
+          "excluded_values": 472241,
+          "detectors": 184,
+          "first": "2026-04-01 00:00:00",
+          "last": "2026-10-31 23:45:00",
+          "full_integration_required": true,
+          "unsupported_detector_rows": 122622,
+          "purged_boundary_rows": 728,
+          "scored_rows": 3226314
+        },
+        "passed": true,
+        "day_night_and_bootstrap": {
+          "overall": {
+            "coverage": 0.8004333769151404,
+            "mean_width": 36.950595737845134,
+            "n": 464261,
+            "daily_coverage_ci95": [
+              0.7855821442092025,
+              0.8133650662968296
+            ],
+            "days": 31,
+            "passed": true
+          },
+          "daytime": {
+            "coverage": 0.729223710500999,
+            "mean_width": 38.92693872135179,
+            "n": 256747,
+            "daily_coverage_ci95": [
+              0.7031896258328368,
+              0.7526776778026957
+            ],
+            "days": 31,
+            "passed": false
+          },
+          "night": {
+            "coverage": 0.8885376408338714,
+            "mean_width": 34.505362490997264,
+            "n": 207514,
+            "daily_coverage_ci95": [
+              0.8801555986418516,
+              0.8955841871416675
+            ],
+            "days": 31,
+            "passed": false
+          }
+        }
+      },
+      "stratified_intervals": {
+        "overall": {
+          "coverage": 0.8005755383286557,
+          "mean_width": 37.44807239902272,
+          "n": 464261,
+          "daily_coverage_ci95": [
+            0.7878502917907152,
+            0.8110916425300516
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "daytime": {
+          "coverage": 0.7997250211297503,
+          "mean_width": 49.20651846742027,
+          "n": 256747,
+          "daily_coverage_ci95": [
+            0.7783655488345619,
+            0.8190435194011751
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "night": {
+          "coverage": 0.8016278419769268,
+          "mean_width": 22.89991780355992,
+          "n": 207514,
+          "daily_coverage_ci95": [
+            0.7914227350595845,
+            0.8112930359134164
+          ],
+          "days": 31,
+          "passed": true
+        }
+      }
+    },
+    {
+      "target": "ocupacion",
+      "horizon_minutes": 15,
+      "n": 465483,
+      "detectors": 178,
+      "point_forecast": {
+        "mae": 1.9271000350557084,
+        "rmse": 4.184533617208314,
+        "r2": 0.8053608758986276,
+        "n": 465483
+      },
+      "persistence": {
+        "mae": 2.3304615678131575,
+        "rmse": 5.127604071034442,
+        "r2": 0.7077429565700262,
+        "n": 465483
+      },
+      "paired_days_vs_persistence": {
+        "days": 31,
+        "mean_daily_mae_difference": -0.399927830230393,
+        "difference_ci95": [
+          -0.4561913915496409,
+          -0.3318589525379093
+        ],
+        "days_improved": 30,
+        "daily_mae": 1.9223127042662775
+      },
+      "mae_reduction_percent": 17.308225045562665,
+      "original_intervals": {
+        "target": "ocupacion",
+        "horizon_minutes": 15,
+        "coverage": 0.8005856282613973,
+        "mean_width": 4.076834383735274,
+        "days": 31,
+        "n": 465483,
+        "detectors": 178,
+        "quality": {
+          "raw_rows": 3708249,
+          "usable_values": 3236008,
+          "excluded_values": 472241,
+          "detectors": 184,
+          "first": "2026-04-01 00:00:00",
+          "last": "2026-10-31 23:45:00",
+          "full_integration_required": true,
+          "unsupported_detector_rows": 122622,
+          "purged_boundary_rows": 365,
+          "scored_rows": 3232478
+        },
+        "passed": true,
+        "day_night_and_bootstrap": {
+          "overall": {
+            "coverage": 0.8005856282613973,
+            "mean_width": 4.076834383735274,
+            "n": 465483,
+            "daily_coverage_ci95": [
+              0.7829108408810306,
+              0.8201768863817267
+            ],
+            "days": 31,
+            "passed": true
+          },
+          "daytime": {
+            "coverage": 0.7114429795059818,
+            "mean_width": 4.498022723053249,
+            "n": 257197,
+            "daily_coverage_ci95": [
+              0.6825118807698571,
+              0.7471682931164119
+            ],
+            "days": 31,
+            "passed": false
+          },
+          "night": {
+            "coverage": 0.9106613022478707,
+            "mean_width": 3.5567400072166158,
+            "n": 208286,
+            "daily_coverage_ci95": [
+              0.9056174849888405,
+              0.9157744725369766
+            ],
+            "days": 31,
+            "passed": false
+          }
+        }
+      },
+      "stratified_intervals": {
+        "overall": {
+          "coverage": 0.8008584631447335,
+          "mean_width": 4.458222975571148,
+          "n": 465483,
+          "daily_coverage_ci95": [
+            0.7867198075704254,
+            0.8161735017905019
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "daytime": {
+          "coverage": 0.800363145759865,
+          "mean_width": 6.363942733056023,
+          "n": 257197,
+          "daily_coverage_ci95": [
+            0.7770976193609445,
+            0.8291997508370857
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "night": {
+          "coverage": 0.8014700940053581,
+          "mean_width": 2.104990379689345,
+          "n": 208286,
+          "daily_coverage_ci95": [
+            0.7955782435459533,
+            0.807423760937167
+          ],
+          "days": 31,
+          "passed": true
+        }
+      }
+    },
+    {
+      "target": "ocupacion",
+      "horizon_minutes": 30,
+      "n": 464261,
+      "detectors": 178,
+      "point_forecast": {
+        "mae": 2.034372017770244,
+        "rmse": 4.466292213342302,
+        "r2": 0.7781486683852733,
+        "n": 464261
+      },
+      "persistence": {
+        "mae": 2.715355326021611,
+        "rmse": 6.09246184134678,
+        "r2": 0.5871869600042019,
+        "n": 464261
+      },
+      "paired_days_vs_persistence": {
+        "days": 31,
+        "mean_daily_mae_difference": -0.6751423298077575,
+        "difference_ci95": [
+          -0.7913451220188744,
+          -0.539842093704289
+        ],
+        "days_improved": 30,
+        "daily_mae": 2.0306187416825687
+      },
+      "mae_reduction_percent": 25.07897591616881,
+      "original_intervals": {
+        "target": "ocupacion",
+        "horizon_minutes": 30,
+        "coverage": 0.8006875442908191,
+        "mean_width": 4.2920999984455195,
+        "days": 31,
+        "n": 464261,
+        "detectors": 178,
+        "quality": {
+          "raw_rows": 3708249,
+          "usable_values": 3236008,
+          "excluded_values": 472241,
+          "detectors": 184,
+          "first": "2026-04-01 00:00:00",
+          "last": "2026-10-31 23:45:00",
+          "full_integration_required": true,
+          "unsupported_detector_rows": 122622,
+          "purged_boundary_rows": 728,
+          "scored_rows": 3226314
+        },
+        "passed": true,
+        "day_night_and_bootstrap": {
+          "overall": {
+            "coverage": 0.8006875442908191,
+            "mean_width": 4.2920999984455195,
+            "n": 464261,
+            "daily_coverage_ci95": [
+              0.7822336370260028,
+              0.820220028139393
+            ],
+            "days": 31,
+            "passed": true
+          },
+          "daytime": {
+            "coverage": 0.7128223504072102,
+            "mean_width": 4.737959091011284,
+            "n": 256747,
+            "daily_coverage_ci95": [
+              0.6831292167674582,
+              0.7483239777869973
+            ],
+            "days": 31,
+            "passed": false
+          },
+          "night": {
+            "coverage": 0.9093988839307228,
+            "mean_width": 3.740460184076454,
+            "n": 207514,
+            "daily_coverage_ci95": [
+              0.9037274486874297,
+              0.914989682657925
+            ],
+            "days": 31,
+            "passed": false
+          }
+        }
+      },
+      "stratified_intervals": {
+        "overall": {
+          "coverage": 0.8008598611556861,
+          "mean_width": 4.678526755089207,
+          "n": 464261,
+          "daily_coverage_ci95": [
+            0.7864494766422399,
+            0.8161433299867245
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "daytime": {
+          "coverage": 0.8000482965721119,
+          "mean_width": 6.658672944909177,
+          "n": 256747,
+          "daily_coverage_ci95": [
+            0.775973370711338,
+            0.8282310494452093
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "night": {
+          "coverage": 0.8018639706236688,
+          "mean_width": 2.2285879856678297,
+          "n": 207514,
+          "daily_coverage_ci95": [
+            0.7951649723614729,
+            0.8083418007554902
+          ],
+          "days": 31,
+          "passed": true
+        }
+      }
+    },
+    {
+      "target": "vmed",
+      "horizon_minutes": 15,
+      "n": 52148,
+      "detectors": 20,
+      "point_forecast": {
+        "mae": 3.3038755480792905,
+        "rmse": 6.003971653192967,
+        "r2": 0.9134843840818689,
+        "n": 52148
+      },
+      "persistence": {
+        "mae": 3.9547505309695588,
+        "rmse": 7.4948404221011815,
+        "r2": 0.8651838196195089,
+        "n": 52148
+      },
+      "paired_days_vs_persistence": {
+        "days": 31,
+        "mean_daily_mae_difference": -0.6349289444612807,
+        "difference_ci95": [
+          -0.747041130741845,
+          -0.5188812069393574
+        ],
+        "days_improved": 30,
+        "daily_mae": 3.3011731721106625
+      },
+      "mae_reduction_percent": 16.458054124862787,
+      "original_intervals": {
+        "target": "vmed",
+        "horizon_minutes": 15,
+        "coverage": 0.7992444580808469,
+        "mean_width": 8.703983619193588,
+        "days": 31,
+        "n": 52148,
+        "detectors": 20,
+        "quality": {
+          "raw_rows": 3708249,
+          "usable_values": 375536,
+          "excluded_values": 3332713,
+          "detectors": 184,
+          "first": "2026-04-01 00:00:00",
+          "last": "2026-10-31 23:45:00",
+          "full_integration_required": true,
+          "unsupported_detector_rows": 3310045,
+          "purged_boundary_rows": 365,
+          "scored_rows": 373428
+        },
+        "passed": true,
+        "day_night_and_bootstrap": {
+          "overall": {
+            "coverage": 0.7992444580808469,
+            "mean_width": 8.703983619193588,
+            "n": 52148,
+            "daily_coverage_ci95": [
+              0.7751596278410874,
+              0.823723123093471
+            ],
+            "days": 31,
+            "passed": true
+          },
+          "daytime": {
+            "coverage": 0.8380243127806374,
+            "mean_width": 8.704031773234375,
+            "n": 27393,
+            "daily_coverage_ci95": [
+              0.8132984629624034,
+              0.8646086510028687
+            ],
+            "days": 31,
+            "passed": false
+          },
+          "night": {
+            "coverage": 0.7563320541304787,
+            "mean_width": 8.703930333649685,
+            "n": 24755,
+            "daily_coverage_ci95": [
+              0.7314315205923068,
+              0.7811522120136076
+            ],
+            "days": 31,
+            "passed": false
+          }
+        }
+      },
+      "stratified_intervals": {
+        "overall": {
+          "coverage": 0.7986116437830789,
+          "mean_width": 8.779680868329105,
+          "n": 52148,
+          "daily_coverage_ci95": [
+            0.7747764148136482,
+            0.8228970929643743
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "daytime": {
+          "coverage": 0.8006059942321031,
+          "mean_width": 7.2506413728212324,
+          "n": 27393,
+          "daily_coverage_ci95": [
+            0.7740816440256395,
+            0.8278642837614484
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "night": {
+          "coverage": 0.7964047667137952,
+          "mean_width": 10.471661433889484,
+          "n": 24755,
+          "daily_coverage_ci95": [
+            0.7740244226937709,
+            0.8195254262272093
+          ],
+          "days": 31,
+          "passed": true
+        }
+      }
+    },
+    {
+      "target": "vmed",
+      "horizon_minutes": 30,
+      "n": 51922,
+      "detectors": 20,
+      "point_forecast": {
+        "mae": 3.7495563862372743,
+        "rmse": 7.008149375408345,
+        "r2": 0.8817122125762623,
+        "n": 51922
+      },
+      "persistence": {
+        "mae": 4.979142943988572,
+        "rmse": 9.684702547660931,
+        "r2": 0.7741054353467338,
+        "n": 51922
+      },
+      "paired_days_vs_persistence": {
+        "days": 31,
+        "mean_daily_mae_difference": -1.195394585743541,
+        "difference_ci95": [
+          -1.4304534147245653,
+          -0.9424578031094784
+        ],
+        "days_improved": 30,
+        "daily_mae": 3.751562566723382
+      },
+      "mae_reduction_percent": 24.694743082959782,
+      "original_intervals": {
+        "target": "vmed",
+        "horizon_minutes": 30,
+        "coverage": 0.7986980470706059,
+        "mean_width": 9.751296822176368,
+        "days": 31,
+        "n": 51922,
+        "detectors": 20,
+        "quality": {
+          "raw_rows": 3708249,
+          "usable_values": 375536,
+          "excluded_values": 3332713,
+          "detectors": 184,
+          "first": "2026-04-01 00:00:00",
+          "last": "2026-10-31 23:45:00",
+          "full_integration_required": true,
+          "unsupported_detector_rows": 3310045,
+          "purged_boundary_rows": 728,
+          "scored_rows": 372353
+        },
+        "passed": true,
+        "day_night_and_bootstrap": {
+          "overall": {
+            "coverage": 0.7986980470706059,
+            "mean_width": 9.751296822176368,
+            "n": 51922,
+            "daily_coverage_ci95": [
+              0.7726993944795364,
+              0.8246244955822696
+            ],
+            "days": 31,
+            "passed": true
+          },
+          "daytime": {
+            "coverage": 0.8265819530647471,
+            "mean_width": 9.750995825944516,
+            "n": 27229,
+            "daily_coverage_ci95": [
+              0.7979122348388461,
+              0.8558854054704896
+            ],
+            "days": 31,
+            "passed": false
+          },
+          "night": {
+            "coverage": 0.7679504312963188,
+            "mean_width": 9.751628731073508,
+            "n": 24693,
+            "daily_coverage_ci95": [
+              0.7435209158909665,
+              0.7923560226722737
+            ],
+            "days": 31,
+            "passed": false
+          }
+        }
+      },
+      "stratified_intervals": {
+        "overall": {
+          "coverage": 0.798178036285197,
+          "mean_width": 9.704782278301078,
+          "n": 51922,
+          "daily_coverage_ci95": [
+            0.7719374029333597,
+            0.8246347834748902
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "daytime": {
+          "coverage": 0.7997355760402513,
+          "mean_width": 8.418168517306933,
+          "n": 27229,
+          "daily_coverage_ci95": [
+            0.769431206375899,
+            0.8303786752897042
+          ],
+          "days": 31,
+          "passed": true
+        },
+        "night": {
+          "coverage": 0.7964605353743976,
+          "mean_width": 11.123532778366263,
+          "n": 24693,
+          "daily_coverage_ci95": [
+            0.7737017428839164,
+            0.8193836910051535
+          ],
+          "days": 31,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "inputs": {
+    "scripts/madrid_october_diagnostics.py": "5ddfdf8064b1477032c1a4517a15e9365dbd32c90144440bc0b138ddb623bc7a",
+    "reports/madrid_core/confirmation_october/evidence.json": "4095734b4055ae186f496328434c84dbdfc86340916b5f48d6fe723988cefa4c",
+    "reports/madrid_core/stratified_intervals/october_evidence.json": "76bb0f088d7b8d7ba631764b702e186958f85a7d7c12d2fba1005570be396341",
+    "reports/madrid_core/confirmation_october/registration.json": "cfa66f09716004f053147480d63196c054a1777dd98a36b18de2357c721daae8",
+    "config/madrid_october_confirmation.json": "6d6a6791d83bc21bb21e9a4d4c78f9c33c26980df6ab5f00f13cf0b21126fbef",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "data/processed/madrid_core_counts_october.parquet": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+    "reports/madrid_core/continuation/resume_baseline.json": "97edc38b2afcceff96097295bfe6bc6ac54c90f5316d25039567626ebf2b17d4",
+    "reports/madrid_core/confirmation_october/data_manifest.json": "f37d473bd1894471a4b7daccc8ebb6ab3fdde88ef1e74fa61f856b4bb49fa2a6",
+    "reports/madrid_core/october_resume/import_manifest.json": "edf9eff107770a658f968bd4fee5cfa722a39412364e2a70e343b54d3190e07f",
+    "src/experiments/madrid_validation.py": "330b34bd9606fcfeabc076e64837cebdbdfa85981870dd2c27413ba55aeeb71b"
+  },
+  "models": {
+    "reports/madrid_core/validation/models/real_count_15min.joblib": "663533f1a90d3a673209082c5cae8be148e8c0d1c5b4f668308a2f679d65d210",
+    "reports/madrid_core/validation/models/real_count_30min.joblib": "df05d2a4afaa792b0992c9b3e339983c08ab52dc22ad77b1cec5696ea0798ba9",
+    "reports/madrid_core/validation/models/real_ocupacion_15min.joblib": "60f413835c80ae3484774908283512355f383f55814274c8df94f53f0b096225",
+    "reports/madrid_core/validation/models/real_ocupacion_30min.joblib": "64467c55dbe719c93e5c56e967acbae73d7f294f3b25f3d4b4b9d986cdc4ae8a",
+    "reports/madrid_core/validation/models/real_vmed_15min.joblib": "75ad5a7911a0d04655ead345e773d17351f8734dd1a90bf669990def247b8c9d",
+    "reports/madrid_core/validation/models/real_vmed_30min.joblib": "6453eeb469dc977b720e67ec8ea7b9b812c65dc0bfb64d0baa06b01dae6aeb2d"
+  }
+}

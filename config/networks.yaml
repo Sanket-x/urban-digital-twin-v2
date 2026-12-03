@@ -1,0 +1,24 @@
+# Cities shown in the web app's city selector.
+# kind: "demo"  = demonstration network with synthetic demand
+#       "real"  = network with real measured traffic data
+# utc_offset_h / sky_date: local clock and date of the simulated day, used only for the day/night lighting of
+# the maps (sun position computed for the network's location)
+networks:
+  - id: greater_noida
+    label: Greater Noida
+    country: India
+    kind: demo
+    data: Synthetic demand (demonstration network); real road network from OpenStreetMap
+    config: config/default.yaml
+    utc_offset_h: 5.5          # IST
+    sky_date: "2026-10-14"
+  - id: madrid_core
+    label: Madrid
+    country: Spain
+    kind: real
+    data: Real 15-minute detector counts, Ayuntamiento de Madrid open data (CC BY 4.0), April–September 2026; road network from OpenStreetMap
+    config: config/madrid.yaml
+    utc_offset_h: 2            # CEST (EU summer time lasts until 25 October 2026)
+    sky_date: "2026-09-30"     # the default day of the real-traffic page
+    detectors: networks/madrid_core/detectors.csv
+    counts: data/processed/madrid_core_counts.parquet

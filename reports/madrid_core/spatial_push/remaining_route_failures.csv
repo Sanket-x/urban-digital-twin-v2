@@ -1,0 +1,17 @@
+edge,estimated_vph,observed_vph,set,geh,detector_description,route_error_direction
+29144148,793.3065826559963,133.625,validation,30.642593314738495,Costa Rica O-E(Lateral) - Victor de la Serna-Pl.José Mª Soler,route estimate too high
+355507708#1,1569.8004197902594,819.3125,validation,21.714026595733863,Ramon y Cajal E-O - Pº de los Jacintos -Alfonso XIII / Ramon y Cajal E-O(Giro izqda a Alfonso XIII) - Pº de los Jacintos -Alfonso XIII,route estimate too high
+1223750178,3044.201738113833,4149.375,validation,18.42777608996696,PM10342,route estimate too low
+-11477601#3,382.84165363564455,100.875,validation,18.13081089113634,Serrano 206 S-N - Cinca - Turia,route estimate too high
+23377678#2,536.9368175745567,954.625,validation,15.294897017997414,José Silva - Torrelaguna - San Nemesio,route estimate too low
+44884584#9,481.0711493183104,218.875,validation,14.015512812175754,CLARA DEL REY N-S (SANTA HORTENSIA -CANILLAS),route estimate too high
+246703514#0,598.2625013810105,939.25,validation,12.298272933836795,Principe de Vergara S-N - Pl.República Dominicana-Alfonso XIII,route estimate too low
+23377658#0,454.0757659903752,750.25,validation,12.069527893794316,Torrelaguna  - Sorzano-Acceso M30,route estimate too low
+11506260#1,542.212885181638,303.875,validation,11.587782659578927,ALFONSO XIII O-E (CHILE-PUERTO RICO),route estimate too high
+43798330,1251.9293141681983,1694.25,validation,11.524515071348782,Costa Rica E-O(Túnel) - Puerto Rico-Chile,route estimate too low
+321514362#1,418.5262113093765,226.5,validation,10.692686396257312,CORAZON DE MARIA N-S(LUIS SALAZAR-RAMOS CARRION),route estimate too high
+241922429#1,1399.8763664610112,1037.625,validation,10.376540758012782,Alberto Alcocer O-E - Pº de la Habana-Víctor Andrés Belaunde,route estimate too high
+67497991#1,423.96187663389657,272.5,validation,8.116516146720368,ALFONSO XIII O-E (PUERTO RICO-PARAGUAY),route estimate too high
+-246703514#0,1468.453092548467,1194.5,validation,7.507743851211085,Principe de Vergara N-S - Pl.Perú-Pl.República Dominicana,route estimate too high
+44168192#1,1142.9920762464048,1406.125,validation,7.370471955246037,Av. Ramón y Cajal  - Puente M30-Torrelaguna,route estimate too low
+29156986#1,458.69890867651736,348.125,validation,5.505265647322704,Costa Rica O-E - Principe de Vergara-Puerto Rico,route estimate too high

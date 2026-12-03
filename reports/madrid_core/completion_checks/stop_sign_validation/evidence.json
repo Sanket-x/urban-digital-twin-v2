@@ -1,0 +1,29 @@
+{
+  "seed": 1,
+  "frozen": {
+    "roads_under_geh5": 14,
+    "roads": 33,
+    "validation_mae_vph": 302.80492424242425,
+    "not_inserted": 4834,
+    "teleports": 134,
+    "collision_events": 0
+  },
+  "stop_trial": {
+    "roads_under_geh5": 14,
+    "roads": 33,
+    "validation_mae_vph": 302.9261363636364,
+    "not_inserted": 4819,
+    "teleports": 126,
+    "collision_events": 0
+  },
+  "calibration_baseline": {
+    "roads": 131,
+    "geh_lt5_share": 0.6641221374045801,
+    "mae_vph": 171.7094465648855
+  },
+  "calibration_trial": {
+    "roads": 131,
+    "geh_lt5_share": 0.6641221374045801,
+    "mae_vph": 171.10257633587787
+  }
+}

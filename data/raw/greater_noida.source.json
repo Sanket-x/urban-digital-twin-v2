@@ -1,0 +1,13 @@
+{
+  "source": "OpenStreetMap API v0.6 map call",
+  "url": "https://api.openstreetmap.org/api/0.6/map?bbox=77.495,28.455,77.535,28.49",
+  "bbox_lon_lat": [
+    77.495,
+    28.455,
+    77.535,
+    28.49
+  ],
+  "downloaded_utc": "2026-10-12T20:36:51+00:00",
+  "bytes": 9181309,
+  "license": "ODbL 1.0 - (c) OpenStreetMap contributors - https://www.openstreetmap.org/copyright"
+}

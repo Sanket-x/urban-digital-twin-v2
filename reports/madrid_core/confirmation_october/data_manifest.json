@@ -1,0 +1,14 @@
+{
+  "downloaded_at_utc": "2026-11-16T17:43:12.339008+00:00",
+  "url": "https://datos.madrid.es/dataset/208627-0-transporte-ptomedida-historico/resource/208627-162-transporte-ptomedida-historico/download/208627-162-transporte-ptomedida-historico.zip",
+  "source": "https://datos.madrid.es/dataset/208627-0-transporte-ptomedida-historico/resource/208627-162-transporte-ptomedida-historico",
+  "licence": "CC BY 4.0, Ayuntamiento de Madrid",
+  "archive_sha256": "62ad3308180ff5495ca3978fd5c18e0cec5c9cc20a493740f4a025b96c16f6ed",
+  "counts_sha256": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+  "rows": 532053,
+  "detectors": 184,
+  "first": "2026-10-01 00:00:00",
+  "last": "2026-10-31 23:45:00",
+  "protocol_sha256": "6d6a6791d83bc21bb21e9a4d4c78f9c33c26980df6ab5f00f13cf0b21126fbef",
+  "registration_sha256": "cfa66f09716004f053147480d63196c054a1777dd98a36b18de2357c721daae8"
+}

@@ -1,0 +1,25 @@
+{
+  "recorded_at_utc": "2026-11-16T18:53:51.704613+00:00",
+  "command": ".venv/Scripts/python.exe -m pytest --ignore=tests/test_api.py --ignore=tests/test_api_v2.py --ignore=tests/test_dashboard.py --ignore=tests/test_realdata.py -q",
+  "exit_code": 0,
+  "passed": 177,
+  "skipped": 5,
+  "failed": 0,
+  "seconds": 18.37,
+  "skipped_reason": "Five opt-in browser tests; UDT_BROWSER_TESTS was not enabled",
+  "excluded_files": [
+    "tests/test_api.py",
+    "tests/test_api_v2.py",
+    "tests/test_dashboard.py",
+    "tests/test_realdata.py"
+  ],
+  "evidence": "Observed completed command output: 177 passed, 5 skipped in 18.37s",
+  "new_files": {
+    "src/experiments/route_groups.py": "afef5dbe82ab85c97ecd07503bb6e2df5dad4977a40e8f01407d6e83214dbc7d",
+    "src/experiments/movement_counts.py": "868a393a60b8b104033ea2c8e562ad34a0206fbf858a807c700f3edfdbb21c52",
+    "scripts/madrid_structural_retry.py": "05c15c9719b734b013d8d879b0c470e8d245bddbb0623c0956beaf4b69586df4",
+    "scripts/madrid_movement_fit.py": "51c81aee32be41c2be3cac772d3dbf59ae6a14b3dc344a7f7c5a22cee8113cd2",
+    "tests/test_madrid_route_groups.py": "2720ff7979fec932f1a2033dd1aebb4216afa6e5bc68f4acb2d6a1e845586ee3",
+    "tests/test_madrid_movement_counts.py": "64687fa2d39c43d842bc57d719a8edefe84466f9b59ea2d471242e4489bf672e"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "edges": 80,
+  "junctions": 32,
+  "traffic_lights": 32,
+  "road_km": 11.88,
+  "lane_km": 11.88,
+  "weakly_connected_components": 1,
+  "largest_strongly_connected_edges": 80,
+  "strongly_connected_share": 1.0,
+  "dead_end_junctions": 0,
+  "edge_types": {
+    "unknown": 80
+  },
+  "extent_m": [
+    800,
+    800
+  ],
+  "lefthand": false,
+  "network_id": "grid_demo",
+  "source": "SUMO netgenerate synthetic grid",
+  "bbox": null,
+  "signalised_by_rule": []
+}

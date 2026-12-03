@@ -1,0 +1,326 @@
+[
+  {
+    "regional_share": 0.0,
+    "pseudo_weight": 30.0,
+    "geh_lt5_share": 0.4732824427480916,
+    "mae_vph": 218.8689257268331,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1299.393418967626,
+        "dual_objective": 1299.3934189676254,
+        "relative_duality_gap": 5.24953425477285e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 4.870547298807537e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1152.7756155775369,
+        "dual_objective": 1152.7756155775353,
+        "relative_duality_gap": 1.3806812935622601e-15,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 3.2989222464863133e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1217.9746594252708,
+        "dual_objective": 1217.974659425272,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 4.322867397377195e-09
+      },
+      {
+        "success": true,
+        "primal_objective": 1234.7990959266851,
+        "dual_objective": 1234.799095926685,
+        "relative_duality_gap": 1.8413819397283728e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 5.053522897924267e-07
+      },
+      {
+        "success": true,
+        "primal_objective": 1322.7184526423086,
+        "dual_objective": 1322.7184526423096,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 5.8677531278306105e-08
+      }
+    ]
+  },
+  {
+    "regional_share": 0.0,
+    "pseudo_weight": 3.0,
+    "geh_lt5_share": 0.3816793893129771,
+    "mae_vph": 249.33497368347906,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1088.5892466586445,
+        "dual_objective": 1088.5892466586433,
+        "relative_duality_gap": 1.044350181398269e-15,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 5.4653614967037356e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1038.2193237304198,
+        "dual_objective": 1038.2193237304198,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 5.266578839702163e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1037.7858157771952,
+        "dual_objective": 1037.7858157771948,
+        "relative_duality_gap": 4.3818998484374636e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 5.293880889212232e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1052.1415461029699,
+        "dual_objective": 1052.141546102971,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 1.6311356709763913e-09
+      },
+      {
+        "success": true,
+        "primal_objective": 1152.6682446513164,
+        "dual_objective": 1152.6682446513164,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 6.8682837195410684e-12
+      }
+    ]
+  },
+  {
+    "regional_share": 0.5,
+    "pseudo_weight": 3.0,
+    "geh_lt5_share": 0.37404580152671757,
+    "mae_vph": 243.69677591421154,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1057.3012111160463,
+        "dual_objective": 1057.3012111160465,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 2.5559998562130204e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1007.2590723193184,
+        "dual_objective": 1007.2590723193194,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 3.6762259902900496e-13
+      },
+      {
+        "success": true,
+        "primal_objective": 1007.591252412663,
+        "dual_objective": 1007.5912524126625,
+        "relative_duality_gap": 5.64151571628845e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 4.18332035678759e-13
+      },
+      {
+        "success": true,
+        "primal_objective": 1016.795471657768,
+        "dual_objective": 1016.7954716577683,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 4.7627235488789665e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1122.3161630695854,
+        "dual_objective": 1122.3161630695863,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 2.9594889597306384e-07
+      }
+    ]
+  },
+  {
+    "regional_share": 0.5,
+    "pseudo_weight": 30.0,
+    "geh_lt5_share": 0.4580152671755725,
+    "mae_vph": 220.01768892009088,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1261.9824162077543,
+        "dual_objective": 1261.9824162077557,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 1.411276651097637e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1121.985975886362,
+        "dual_objective": 1121.9859758863613,
+        "relative_duality_gap": 6.079586028611675e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 1.0011895312800334e-08
+      },
+      {
+        "success": true,
+        "primal_objective": 1187.4903263459958,
+        "dual_objective": 1187.490326345996,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 2.2866889803907497e-07
+      },
+      {
+        "success": true,
+        "primal_objective": 1203.6992347571204,
+        "dual_objective": 1203.6992347571208,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 4.07068112551201e-08
+      },
+      {
+        "success": true,
+        "primal_objective": 1292.8992850376826,
+        "dual_objective": 1292.8992850376812,
+        "relative_duality_gap": 1.0551804525281568e-15,
+        "optimizer_message": "A bad approximation caused failure to predict improvement.",
+        "iterations": 10,
+        "gradient_max": 1.1451042611909656e-06
+      }
+    ]
+  },
+  {
+    "regional_share": 1.0,
+    "pseudo_weight": 30.0,
+    "geh_lt5_share": 0.45038167938931295,
+    "mae_vph": 221.19309762618317,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1246.431508499498,
+        "dual_objective": 1246.4315084994982,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 9.755113383747016e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1116.3077050387028,
+        "dual_objective": 1116.3077050387024,
+        "relative_duality_gap": 4.0736738520558527e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 1.3712736723903163e-07
+      },
+      {
+        "success": true,
+        "primal_objective": 1184.2788194043399,
+        "dual_objective": 1184.2788194043394,
+        "relative_duality_gap": 3.8398672967501835e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 8.216234448354953e-08
+      },
+      {
+        "success": true,
+        "primal_objective": 1197.184029583393,
+        "dual_objective": 1197.1840295833938,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 1.4964807171224948e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1290.9183036406178,
+        "dual_objective": 1290.918303640619,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 1.3883568072969865e-08
+      }
+    ]
+  },
+  {
+    "regional_share": 1.0,
+    "pseudo_weight": 3.0,
+    "geh_lt5_share": 0.3816793893129771,
+    "mae_vph": 239.11421579358026,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1043.6810282464687,
+        "dual_objective": 1043.6810282464694,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 1.6344703368531555e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1000.6337245987818,
+        "dual_objective": 1000.6337245987818,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 2.9531932455029164e-13
+      },
+      {
+        "success": true,
+        "primal_objective": 1004.5083665340599,
+        "dual_objective": 1004.5083665340599,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 2.0696333535852318e-11
+      },
+      {
+        "success": true,
+        "primal_objective": 1001.4206474896198,
+        "dual_objective": 1001.4206474896193,
+        "relative_duality_gap": 4.541022316909815e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 5.701661365264954e-12
+      },
+      {
+        "success": true,
+        "primal_objective": 1117.9035282047714,
+        "dual_objective": 1117.903528204772,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 7.341602821508975e-07
+      }
+    ]
+  }
+]

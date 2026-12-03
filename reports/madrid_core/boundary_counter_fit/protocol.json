@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "scripts/madrid_boundary_counter_fit.py": "464a508f86e3b500b64f7c376e89c868b9a7ff91cd770b96c71f76fd74c15aa6",
+    "scripts/madrid_endpoint_fit.py": "471a4a41860fe91ff8016f00a5b8619921953b8fa08c811dc4f27855bd776e16",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "reports/madrid_core/citywide_local_fit/evidence.json": "720823ad29a182f6215b8175be6ca7bc5cba91c6a80decebaf945ac7099d19cb",
+    "src/experiments/local_route_problem.py": "77a2b78ec2b8dbc31b33a038e4852b1569e3ed8d928e2a6accb4114189e91245",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+    "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/v6/base_wa/pool.rou.xml": "1b598495203003778bef4f90076af41c3884138ffc4d5413c3bd48053d1ccf83",
+    "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+    "reports/madrid_core/wide_sensor_fit/estimates.csv": "63fb4f3d30909e30434b3a229c1fb2ed1092bd1b4a326f5224547b4549442759",
+    "reports/madrid_core/wide_sensor_fit/crossvalidated_counts.csv": "fd20e5c77a4499bbccf7eeeea35d7e4db89286368aed4101d8ffdc28a088162d"
+  },
+  "new_labels": "Only detector IDs on unscored roads; every original calibration and held-out road excluded",
+  "original_targets_changed": false,
+  "minimum_observations_each_quarter": 20,
+  "auxiliary_variance": "max((0.15 * hourly_vph)^2, hourly_vph, 25) / weight",
+  "weight_candidates": [
+    0,
+    1,
+    10
+  ],
+  "selection": "Original calibration-only five folds: GEH, then MAE",
+  "endpoint_rule": "The preceding calibration-selected no-internal-motorway rule",
+  "heldout_labels_fit_or_select": false,
+  "app_model_replaced": false
+}

@@ -1,0 +1,63 @@
+{
+  "browser": "157.0.8103.79",
+  "transport": "Chrome request interception to real FastAPI over stdio",
+  "routes": [
+    "greater_noida/",
+    "greater_noida/real",
+    "greater_noida/live",
+    "greater_noida/day",
+    "greater_noida/lab",
+    "greater_noida/compare",
+    "greater_noida/control",
+    "greater_noida/detour",
+    "greater_noida/workzone",
+    "greater_noida/commute",
+    "greater_noida/ai",
+    "greater_noida/experiments",
+    "greater_noida/platform",
+    "greater_noida/demo",
+    "madrid_core/",
+    "madrid_core/real",
+    "madrid_core/live",
+    "madrid_core/day",
+    "madrid_core/lab",
+    "madrid_core/compare",
+    "madrid_core/control",
+    "madrid_core/detour",
+    "madrid_core/workzone",
+    "madrid_core/commute",
+    "madrid_core/ai",
+    "madrid_core/experiments",
+    "madrid_core/platform",
+    "madrid_core/demo"
+  ],
+  "narrow_layouts": [
+    "greater_noida/",
+    "greater_noida/live",
+    "greater_noida/workzone",
+    "greater_noida/platform",
+    "madrid_core/",
+    "madrid_core/live",
+    "madrid_core/workzone",
+    "madrid_core/platform"
+  ],
+  "reports": [
+    "greater_noida",
+    "madrid_core"
+  ],
+  "forecast_replay": true,
+  "map_worker": true,
+  "invalid_city_fallback": true,
+  "worker_activity": [
+    {
+      "url": "http://udt.test/assets/maplibre-gl-worker-CMkqA50c.mjs",
+      "replies": 2,
+      "errors": 0
+    }
+  ],
+  "work_zone": {
+    "status": "done",
+    "options": 5,
+    "seconds": 7.603
+  }
+}

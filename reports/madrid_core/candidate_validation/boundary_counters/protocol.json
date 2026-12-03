@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "scripts/madrid_candidate_validate.py": "eaf794ad0821920cdf50441ea5c2e52399185d288d1d5eb271302b17183f8f4f",
+    "reports/madrid_core/boundary_counter_fit/evidence.json": "52afedabe07596a88ecc35e01d49fe870ccffe11877252d9ec6ae2b26a8a9d47",
+    "reports/madrid_core/boundary_counter_fit/fitted_routes.rou.xml": "08f54760e4c3c65854d7cc6079e1bbee1583fc47705929e4d75de81c65c7c20e",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/fitted_0700_0800.rou.xml": "f9e186b56031a0445444a2ae991667986ee670c50f6f6f74f753807fdc8e4f0e",
+    "experiments/madrid/candidate_validation_2026-11-16/boundary_counters/vehicles.rou.xml": "ef7cecf2aae2b5ff9f1f5458e4fbc13e64842b0cedc9149431789a25e0a79d2a",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+    "experiments/madrid/candidate_validation_2026-11-16/boundary_counters/actuated.add.xml": "68644309a79bad28b1fb4730c87b4202ad2f2eb151d2664803c2f31812b9b4d3"
+  },
+  "candidate": "boundary_counters",
+  "vehicles": 54689,
+  "selection": "Zero collision events, then calibration-road GEH share and MAE",
+  "heldout_counts_fit_or_select": false,
+  "params": {
+    "tau": 1.2,
+    "minGap": 2.21,
+    "sigma": 0.3,
+    "accel": 3.2,
+    "lcStrategic": 5,
+    "lcCooperative": 1,
+    "lcAssertive": 1.0,
+    "lcSpeedGain": 1,
+    "jmTimegapMinor": 1.0,
+    "impatience": 0
+  },
+  "step_seconds": 0.5,
+  "warmup_minutes": 60,
+  "teleport_timeout_seconds": 300,
+  "merge_priority_status": "Geometry hypothesis remains unverified; source-backed signal alternatives tested separately",
+  "seed_checks": [
+    2,
+    3
+  ],
+  "app_model_replaced": false
+}

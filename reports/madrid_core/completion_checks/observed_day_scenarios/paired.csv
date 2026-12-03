@@ -1,0 +1,17 @@
+arm,baseline_arm,context,seed,delay_change_veh_h,unserved_change,teleport_change,collisions,collisions_ref,improved
+signal_actuated,baseline,2026-10-14,11,-260.3423166666667,-122,-7,0,0,True
+signal_actuated,baseline,2026-10-14,12,-241.3261666666667,-95,-8,0,0,True
+signal_actuated,baseline,2026-10-03,11,-14.14239444444444,0,0,0,0,True
+signal_actuated,baseline,2026-10-03,12,-14.374677777777777,0,0,0,0,True
+closure_none,baseline,2026-10-14,11,-8.205597222222195,184,-1,0,0,False
+closure_none,baseline,2026-10-14,12,-17.239225000000033,178,-3,0,0,False
+closure_none,baseline,2026-10-03,11,-1.0543555555555528,31,0,0,0,False
+closure_none,baseline,2026-10-03,12,-1.4721972222222206,50,0,0,0,False
+closure_split_25,closure_none,2026-10-14,11,1.482205555555538,-53,2,0,0,False
+closure_split_25,closure_none,2026-10-14,12,5.330277777777781,-52,1,0,0,False
+closure_split_25,closure_none,2026-10-03,11,0.36676666666667046,-11,0,0,0,False
+closure_split_25,closure_none,2026-10-03,12,0.41678888888889176,-13,0,0,0,False
+workzone_slowdown,baseline,2026-10-14,11,0.8735611111111439,-1,-1,0,0,False
+workzone_slowdown,baseline,2026-10-14,12,0.12503055555549736,-1,-3,0,0,False
+workzone_slowdown,baseline,2026-10-03,11,0.1687777777777839,0,0,0,0,False
+workzone_slowdown,baseline,2026-10-03,12,0.7107444444444475,0,0,0,0,False

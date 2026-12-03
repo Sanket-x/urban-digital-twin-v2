@@ -1,0 +1,80 @@
+{
+  "period": "September and October 2026, 08:00\u201309:00 local time on nonholiday weekdays",
+  "rule": "Exclude roads and aliases used in fitting or earlier spatial tests. Require all four quarters.",
+  "minimum_complete_mornings_per_counter": 8,
+  "candidate_roads": 8,
+  "roads_usable": 0,
+  "largest_complete_morning_count": 6,
+  "candidate_observations": [
+    {
+      "id": 10171,
+      "edge": "4297457",
+      "wide_alias": "4297457",
+      "september_days": 0,
+      "october_days": 6,
+      "complete_mornings": 6
+    },
+    {
+      "id": 6657,
+      "edge": "192162068",
+      "wide_alias": "192162068",
+      "september_days": 0,
+      "october_days": 0,
+      "complete_mornings": 0
+    },
+    {
+      "id": 6727,
+      "edge": "112081136",
+      "wide_alias": "112081136",
+      "september_days": 0,
+      "october_days": 0,
+      "complete_mornings": 0
+    },
+    {
+      "id": 10297,
+      "edge": "29144168",
+      "wide_alias": "29144168",
+      "september_days": 0,
+      "october_days": 2,
+      "complete_mornings": 2
+    },
+    {
+      "id": 6658,
+      "edge": "4317984",
+      "wide_alias": "4317984",
+      "september_days": 0,
+      "october_days": 0,
+      "complete_mornings": 0
+    },
+    {
+      "id": 10264,
+      "edge": "192162058",
+      "wide_alias": "192162058",
+      "september_days": 0,
+      "october_days": 0,
+      "complete_mornings": 0
+    },
+    {
+      "id": 6659,
+      "edge": "31769540",
+      "wide_alias": "31769540",
+      "september_days": 0,
+      "october_days": 0,
+      "complete_mornings": 0
+    },
+    {
+      "id": 6660,
+      "edge": "186227904",
+      "wide_alias": "186227904",
+      "september_days": 0,
+      "october_days": 0,
+      "complete_mornings": 0
+    }
+  ],
+  "inputs": {
+    "reports/madrid_core/october_simulation_check/additional_road_eligibility.csv": "1c770c28015d5dd093b684832b24221b0dd493bc2c01719d20508e1743d5df4d",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "data/processed/madrid_core_counts_october.parquet": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+    "scripts/madrid_fresh_road_check.py": "18b15e56da639a83131108c9260525db8e8863c6f4a1a9e86c639695f6faf02e"
+  }
+}

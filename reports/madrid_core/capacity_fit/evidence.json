@@ -1,0 +1,291 @@
+{
+  "protocol": {
+    "inputs": {
+      "scripts/madrid_capacity_fit.py": "363414ca53835e675927b2366404c1924c6cbdc8415d2feb3fc6291f5f241625",
+      "src/experiments/capacity_routes.py": "72f60a7faa32768c7c47e0f966ece23e16c9631337658e7eb85f3e4373ded4d6",
+      "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+      "src/experiments/madrid_calibration.py": "59b2d150c678769dcae1958a535628bf627b00af3159676b81be6d6b05ddc955",
+      "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+      "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+      "experiments/madrid/v6/base_wa/pool.rou.xml": "1b598495203003778bef4f90076af41c3884138ffc4d5413c3bd48053d1ccf83",
+      "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+      "reports/madrid_core/wide_sensor_fit/estimates.csv": "63fb4f3d30909e30434b3a229c1fb2ed1092bd1b4a326f5224547b4549442759",
+      "reports/madrid_core/wide_sensor_fit/crossvalidated_counts.csv": "fd20e5c77a4499bbccf7eeeea35d7e4db89286368aed4101d8ffdc28a088162d",
+      "reports/madrid_core/wide_route_fit/evidence.json": "d1b453ac14a2d33315e323281eeb695ffa91943d1612f1fe5032c27e4aec347a"
+    },
+    "entry_penalty_weights": [
+      0,
+      1,
+      10
+    ],
+    "entry_relative_uncertainty": 0.1,
+    "entry_capacity": "Existing geometry-based entry_capacity_vph; no detector labels",
+    "selection": "5-fold original calibration-road GEH share, then MAE, seed 7",
+    "pseudo_count_weight": 30,
+    "temporary_weight": 1,
+    "KL_weight": 0.03,
+    "scope": "Soft capacity penalties, not hard physical feasibility or measured entry capacities",
+    "heldout_labels_fit_or_select": false,
+    "app_model_replaced": false
+  },
+  "cv": [
+    {
+      "entry_weight": 0,
+      "geh_lt5_share": 0.4732824427480916,
+      "mae_vph": 218.8689257268331,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "primal_objective": 1299.393418967626,
+          "dual_objective": 1299.3934189676254,
+          "relative_duality_gap": 5.24953425477285e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 4.870547298807537e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1152.7756155775369,
+          "dual_objective": 1152.7756155775353,
+          "relative_duality_gap": 1.3806812935622601e-15,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 3.2989222464863133e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1217.9746594252708,
+          "dual_objective": 1217.974659425272,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 4.322867397377195e-09
+        },
+        {
+          "success": true,
+          "primal_objective": 1234.7990959266851,
+          "dual_objective": 1234.799095926685,
+          "relative_duality_gap": 1.8413819397283728e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 8,
+          "gradient_max": 5.053522897924267e-07
+        },
+        {
+          "success": true,
+          "primal_objective": 1322.7184526423086,
+          "dual_objective": 1322.7184526423096,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 5.8677531278306105e-08
+        }
+      ]
+    },
+    {
+      "entry_weight": 1,
+      "geh_lt5_share": 0.4732824427480916,
+      "mae_vph": 220.1417477952992,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "relative_duality_gap": 1.488656692842547e-12,
+          "primal_objective": 1329.4270469297612,
+          "dual_objective": 1329.4270469277822,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 148,
+          "max_capacity_excess_vph": 601.6638062811232,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 1.6935426705859332e-11,
+          "primal_objective": 1221.7720993029832,
+          "dual_objective": 1221.772099282292,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 135,
+          "max_capacity_excess_vph": 600.251222882054,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 3.02274521175051e-13,
+          "primal_objective": 1275.7468014593292,
+          "dual_objective": 1275.7468014589435,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 140,
+          "max_capacity_excess_vph": 261.22157690545043,
+          "capacity_roads_exceeded": 3,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 3.6267771872229775e-13,
+          "primal_objective": 1290.8496264588193,
+          "dual_objective": 1290.8496264583512,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 143,
+          "max_capacity_excess_vph": 558.2723610086537,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 8.488503764656005e-13,
+          "primal_objective": 1394.482923228621,
+          "dual_objective": 1394.4829232274374,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 149,
+          "max_capacity_excess_vph": 600.3357819758314,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        }
+      ]
+    },
+    {
+      "entry_weight": 10,
+      "geh_lt5_share": 0.4732824427480916,
+      "mae_vph": 221.96239057117614,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "relative_duality_gap": 5.751819393580112e-13,
+          "primal_objective": 1422.7113230181685,
+          "dual_objective": 1422.7113230173502,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 146,
+          "max_capacity_excess_vph": 327.77715967866175,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 1.8872367847006695e-12,
+          "primal_objective": 1336.7219998537605,
+          "dual_objective": 1336.7219998512378,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 143,
+          "max_capacity_excess_vph": 327.12407968463094,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 3.3840969625675357e-13,
+          "primal_objective": 1302.7923300103387,
+          "dual_objective": 1302.7923300098978,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 143,
+          "max_capacity_excess_vph": 39.53855726214613,
+          "capacity_roads_exceeded": 3,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 5.42745593334462e-13,
+          "primal_objective": 1380.8009562208779,
+          "dual_objective": 1380.8009562201285,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 138,
+          "max_capacity_excess_vph": 303.77086833378576,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        },
+        {
+          "success": true,
+          "relative_duality_gap": 3.6081072117525263e-13,
+          "primal_objective": 1508.6374851558385,
+          "dual_objective": 1508.6374851552941,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 150,
+          "max_capacity_excess_vph": 327.20184024699074,
+          "capacity_roads_exceeded": 4,
+          "scope": "Soft capacity penalty, not proof of insertability in SUMO"
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "entry_weight": 0,
+    "geh_lt5_share": 0.4732824427480916,
+    "mae_vph": 218.8689257268331,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1299.393418967626,
+        "dual_objective": 1299.3934189676254,
+        "relative_duality_gap": 5.24953425477285e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 4.870547298807537e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1152.7756155775369,
+        "dual_objective": 1152.7756155775353,
+        "relative_duality_gap": 1.3806812935622601e-15,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 3.2989222464863133e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1217.9746594252708,
+        "dual_objective": 1217.974659425272,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 4.322867397377195e-09
+      },
+      {
+        "success": true,
+        "primal_objective": 1234.7990959266851,
+        "dual_objective": 1234.799095926685,
+        "relative_duality_gap": 1.8413819397283728e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 5.053522897924267e-07
+      },
+      {
+        "success": true,
+        "primal_objective": 1322.7184526423086,
+        "dual_objective": 1322.7184526423096,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 5.8677531278306105e-08
+      }
+    ]
+  },
+  "fit": {
+    "success": true,
+    "primal_objective": 1573.377851229952,
+    "dual_objective": 1573.377851229952,
+    "relative_duality_gap": 0.0,
+    "optimizer_message": "Optimization terminated successfully.",
+    "iterations": 9,
+    "gradient_max": 5.026764650362114e-09
+  },
+  "scores": {
+    "calibration": {
+      "roads": 131,
+      "geh_lt5_share": 0.9923664122137404,
+      "mae_vph": 22.377581387773848
+    },
+    "validation": {
+      "roads": 33,
+      "geh_lt5_share": 0.5151515151515151,
+      "mae_vph": 214.33610241015617
+    }
+  },
+  "entries": 452,
+  "simulated": false,
+  "app_model_replaced": false
+}

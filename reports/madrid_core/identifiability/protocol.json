@@ -1,0 +1,14 @@
+{
+  "constraint": "All 131 calibration-road GEH values below 5; nonnegative path flows",
+  "geh_constraint": 4.999,
+  "total_demand_upper_bound_veh_h": 47542.82385,
+  "cap_basis": "1.5 times the calibration-fitted hourly demand, without using held-out counts",
+  "routes": 5817,
+  "heldout_counts_used_in_constraints": false,
+  "inputs": {
+    "experiments/madrid/milestones/m1_2026-11-03/demand/fitted_0800_0900.rou.xml": "4a8824da4a7cb1179ff8f8f9a817dca970f7492023c756a18d344f97d5150f8a",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "scripts/madrid_identifiability.py": "bac3a1d5573204b7345b0ecde47095351ba897327734c3c33a9674deb894b9ce"
+  }
+}

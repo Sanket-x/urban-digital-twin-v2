@@ -1,0 +1,34 @@
+{
+  "roads": 33,
+  "clock": "08:00\u201309:00 Europe/Madrid; first 60 simulation minutes are warm-up",
+  "route_plan_passes": 16,
+  "seeds": [
+    {
+      "seed": 1,
+      "simulated_passes": 14,
+      "simulation_failures_with_low_plan_and_low_delivery": 7,
+      "simulation_failures_within_target_in_route_proxy": 3
+    },
+    {
+      "seed": 2,
+      "simulated_passes": 14,
+      "simulation_failures_with_low_plan_and_low_delivery": 7,
+      "simulation_failures_within_target_in_route_proxy": 3
+    },
+    {
+      "seed": 3,
+      "simulated_passes": 14,
+      "simulation_failures_with_low_plan_and_low_delivery": 7,
+      "simulation_failures_within_target_in_route_proxy": 3
+    }
+  ],
+  "interpretation": "Free-flow entry times are a route-allocation proxy. Congestion and signal delay can shift arrivals; this is not a validation score.",
+  "inputs": {
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/geh_by_edge.csv": "2b7c9a2e1ad3748c44c9dd2058f8addebee03e088767eda0aa27bd7d166956d7",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/geh_by_edge.csv": "010365a78b598110f1131dc7afe83d16d65376ed4417d853461b7587f12d261c",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/geh_by_edge.csv": "5ca0cdc4ab85d72bdaf8890b1244ae5a408fa1fa699a51f4e7cf18eeb34a09b6",
+    "scripts/madrid_route_delivery_diagnostic.py": "2bbd47fa3f0a1b9cdaec4960c5b9f1cf22afcbd9f8bbdad3a4bcafd2fc36dd3b"
+  }
+}

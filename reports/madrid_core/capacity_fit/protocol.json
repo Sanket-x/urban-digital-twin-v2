@@ -1,0 +1,31 @@
+{
+  "inputs": {
+    "scripts/madrid_capacity_fit.py": "363414ca53835e675927b2366404c1924c6cbdc8415d2feb3fc6291f5f241625",
+    "src/experiments/capacity_routes.py": "72f60a7faa32768c7c47e0f966ece23e16c9631337658e7eb85f3e4373ded4d6",
+    "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+    "src/experiments/madrid_calibration.py": "59b2d150c678769dcae1958a535628bf627b00af3159676b81be6d6b05ddc955",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+    "experiments/madrid/v6/base_wa/pool.rou.xml": "1b598495203003778bef4f90076af41c3884138ffc4d5413c3bd48053d1ccf83",
+    "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "reports/madrid_core/wide_sensor_fit/estimates.csv": "63fb4f3d30909e30434b3a229c1fb2ed1092bd1b4a326f5224547b4549442759",
+    "reports/madrid_core/wide_sensor_fit/crossvalidated_counts.csv": "fd20e5c77a4499bbccf7eeeea35d7e4db89286368aed4101d8ffdc28a088162d",
+    "reports/madrid_core/wide_route_fit/evidence.json": "d1b453ac14a2d33315e323281eeb695ffa91943d1612f1fe5032c27e4aec347a"
+  },
+  "entry_penalty_weights": [
+    0,
+    1,
+    10
+  ],
+  "entry_relative_uncertainty": 0.1,
+  "entry_capacity": "Existing geometry-based entry_capacity_vph; no detector labels",
+  "selection": "5-fold original calibration-road GEH share, then MAE, seed 7",
+  "pseudo_count_weight": 30,
+  "temporary_weight": 1,
+  "KL_weight": 0.03,
+  "scope": "Soft capacity penalties, not hard physical feasibility or measured entry capacities",
+  "heldout_labels_fit_or_select": false,
+  "app_model_replaced": false
+}

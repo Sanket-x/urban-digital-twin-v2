@@ -1,0 +1,16 @@
+# docker compose up --build   ->   http://localhost:8000
+services:
+  web:
+    build: .
+    image: urban-digital-twin
+    ports:
+      - "8000:8000"
+    environment:
+      UDT_MAX_PARALLEL_JOBS: "2"        # simulations at the same time (each uses one CPU core or more)
+      UDT_MAX_QUEUED_JOBS: "20"         # waiting + running jobs before new ones get HTTP 429
+    volumes:
+      - udt-experiments:/app/experiments   # runs, registry and trained models survive restarts
+    restart: unless-stopped
+
+volumes:
+  udt-experiments:

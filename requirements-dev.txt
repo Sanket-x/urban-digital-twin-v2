@@ -1,0 +1,6 @@
+# Development extras on top of requirements.txt (not needed to run the app or the Docker image).
+-r requirements.txt
+
+# browser tests (tests/test_browser.py, opt-in with UDT_BROWSER_TESTS=1); they use an installed Edge/Chrome
+# or Playwright's Chromium (python -m playwright install chromium)
+playwright==1.64.1

@@ -1,0 +1,35 @@
+{
+  "created_at_utc": "2026-11-16T18:11:39.901484+00:00",
+  "inputs": {
+    "scripts/madrid_citywide_inputs.py": "e6a39842df10be4951792438d2bf68a2969d878de02857015dc0552e3b05fb76",
+    "src/data/madrid.py": "99947903d3bab3adf872c208888ed93fcd6f3e8911eb7aafe3756d548b627b5a",
+    "experiments/madrid/edm/region_orig.net.xml": "09ec48e7e637aa8972565cab9655670ccaa32741e473ebb20b44ef07b4978cdc",
+    "data/raw/madrid/locations/pmed_ubicacion_09-2026.csv": "2cd3a4e97a4e25589068616148cd84841dfa1db71844247f5bb874648e961286",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "reports/madrid_core/regional_prior/detector_mapping.csv": "769eb9fb19ff7a044d97fdbe950ceaf9e22fbd62906aae4c6a5029d4d08b97a3",
+    "data/raw/madrid/traffic/04-2026.zip": "d9dcd8ed4cf17c75cd28b79704d1e286c7fd7547c056967560fe419277c0476c",
+    "data/raw/madrid/traffic/05-2026.zip": "cf7ed5db95d33623c4dcc31e78c2be6fa1bf4d5958ffca64a13624dc351a6c8b",
+    "data/raw/madrid/traffic/06-2026.zip": "f605b6bda216f99385b6ca8ffdf1ee25c3cf9952bf9dfa4015d38f79d32d023d",
+    "data/raw/madrid/traffic/07-2026.zip": "053a2306b71c5e5d64d05dfa8f1c8508a793fbde808a110e2618b4e0fd7bb27e"
+  },
+  "outputs": {
+    "reports/madrid_core/citywide_inputs/detectors.csv": "e26481e3c806331413e9c9263f7c91c297ce39838915282aab96d72bd2f9ebbc",
+    "reports/madrid_core/citywide_inputs/morning_counts.parquet": "a7363e54efbf975fb900bea046b1eb4cc43a6f1b52a47367510973a43004edd7"
+  },
+  "city_locations": 5083,
+  "permitted_outside_ids": 3129,
+  "excluded_core_ids": 190,
+  "excluded_core_associated_roads": 138,
+  "rows": 1995729,
+  "days": 88,
+  "detectors_with_data": 2930,
+  "core_measurements_extracted": false,
+  "scope": "Geometry-derived outside-core reference matches, not measured turning volumes",
+  "mapping_rule": "Nearest passenger edge within 20m, matching named direction within 30 degrees",
+  "limitations": [
+    "Regional network collapses parallel segments",
+    "No movement-level survey added",
+    "Some spatial mappings remain uncertain"
+  ],
+  "app_model_replaced": false
+}

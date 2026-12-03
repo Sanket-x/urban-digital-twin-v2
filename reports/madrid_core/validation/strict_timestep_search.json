@@ -1,0 +1,121 @@
+{
+  "protocol": {
+    "cases": [
+      {
+        "name": "strict_tau07",
+        "step_length": 0.5,
+        "tau": 0.7,
+        "lcAssertive": 1.0,
+        "impatience": 0,
+        "jmTimegapMinor": 1.0
+      },
+      {
+        "name": "strict_tau10",
+        "step_length": 0.5,
+        "tau": 1.0,
+        "lcAssertive": 1.0,
+        "impatience": 0,
+        "jmTimegapMinor": 1.0
+      }
+    ],
+    "selection": "Physical quality gate (zero collision events), then calibration-road GEH and MAE",
+    "sources": [
+      "https://sumo.dlr.de/docs/Simulation/Safety.html",
+      "https://sumo.dlr.de/docs/Simulation/Basic_Definition.html"
+    ],
+    "note": "Collision events are simulator diagnostics, not a count of real accidents",
+    "app_updates": "deferred by user"
+  },
+  "results": [
+    {
+      "case": {
+        "name": "strict_tau10",
+        "step_length": 0.5,
+        "tau": 1.0,
+        "lcAssertive": 1.0,
+        "impatience": 0,
+        "jmTimegapMinor": 1.0
+      },
+      "seed": 1,
+      "inputs": {
+        "experiments/madrid/milestones/m1_2026-11-03/network/network.net.xml": "f875d88215fc4e68517576f036b83ccaec21a0490959970168672c3b405b3178",
+        "experiments/madrid/milestones/m1_2026-11-03/demand/vehicles_fit2p_seed1.rou.xml": "5f0afc7cafa8a21f87f338555f982da195681b5adf2b51ccbc89527c9aad22b9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "experiments/madrid/micro/search2/s1_07/vtype.add.xml": "de04d1cbe400b1e6c323a90582dc75d6bdb334530782be17bdb29afb157619cd",
+        "scripts/madrid_micro_strict.py": "56682dc35de295bc297068389540f567c97329e005a9175ef0bcbe2acd8fcafe"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 197.375,
+      "teleports": 119,
+      "collision_events": 9,
+      "emergency_braking": 60,
+      "not_inserted": 1080,
+      "loaded": 51972,
+      "calibration": {
+        "roads": 131,
+        "geh_lt5_share": 0.7480916030534351,
+        "median_geh": 2.322589523390033,
+        "mae_vph": 121.4317748091603,
+        "sim_over_observed": 0.8559110445582219
+      },
+      "validation": {
+        "roads": 33,
+        "geh_lt5_share": 0.42424242424242425,
+        "median_geh": 6.897029202145835,
+        "mae_vph": 284.9412878787879,
+        "sim_over_observed": 0.7567888455158824
+      },
+      "physical_quality_passed": false,
+      "spatial_gate_passed": false
+    },
+    {
+      "case": {
+        "name": "strict_tau07",
+        "step_length": 0.5,
+        "tau": 0.7,
+        "lcAssertive": 1.0,
+        "impatience": 0,
+        "jmTimegapMinor": 1.0
+      },
+      "seed": 1,
+      "inputs": {
+        "experiments/madrid/milestones/m1_2026-11-03/network/network.net.xml": "f875d88215fc4e68517576f036b83ccaec21a0490959970168672c3b405b3178",
+        "experiments/madrid/milestones/m1_2026-11-03/demand/vehicles_fit2p_seed1.rou.xml": "5f0afc7cafa8a21f87f338555f982da195681b5adf2b51ccbc89527c9aad22b9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "experiments/madrid/micro/search2/s1_07/vtype.add.xml": "de04d1cbe400b1e6c323a90582dc75d6bdb334530782be17bdb29afb157619cd",
+        "scripts/madrid_micro_strict.py": "56682dc35de295bc297068389540f567c97329e005a9175ef0bcbe2acd8fcafe"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 227.625,
+      "teleports": 696,
+      "collision_events": 5,
+      "emergency_braking": 49,
+      "not_inserted": 1788,
+      "loaded": 51972,
+      "calibration": {
+        "roads": 131,
+        "geh_lt5_share": 0.6183206106870229,
+        "median_geh": 3.1164046488513315,
+        "mae_vph": 149.55582061068702,
+        "sim_over_observed": 0.8115858519156519
+      },
+      "validation": {
+        "roads": 33,
+        "geh_lt5_share": 0.36363636363636365,
+        "median_geh": 8.449664571101305,
+        "mae_vph": 274.6458333333333,
+        "sim_over_observed": 0.7184365763316414
+      },
+      "physical_quality_passed": false,
+      "spatial_gate_passed": false
+    }
+  ],
+  "selected": null,
+  "release_gate_passed": false,
+  "app_model_replaced": false,
+  "next": "Repeat a physically acceptable candidate across seeds and unseen days before release"
+}

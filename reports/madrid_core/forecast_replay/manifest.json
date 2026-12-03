@@ -1,0 +1,25 @@
+{
+  "rows": 1916978,
+  "days": 30,
+  "detectors": 177,
+  "selection": "September historical replay from evaluated records; actual future observations are not exported",
+  "time": "Europe/Madrid local clock",
+  "coverage": "nominal 80% from the frozen day/night method",
+  "models": {
+    "real_count_15min.joblib": "663533f1a90d3a673209082c5cae8be148e8c0d1c5b4f668308a2f679d65d210",
+    "real_count_30min.joblib": "df05d2a4afaa792b0992c9b3e339983c08ab52dc22ad77b1cec5696ea0798ba9",
+    "real_ocupacion_15min.joblib": "60f413835c80ae3484774908283512355f383f55814274c8df94f53f0b096225",
+    "real_ocupacion_30min.joblib": "64467c55dbe719c93e5c56e967acbae73d7f294f3b25f3d4b4b9d986cdc4ae8a",
+    "real_vmed_15min.joblib": "75ad5a7911a0d04655ead345e773d17351f8734dd1a90bf669990def247b8c9d",
+    "real_vmed_30min.joblib": "6453eeb469dc977b720e67ec8ea7b9b812c65dc0bfb64d0baa06b01dae6aeb2d"
+  },
+  "inputs": {
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "config/madrid_stratified_intervals.json": "043716e4df5881abe263b4178c49fa5e313ad8ec41d4737ac051a8a462b782d2",
+    "reports/madrid_core/confirmation_october/registration.json": "cfa66f09716004f053147480d63196c054a1777dd98a36b18de2357c721daae8",
+    "scripts/madrid_forecast_replay.py": "db35155e313c2cd795bf25f777a5209b1121a0f3919e317f90b6bf6009a70c57",
+    "src/experiments/madrid_validation.py": "330b34bd9606fcfeabc076e64837cebdbdfa85981870dd2c27413ba55aeeb71b",
+    "src/experiments/stratified_intervals.py": "585b212128ffc1acaf523ad0c6f0e4d73c7ad4dbb33e697f7196590577e4febd"
+  },
+  "output_sha256": "664a7a5af80f09cf804ea8321167c162eb3cbfad1dc2e16017944bca176d12ee"
+}

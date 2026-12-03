@@ -1,0 +1,13 @@
+{
+  "browser": "157.0.8103.79",
+  "path_prefix": "/milestone2/",
+  "forecast_replay": true,
+  "worker": {
+    "url": "http://udt-static.test/milestone2/assets/maplibre-gl-worker-CMkqA50c.mjs",
+    "replies": 37,
+    "errors": 0
+  },
+  "saved_forecast_files": 6,
+  "validation_results_visible": true,
+  "missing_assets": []
+}

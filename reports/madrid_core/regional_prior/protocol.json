@@ -1,0 +1,41 @@
+{
+  "registered_at_utc": "2026-11-16T13:47:36.876070+00:00",
+  "inputs": {
+    "scripts/madrid_regional_prior.py": "07ad30e3a067d29b1edb07ac73de3e72bd150c9a5947494fceb1aa3d23f15838",
+    "src/experiments/regional_prior.py": "ae832efcd407f8976e39d109e9217b29ce72eb3c232150959e99e7e04b888eb3",
+    "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+    "scripts/madrid_wide_sensor_fit.py": "106694fbcd2acc1e334d684b4175ad7d4e256b217b3c3b52665174a09e6b10fb",
+    "src/data/madrid.py": "99947903d3bab3adf872c208888ed93fcd6f3e8911eb7aafe3756d548b627b5a",
+    "experiments/madrid/edm/region_orig.net.xml": "09ec48e7e637aa8972565cab9655670ccaa32741e473ebb20b44ef07b4978cdc",
+    "experiments/madrid/edm/prior_v1/region_routes.rou.xml": "800f1f9921b034ad1e86506903c985e9682cbd8e7fda6da90f1a1c10b0e22b0e",
+    "experiments/madrid/edm/prior_v3/prior_trips.csv": "600dd74bec39ef1de67898549ba936c6a79b412e015f00b48344df3d2bc56bc0",
+    "data/raw/edm2018/viajes.parquet": "4936872b96f7468ad6bbbd2faedeb5587b3decbdd2832ad8da8ba937694905a7",
+    "data/raw/edm2018/ZT1259.geojson": "a30673d5db3cc32389a22a18d54e29b040ed87ea6eccfdfeba45771572aac6e7",
+    "experiments/madrid/big6/networks/madrid_big/detectors.csv": "5553ef8f6aa76cf7408b660f19b1c9a7d843aeee8a4fd8bd8644cb6408be44a1",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "data/processed/madrid_big_counts.parquet": "e3621fed1974dfbc5f5b2deede5981708677492370e8b5fdcc8e9fd88642c4a2",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33"
+  },
+  "regional_labels": "Only 08:00-09:00 April-July weekday counts outside all core detector IDs",
+  "exclusion": "Also exclude any regional edge matched to any core detector, before count aggregation",
+  "geometry": "Same original OSM way; <=20m from shape; <=30deg from wide-network direction",
+  "coarse_group_quality": "Exclude an external group if range/mean of its counter hourly targets exceeds 0.5",
+  "survey_samples": 5,
+  "metadata_check": "All saved pt/trip/weight records must match exactly",
+  "routing_time_assumption": "Cached regional free-flow exit timestamps, not measured journey times",
+  "KL_candidates": [
+    0.003,
+    0.03,
+    0.3
+  ],
+  "selection": "3-fold outside-region-road GEH share, then MAE; seed 11",
+  "OD_multiplier_bounds": [
+    0.2,
+    5
+  ],
+  "core_prior_total_weight_preserved": true,
+  "local_counts_fit_or_select": false,
+  "heldout_counts_fit_or_select": false,
+  "simulated": false,
+  "app_model_replaced": false
+}

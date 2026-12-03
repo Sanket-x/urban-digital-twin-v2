@@ -1,0 +1,105 @@
+{
+  "target": "count",
+  "unit": "vehicles/15min",
+  "horizon_minutes": 30,
+  "selected_model": "hgb_31",
+  "validation_mae": {
+    "hgb_15": 18.04941590140995,
+    "hgb_31": 15.825222499718853
+  },
+  "selected_baseline": "persistence",
+  "model": {
+    "mae": 13.370107497257814,
+    "rmse": 26.29443531818347,
+    "r2": 0.9824476368256763,
+    "n": 453858
+  },
+  "baselines": {
+    "persistence": {
+      "mae": 21.168562805867467,
+      "rmse": 42.163707978513166,
+      "r2": 0.9548679051078115,
+      "n": 453858
+    },
+    "historical": {
+      "mae": 16.037547705709528,
+      "rmse": 34.0385750741667,
+      "r2": 0.9705862334200615,
+      "n": 453858
+    },
+    "previous_week": {
+      "mae": 20.7965163799966,
+      "rmse": 41.632357327884485,
+      "r2": 0.9559982545966914,
+      "n": 453858
+    }
+  },
+  "paired_days_vs_selected_baseline": {
+    "days": 30,
+    "mean_daily_mae_difference": -7.79004948595177,
+    "difference_ci95": [
+      -8.530150640005594,
+      -6.970030004449491
+    ],
+    "days_improved": 30,
+    "daily_mae": 13.35220507158608
+  },
+  "interval80": {
+    "radius": 22.31139436952681,
+    "coverage": 0.841683962825377,
+    "mean_width": 41.623111154760004,
+    "method": "August residual quantile; coverage under drift is empirical"
+  },
+  "stress": [
+    {
+      "missing_input_share": 0.1,
+      "mae": 15.556976707524326,
+      "rmse": 32.711633578325284,
+      "r2": 0.9728348339157583,
+      "n": 453858
+    },
+    {
+      "missing_input_share": 0.2,
+      "mae": 17.76425408395914,
+      "rmse": 38.177948110810924,
+      "r2": 0.9629973297314648,
+      "n": 453858
+    }
+  ],
+  "quality": {
+    "raw_rows": 3176924,
+    "usable_values": 2769658,
+    "excluded_values": 407266,
+    "detectors": 184,
+    "first": "2026-04-01 00:00:00",
+    "last": "2026-09-30 23:45:00",
+    "full_integration_required": true,
+    "unsupported_detector_rows": 104790,
+    "purged_boundary_rows": 728,
+    "scored_rows": 2761724
+  },
+  "split_rows": {
+    "train": 1861248,
+    "validation": 446618,
+    "test": 453858
+  },
+  "fit_rows": 180000,
+  "test_detectors": 177,
+  "partitions": {
+    "test": {
+      "first_issue": "2026-09-01 00:00:00",
+      "last_issue": "2026-09-30 23:15:00",
+      "last_target": "2026-09-30 23:45:00"
+    },
+    "train": {
+      "first_issue": "2026-04-01 00:00:00",
+      "last_issue": "2026-07-31 23:15:00",
+      "last_target": "2026-07-31 23:45:00"
+    },
+    "validation": {
+      "first_issue": "2026-08-01 00:00:00",
+      "last_issue": "2026-08-31 23:15:00",
+      "last_target": "2026-08-31 23:45:00"
+    }
+  }
+}

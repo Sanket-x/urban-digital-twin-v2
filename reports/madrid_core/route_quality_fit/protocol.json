@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "scripts/madrid_route_quality_fit.py": "46568130b4059cbfd1222528afd2722c4a04b91c9c59ce285769b76b6420d79e",
+    "src/experiments/route_quality.py": "d5179782dc0e7a6be21daf5b098280b2883bb7fe15c6e2e298f7a2fc6f38d77a",
+    "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+    "experiments/madrid/v6/base_wa/pool.rou.xml": "1b598495203003778bef4f90076af41c3884138ffc4d5413c3bd48053d1ccf83",
+    "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "reports/madrid_core/wide_sensor_fit/estimates.csv": "63fb4f3d30909e30434b3a229c1fb2ed1092bd1b4a326f5224547b4549442759",
+    "reports/madrid_core/wide_sensor_fit/crossvalidated_counts.csv": "fd20e5c77a4499bbccf7eeeea35d7e4db89286368aed4101d8ffdc28a088162d"
+  },
+  "candidates": [
+    "original",
+    "node_cycle_repair",
+    "detour_over_2_repair"
+  ],
+  "repair": "Legal free-flow fastest path with exact first/last road preserved; prior mass conserved",
+  "selection": "5-fold calibration-road GEH share, then MAE, seed 7",
+  "auxiliary_weight": 30,
+  "temporary_weight": 1,
+  "KL_weight": 0.03,
+  "selection_uses_heldout_counts": false,
+  "app_model_replaced": false,
+  "scope": "Routing assumptions tested in development; shortest paths are not observed trajectories"
+}

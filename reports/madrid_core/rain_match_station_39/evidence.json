@@ -1,0 +1,207 @@
+{
+  "station": 39,
+  "municipal_csv": "https://datos.madrid.es/dataset/300352-0-meteorologicos-horarios/resource/300352-180-meteorologicos-horarios-csv/download/300352-180-meteorologicos-horarios-csv.csv",
+  "station_metadata": "https://datos.madrid.es/dataset/300360-0-meteorologicos-estaciones/resource/300360-1-meteorologicos-estaciones-csv/download/300360-1-meteorologicos-estaciones-csv.csv",
+  "inputs": {
+    "D:\\Projectss\\urban-digital-twin\\data\\raw\\madrid\\weather\\hourly_from_2025.csv": "50a404ee8187cb6414a9295a430cfe4b777440474f1d84718110100dba395bda",
+    "D:\\Projectss\\urban-digital-twin\\data\\processed\\madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "D:\\Projectss\\urban-digital-twin\\data\\processed\\madrid_core_counts_october.parquet": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+    "D:\\Projectss\\urban-digital-twin\\scripts\\madrid_rain_match.py": "b82a163978e283335d5f829c1e644f14ebbe30131346bebfb35db8a3b09dab03"
+  },
+  "clock_rows_excluded": 728,
+  "design": "Same detector, month, weekday and 15-minute clock slot; at least two dry control dates; equally weighted wet days",
+  "limitations": [
+    "Observational comparison with one station; local rain, incidents and travel choices may differ",
+    "Weather clock alignment is shown as local/UTC sensitivity until verified",
+    "Hour-ending rain is assigned to all four completed traffic intervals; exact rain onset is unavailable",
+    "Day bootstrap reflects wet-day variability with matched dry estimates held fixed"
+  ],
+  "cases": [
+    {
+      "target": "count",
+      "valid_observations": 3136970,
+      "matched_observations": 27880,
+      "known_precipitation_observations": 3130745,
+      "wet_days": 20,
+      "matched_detectors": 177,
+      "wet_hours": 46,
+      "mean_difference": 2.115014266927567,
+      "percent_difference": 1.6719476268886855,
+      "paired_day_ci95": [
+        -0.6706531260834504,
+        5.101525381646812
+      ],
+      "weather_clock": "local",
+      "threshold_mm": 0.2
+    },
+    {
+      "target": "ocupacion",
+      "valid_observations": 3136970,
+      "matched_observations": 27880,
+      "known_precipitation_observations": 3130745,
+      "wet_days": 20,
+      "matched_detectors": 177,
+      "wet_hours": 46,
+      "mean_difference": 0.7649874022141897,
+      "percent_difference": 14.419284054564697,
+      "paired_day_ci95": [
+        0.3444505749098371,
+        1.2797678390012703
+      ],
+      "weather_clock": "local",
+      "threshold_mm": 0.2
+    },
+    {
+      "target": "vmed",
+      "valid_observations": 363587,
+      "matched_observations": 3211,
+      "known_precipitation_observations": 362888,
+      "wet_days": 20,
+      "matched_detectors": 20,
+      "wet_hours": 46,
+      "mean_difference": -3.968138910749635,
+      "percent_difference": -5.6857619341906975,
+      "paired_day_ci95": [
+        -5.661113270476884,
+        -2.3794201782016144
+      ],
+      "weather_clock": "local",
+      "threshold_mm": 0.2
+    },
+    {
+      "target": "count",
+      "valid_observations": 3136970,
+      "matched_observations": 3880,
+      "known_precipitation_observations": 3130745,
+      "wet_days": 5,
+      "matched_detectors": 177,
+      "wet_hours": 6,
+      "mean_difference": 1.638704657210051,
+      "percent_difference": 1.1018321309156835,
+      "paired_day_ci95": null,
+      "weather_clock": "local",
+      "threshold_mm": 1.0
+    },
+    {
+      "target": "ocupacion",
+      "valid_observations": 3136970,
+      "matched_observations": 3880,
+      "known_precipitation_observations": 3130745,
+      "wet_days": 5,
+      "matched_detectors": 177,
+      "wet_hours": 6,
+      "mean_difference": 1.6948074897628884,
+      "percent_difference": 27.023957376134927,
+      "paired_day_ci95": null,
+      "weather_clock": "local",
+      "threshold_mm": 1.0
+    },
+    {
+      "target": "vmed",
+      "valid_observations": 363587,
+      "matched_observations": 449,
+      "known_precipitation_observations": 362888,
+      "wet_days": 5,
+      "matched_detectors": 20,
+      "wet_hours": 6,
+      "mean_difference": -9.123321189295778,
+      "percent_difference": -12.969747007478821,
+      "paired_day_ci95": null,
+      "weather_clock": "local",
+      "threshold_mm": 1.0
+    },
+    {
+      "target": "count",
+      "valid_observations": 3136970,
+      "matched_observations": 28204,
+      "known_precipitation_observations": 3128964,
+      "wet_days": 19,
+      "matched_detectors": 177,
+      "wet_hours": 46,
+      "mean_difference": 1.1134098231691334,
+      "percent_difference": 0.8458267884784576,
+      "paired_day_ci95": [
+        -2.2920955111443497,
+        4.446804373168665
+      ],
+      "weather_clock": "utc",
+      "threshold_mm": 0.2
+    },
+    {
+      "target": "ocupacion",
+      "valid_observations": 3136970,
+      "matched_observations": 28204,
+      "known_precipitation_observations": 3128964,
+      "wet_days": 19,
+      "matched_detectors": 177,
+      "wet_hours": 46,
+      "mean_difference": 0.6495163209762014,
+      "percent_difference": 10.912190915083206,
+      "paired_day_ci95": [
+        0.2759279309076198,
+        1.0707181137665456
+      ],
+      "weather_clock": "utc",
+      "threshold_mm": 0.2
+    },
+    {
+      "target": "vmed",
+      "valid_observations": 363587,
+      "matched_observations": 3076,
+      "known_precipitation_observations": 362702,
+      "wet_days": 19,
+      "matched_detectors": 20,
+      "wet_hours": 46,
+      "mean_difference": -2.858228383536395,
+      "percent_difference": -4.118446071775269,
+      "paired_day_ci95": [
+        -4.240278282939947,
+        -1.628881981886648
+      ],
+      "weather_clock": "utc",
+      "threshold_mm": 0.2
+    },
+    {
+      "target": "count",
+      "valid_observations": 3136970,
+      "matched_observations": 3810,
+      "known_precipitation_observations": 3128964,
+      "wet_days": 5,
+      "matched_detectors": 176,
+      "wet_hours": 6,
+      "mean_difference": -1.5670205134528368,
+      "percent_difference": -1.0907211584888354,
+      "paired_day_ci95": null,
+      "weather_clock": "utc",
+      "threshold_mm": 1.0
+    },
+    {
+      "target": "ocupacion",
+      "valid_observations": 3136970,
+      "matched_observations": 3810,
+      "known_precipitation_observations": 3128964,
+      "wet_days": 5,
+      "matched_detectors": 176,
+      "wet_hours": 6,
+      "mean_difference": 0.20684586309837244,
+      "percent_difference": 3.6858591051434892,
+      "paired_day_ci95": null,
+      "weather_clock": "utc",
+      "threshold_mm": 1.0
+    },
+    {
+      "target": "vmed",
+      "valid_observations": 363587,
+      "matched_observations": 447,
+      "known_precipitation_observations": 362702,
+      "wet_days": 5,
+      "matched_detectors": 20,
+      "wet_hours": 6,
+      "mean_difference": -2.671043502638896,
+      "percent_difference": -3.7335713861569504,
+      "paired_day_ci95": null,
+      "weather_clock": "utc",
+      "threshold_mm": 1.0
+    }
+  ]
+}

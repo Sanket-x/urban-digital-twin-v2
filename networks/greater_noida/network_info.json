@@ -1,0 +1,50 @@
+{
+  "edges": 512,
+  "junctions": 330,
+  "traffic_lights": 10,
+  "road_km": 88.4,
+  "lane_km": 94.71,
+  "weakly_connected_components": 2,
+  "largest_strongly_connected_edges": 414,
+  "strongly_connected_share": 0.809,
+  "dead_end_junctions": 41,
+  "edge_types": {
+    "highway.tertiary_link": 41,
+    "highway.unclassified": 66,
+    "highway.secondary_link": 9,
+    "highway.tertiary": 320,
+    "highway.motorway_link": 6,
+    "highway.secondary": 54,
+    "highway.motorway": 15,
+    "highway.trunk_link": 1
+  },
+  "extent_m": [
+    3955,
+    3869
+  ],
+  "lefthand": true,
+  "network_id": "greater_noida",
+  "source": "OpenStreetMap (ODbL)",
+  "bbox": [
+    77.495,
+    28.455,
+    77.535,
+    28.49
+  ],
+  "junctions_join_dist": 10.0,
+  "tls_join_dist": 20.0,
+  "signalised_by_rule": [
+    "1013469188",
+    "1013469238",
+    "1013469303",
+    "1013469380",
+    "1013673974",
+    "1013677758",
+    "4165778710",
+    "787112197",
+    "cluster_1007506262_1007507641_1007508429_1007508471",
+    "cluster_12813483615_6537514246"
+  ],
+  "signals_removed_single_phase": [],
+  "osm_file_sha256": "c452a4c163b764c420eb7e0339dc60662cd879c5cfd110848f78b69b6ea8e482"
+}

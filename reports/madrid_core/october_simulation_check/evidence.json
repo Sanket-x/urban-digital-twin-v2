@@ -1,0 +1,65 @@
+{
+  "inputs": {
+    "scripts/madrid_october_simulation_check.py": "6367d09a637c14e7dadea0947702620836c9e2814e56a9641ff5f35a5e3f6a6d",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "data/processed/madrid_core_counts_october.parquet": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/geh_by_edge.csv": "2b7c9a2e1ad3748c44c9dd2058f8addebee03e088767eda0aa27bd7d166956d7",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/geh_by_edge.csv": "010365a78b598110f1131dc7afe83d16d65376ed4417d853461b7587f12d261c",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/geh_by_edge.csv": "5ca0cdc4ab85d72bdaf8890b1244ae5a408fa1fa699a51f4e7cf18eeb34a09b6",
+    "experiments/madrid/big6/networks/madrid_big/detectors.csv": "5553ef8f6aa76cf7408b660f19b1c9a7d843aeee8a4fd8bd8644cb6408be44a1",
+    "data/processed/madrid_big_counts.parquet": "e3621fed1974dfbc5f5b2deede5981708677492370e8b5fdcc8e9fd88642c4a2",
+    "reports/madrid_core/boundary_counter_fit/new_counter_targets.csv": "95a056247ed67f17d482b17db5dbc94be81bd4df76c88add74b3ba165e792f7f",
+    "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/sim_edgedata.xml": "f7f61388c770820c8288fe4e22cbb46c6752763e07bb19c628e2bb19f5eb3a70",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/sim_edgedata.xml": "3cb111bc3979c42471df18c205596e3405265c24cf5a490e27c748681b33a099",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/sim_edgedata.xml": "8ca77ba1456ea00b858cf63caa18a5772f6ff956c57314d27126e8b0e9c5e696"
+  },
+  "seeds": [
+    {
+      "seed": 1,
+      "days": 21,
+      "fully_observed_days": 0,
+      "minimum_complete_roads": 14,
+      "maximum_complete_roads": 31,
+      "min_passing_roads": 1,
+      "max_passing_roads": 12,
+      "mean_daily_pass_share": 0.32714114195919375,
+      "days_meeting_original_gate": 0
+    },
+    {
+      "seed": 2,
+      "days": 21,
+      "fully_observed_days": 0,
+      "minimum_complete_roads": 14,
+      "maximum_complete_roads": 31,
+      "min_passing_roads": 1,
+      "max_passing_roads": 12,
+      "mean_daily_pass_share": 0.32555384037189217,
+      "days_meeting_original_gate": 0
+    },
+    {
+      "seed": 3,
+      "days": 21,
+      "fully_observed_days": 0,
+      "minimum_complete_roads": 14,
+      "maximum_complete_roads": 31,
+      "min_passing_roads": 1,
+      "max_passing_roads": 12,
+      "mean_daily_pass_share": 0.3269765599973768,
+      "days_meeting_original_gate": 0
+    }
+  ],
+  "rule": "Same frozen hourly model flow versus October 08:00\u201309:00 every nonholiday weekday; every registered counter needs four valid quarters",
+  "day_specific_simulations": false,
+  "additional_road_check": {
+    "roads": 0,
+    "counter_ids": [],
+    "minimum_complete_october_weekdays_per_counter": 8,
+    "passing_per_seed": [],
+    "status": "Small separate-road check, insufficient to confirm the spatial target"
+  },
+  "missingness": "Daily shares use measured roads. The 29/33 gate is eligible only when all 33 have measurements."
+}

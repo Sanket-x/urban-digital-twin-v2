@@ -1,0 +1,39 @@
+# Tested on Windows 11, Python 3.11.9 (October 2026). Install into a virtual environment:
+#   python -m venv .venv && .venv\Scripts\activate && pip install -r requirements.txt
+#
+# Traffic simulation (Eclipse SUMO, EPL-2.0). The eclipse-sumo wheel ships the SUMO
+# binaries (sumo, netconvert, duarouter, netgenerate) and tools, so no separate
+# installer or admin rights are needed. libsumo = fast in-process control interface.
+eclipse-sumo==1.27.1
+sumo-data==1.27.1
+sumolib==1.27.1
+traci==1.27.1
+libsumo==1.27.1
+
+# pyarrow must match the Arrow version libsumo 1.27.1 was built against (23.x);
+# see src/__init__.py for the DLL load-order note.
+pyarrow==23.0.1
+
+# Data, ML and optimisation
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+networkx==3.6.1
+pyproj==3.7.2
+PyYAML==6.0.3
+
+# Web app backend (FastAPI serves the React frontend in frontend/) and the
+# lightweight Streamlit analyst console (app.py)
+fastapi==0.141.1
+uvicorn==0.54.0
+streamlit==1.66.1
+plotly==7.1.0
+matplotlib==3.11.2
+pillow==13.0.0          # pinned above the versions with known advisories (pip-audit)
+
+# Tests and lint (httpx is required by FastAPI's TestClient)
+pytest==9.1.1
+httpx==0.28.1
+ruff==0.8.6

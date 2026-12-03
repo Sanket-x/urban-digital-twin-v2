@@ -1,0 +1,163 @@
+{
+  "scope": "Location checklist only; map links do not verify priority rules",
+  "sites": [
+    {
+      "junction": "1506821254",
+      "longitude": -3.6772604943540483,
+      "latitude": 40.45534682973798,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "1052240648#2",
+        "13025248#1"
+      ],
+      "outgoing": [
+        "1052240660#0"
+      ],
+      "road_names": [
+        "Calle de Oruro",
+        "Calle del Pr\u00edncipe de Vergara"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4553468&mlon=-3.6772605#map=20/40.4553468/-3.6772605"
+    },
+    {
+      "junction": "102582373",
+      "longitude": -3.668588182360228,
+      "latitude": 40.459256857553655,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "11506719#4",
+        "29144138"
+      ],
+      "outgoing": [
+        "1052240651"
+      ],
+      "road_names": [
+        "Avenida de Alfonso XIII",
+        "Plaza de Jos\u00e9 Mar\u00eda Soler"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4592569&mlon=-3.6685882#map=20/40.4592569/-3.6685882"
+    },
+    {
+      "junction": "4539460337",
+      "longitude": -3.6808838765535374,
+      "latitude": 40.45256626924856,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "13029019#1",
+        "149789875"
+      ],
+      "outgoing": [
+        "1052240659"
+      ],
+      "road_names": [
+        "Calle de Serrano",
+        "Plaza Rep\u00fablica del Salvador"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4525663&mlon=-3.6808839#map=20/40.4525663/-3.6808839"
+    },
+    {
+      "junction": "616736700",
+      "longitude": -3.674488124611315,
+      "latitude": 40.45154682971528,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "1052240664#1",
+        "358265077"
+      ],
+      "outgoing": [
+        "1052240663"
+      ],
+      "road_names": [
+        "Calle de Marcenado",
+        "Plaza de la Virgen Guadalupana"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4515468&mlon=-3.6744881#map=20/40.4515468/-3.6744881"
+    },
+    {
+      "junction": "25925691",
+      "longitude": -3.6679689268118296,
+      "latitude": 40.459347104217144,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "43798324",
+        "8014193#2"
+      ],
+      "outgoing": [
+        "11506719#0"
+      ],
+      "road_names": [
+        "Plaza de Jos\u00e9 Mar\u00eda Soler"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4593471&mlon=-3.6679689#map=20/40.4593471/-3.6679689"
+    },
+    {
+      "junction": "25925621",
+      "longitude": -3.6680795684672556,
+      "latitude": 40.45939574395223,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "11506719#0",
+        "172218070#2"
+      ],
+      "outgoing": [
+        "11506719#1"
+      ],
+      "road_names": [
+        "Plaza de Jos\u00e9 Mar\u00eda Soler"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4593957&mlon=-3.6680796#map=20/40.4593957/-3.6680796"
+    },
+    {
+      "junction": "98989162",
+      "longitude": -3.6747996898965205,
+      "latitude": 40.451581497771286,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "317919403#2",
+        "45756880#1"
+      ],
+      "outgoing": [
+        "45756886"
+      ],
+      "road_names": [
+        "Avenida de Ram\u00f3n y Cajal",
+        "Plaza de la Virgen Guadalupana"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4515815&mlon=-3.6747997#map=20/40.4515815/-3.6747997"
+    },
+    {
+      "junction": "102582376",
+      "longitude": -3.6678759651571027,
+      "latitude": 40.458939984676725,
+      "original_type": "priority",
+      "candidate_type": "zipper",
+      "incoming": [
+        "44884580",
+        "44884582#3"
+      ],
+      "outgoing": [
+        "44884581"
+      ],
+      "road_names": [
+        "Avenida de Alfonso XIII",
+        "Plaza de Jos\u00e9 Mar\u00eda Soler"
+      ],
+      "verification_status": "unverified",
+      "map_url": "https://www.openstreetmap.org/?mlat=40.4589400&mlon=-3.6678760#map=20/40.4589400/-3.6678760"
+    }
+  ]
+}

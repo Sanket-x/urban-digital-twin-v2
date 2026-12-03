@@ -1,0 +1,75 @@
+{
+  "inputs": {
+    "reports/madrid_core/citywide_inputs/evidence.json": "3054f61481d0719bdcc9f510da3caf30c32799428fec438f505739043419ff47",
+    "reports/madrid_core/citywide_prior/evidence.json": "1670d0625147caa5e36cd5c4f81a8dcefc602a81263598d18745e57ec6758de1",
+    "reports/madrid_core/endpoint_fit/evidence.json": "07321ef08b37bbb5c57bd5a1e11b3d738820a528cc3b9509e0e6a5d107f25832",
+    "reports/madrid_core/citywide_local_fit/evidence.json": "720823ad29a182f6215b8175be6ca7bc5cba91c6a80decebaf945ac7099d19cb",
+    "reports/madrid_core/boundary_counter_fit/evidence.json": "52afedabe07596a88ecc35e01d49fe870ccffe11877252d9ec6ae2b26a8a9d47",
+    "reports/madrid_core/citywide_sensor_fit/evidence.json": "725f457ccc2ebe7a1ef149ca7a6e94184b000fc317e4b1533612ad58d329a416",
+    "reports/madrid_core/wide_sensor_fit/evidence.json": "3ff77abfb1c2c256e2f949ab0f34f880d863b6c1fec96ce46f22d819c69ee1b8",
+    "reports/madrid_core/candidate_validation/boundary_counters/evidence.json": "f5a9ac00db997f82d5af601b9609ab1defabb36671e929b8f15d94b8639621a1",
+    "scripts/madrid_spatial_push_report.py": "5db61921591b9dc809e4c5937df0ebfc9831f4f7bf92e33ca61704d6c4370474",
+    "reports/madrid_core/continuation/resume_baseline.json": "97edc38b2afcceff96097295bfe6bc6ac54c90f5316d25039567626ebf2b17d4",
+    "reports/madrid_core/validation/core_tests.xml": "5bc2e08a445653144ec06b789c5b363dc00732d4eb89372613a9039106f49a54",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "reports/madrid_core/boundary_counter_fit/estimates.csv": "109868d7af6564c7a596c5e3e6b7933925fbf490427ab5b1c61cd4aff8f1d755",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "reports/madrid_core/boundary_counter_fit/new_counter_targets.csv": "95a056247ed67f17d482b17db5dbc94be81bd4df76c88add74b3ba165e792f7f",
+    "reports/madrid_core/citywide_sensor_fit/estimates.csv": "d08d8b08bc2f8657035e23cfeee5e99fec6e57ea4b319955ba320083ac7db49d",
+    "reports/madrid_core/citywide_sensor_fit/crossvalidated_counts.csv": "8189079e7edb3ab366d2adcc0f070aeeb05b6d2fd976b78f237343bbf8a34326"
+  },
+  "spatial_target_passed": false,
+  "required_passing_roads": 29,
+  "unchanged_heldout_roads": 33,
+  "selected_signal_plan": "retimed",
+  "runs": [
+    {
+      "seed": 1,
+      "calibration_pass": 0.7099236641221374,
+      "heldout_pass": 0.42424242424242425,
+      "passing_roads": 14,
+      "collision_events": 0,
+      "teleports": 138,
+      "not_inserted": 5283,
+      "waiting_veh_h": 647.7794055555555
+    },
+    {
+      "seed": 2,
+      "calibration_pass": 0.7251908396946565,
+      "heldout_pass": 0.42424242424242425,
+      "passing_roads": 14,
+      "collision_events": 0,
+      "teleports": 131,
+      "not_inserted": 5147,
+      "waiting_veh_h": 636.3875111111113
+    },
+    {
+      "seed": 3,
+      "calibration_pass": 0.6641221374045801,
+      "heldout_pass": 0.45454545454545453,
+      "passing_roads": 15,
+      "collision_events": 0,
+      "teleports": 194,
+      "not_inserted": 5315,
+      "waiting_veh_h": 645.7641888888887
+    }
+  ],
+  "calibration_cv_before": 0.4732824427480916,
+  "calibration_cv_after": 0.4961832061068702,
+  "outside_roads": 1833,
+  "outside_counters": 2070,
+  "new_boundary_counter_roads": 4,
+  "regional_share_selected": 0.0,
+  "direct_citywide_sensor_cv": 0.3435114503816794,
+  "previous_sensor_cv": 0.4122137404580153,
+  "checks": {
+    "tests": 174,
+    "skipped": 5,
+    "failed": 0,
+    "passed": 169
+  },
+  "application_files_unchanged": true,
+  "protected_files_checked": 117,
+  "app_model_replaced": false
+}

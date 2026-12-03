@@ -1,0 +1,32 @@
+{
+  "forecast": {
+    "concurrent_requests": 24,
+    "median_seconds": 0.14204255000004196,
+    "maximum_seconds": 0.16646970000010697
+  },
+  "jobs": [
+    {
+      "endpoint": "/api/control/incident",
+      "status": "done",
+      "options": 4,
+      "options_with_reliability": 3,
+      "runtime_s": 4.5567793999998685
+    },
+    {
+      "endpoint": "/api/analysis/detour-study",
+      "status": "done",
+      "options": 2,
+      "options_with_reliability": 1,
+      "runtime_s": 3.5309202000003097
+    },
+    {
+      "endpoint": "/api/analysis/workzone",
+      "status": "done",
+      "options": 5,
+      "options_with_reliability": 5,
+      "runtime_s": 6.250461300000097
+    }
+  ],
+  "transport": "In-process ASGI; no external server or browser",
+  "socketless_windows": true
+}

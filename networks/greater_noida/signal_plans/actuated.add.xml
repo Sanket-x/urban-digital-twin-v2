@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <tlLogic id="1013469188" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GrrG" minDur="7" maxDur="84" />
+    <phase duration="3" state="yrry" />
+    <phase duration="42" state="rGGr" minDur="7" maxDur="84" />
+    <phase duration="3" state="ryyr" />
+  </tlLogic>
+  <tlLogic id="1013469238" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GgrrGG" minDur="7" maxDur="84" />
+    <phase duration="3" state="yyrrGy" />
+    <phase duration="42" state="rrGGGr" minDur="7" maxDur="84" />
+    <phase duration="3" state="rryyGr" />
+  </tlLogic>
+  <tlLogic id="1013469303" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GGGgrr" minDur="7" maxDur="84" />
+    <phase duration="3" state="Gyyyrr" />
+    <phase duration="42" state="GrrrGG" minDur="7" maxDur="84" />
+    <phase duration="3" state="Grrryy" />
+  </tlLogic>
+  <tlLogic id="1013469380" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GgrrGG" minDur="7" maxDur="84" />
+    <phase duration="3" state="yyrrGy" />
+    <phase duration="42" state="rrGGGr" minDur="7" maxDur="84" />
+    <phase duration="3" state="rryyGr" />
+  </tlLogic>
+  <tlLogic id="1013673974" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GGGgrr" minDur="7" maxDur="84" />
+    <phase duration="3" state="Gyyyrr" />
+    <phase duration="42" state="GrrrGG" minDur="7" maxDur="84" />
+    <phase duration="3" state="Grrryy" />
+  </tlLogic>
+  <tlLogic id="1013677758" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GrrG" minDur="7" maxDur="84" />
+    <phase duration="3" state="yrry" />
+    <phase duration="42" state="rGGr" minDur="7" maxDur="84" />
+    <phase duration="3" state="ryyr" />
+  </tlLogic>
+  <tlLogic id="4165778710" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="rrrGGgrrrGGg" minDur="7" maxDur="84" />
+    <phase duration="3" state="rrryyyrrryyy" />
+    <phase duration="42" state="GGgrrrGGgrrr" minDur="7" maxDur="84" />
+    <phase duration="3" state="yyyrrryyyrrr" />
+  </tlLogic>
+  <tlLogic id="787112197" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GrrG" minDur="7" maxDur="84" />
+    <phase duration="3" state="yrry" />
+    <phase duration="42" state="rGGr" minDur="7" maxDur="84" />
+    <phase duration="3" state="ryyr" />
+  </tlLogic>
+  <tlLogic id="cluster_1007506262_1007507641_1007508429_1007508471" type="actuated" programID="actuated" offset="0">
+    <phase duration="41" state="GgrrGG" minDur="7" maxDur="82" />
+    <phase duration="3" state="yyrryy" />
+    <phase duration="1" state="rrrrrr" />
+    <phase duration="41" state="rrGGGr" minDur="7" maxDur="82" />
+    <phase duration="3" state="rryyyr" />
+    <phase duration="1" state="rrrrrr" />
+  </tlLogic>
+  <tlLogic id="cluster_12813483615_6537514246" type="actuated" programID="actuated" offset="0">
+    <phase duration="42" state="GgrrrGG" minDur="7" maxDur="84" />
+    <phase duration="3" state="yyrrryy" />
+    <phase duration="42" state="rrGGGrr" minDur="7" maxDur="84" />
+    <phase duration="3" state="rryyyrr" />
+  </tlLogic>
+</additional>

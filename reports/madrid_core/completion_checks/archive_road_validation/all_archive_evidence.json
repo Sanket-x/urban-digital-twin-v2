@@ -1,0 +1,9 @@
+{
+  "stations": 2,
+  "roads_scored": 0,
+  "passing_roads_per_seed": [],
+  "complete_mornings_by_station": {
+    "6727": 5,
+    "6660": 0
+  }
+}

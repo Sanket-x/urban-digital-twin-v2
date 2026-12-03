@@ -1,0 +1,29 @@
+{
+  "window": "08:00\u201309:00 Madrid time, nonholiday weekdays, September\u2013October 2026",
+  "comparison": "Frozen typical-hour simulation versus the median complete observed morning for each station",
+  "selection": "No used IDs, fitted or scored OSM ways in either direction, or named partial movements. Use direction-code matches or a single road within 12 metres. Require one station per directed edge.",
+  "minimum_complete_mornings": 8,
+  "original_spatial_gate_roads": 29,
+  "original_spatial_gate_denominator": 33,
+  "frozen_station_keys": [
+    6660,
+    6727
+  ],
+  "inputs": {
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "data/raw/madrid/locations/pmed_ubicacion_09-2026.csv": "2cd3a4e97a4e25589068616148cd84841dfa1db71844247f5bb874648e961286",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "experiments/madrid/big6/networks/madrid_big/detectors.csv": "5553ef8f6aa76cf7408b660f19b1c9a7d843aeee8a4fd8bd8644cb6408be44a1",
+    "data/processed/madrid_big_counts.parquet": "e3621fed1974dfbc5f5b2deede5981708677492370e8b5fdcc8e9fd88642c4a2",
+    "reports/madrid_core/boundary_counter_fit/new_counter_targets.csv": "95a056247ed67f17d482b17db5dbc94be81bd4df76c88add74b3ba165e792f7f",
+    "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+    "reports/madrid_core/completion_checks/fresh_road_check.json": "d3926dfb133fff76fe014febf706d7cb77d50ae342dbe8d300e3a5f4b7fc26ba",
+    "data/raw/madrid/traffic/09-2026.zip": "3167f6d0e60de2c77fe8deb50f3e17e03e0c7421f7efb8b781b8c583d7d05dfd",
+    "data/raw/madrid/traffic/10-2026.zip": "62ad3308180ff5495ca3978fd5c18e0cec5c9cc20a493740f4a025b96c16f6ed",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/sim_edgedata.xml": "f7f61388c770820c8288fe4e22cbb46c6752763e07bb19c628e2bb19f5eb3a70",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/sim_edgedata.xml": "3cb111bc3979c42471df18c205596e3405265c24cf5a490e27c748681b33a099",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/sim_edgedata.xml": "8ca77ba1456ea00b858cf63caa18a5772f6ff956c57314d27126e8b0e9c5e696",
+    "scripts/madrid_archive_road_validation.py": "a7165d1c1654bdfc4603e8e197a1aab6a89c1caea02e5baeb2edf6746c694030"
+  }
+}

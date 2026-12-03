@@ -1,0 +1,59 @@
+{
+  "inputs": {
+    "reports/madrid_core/structural_retry/evidence.json": "b498d24caf50ca5d11cb0ab0a113e1cc30bfee888b55394f67d48834eef8522b",
+    "reports/madrid_core/movement_fit/evidence.json": "0fbba03da3e726879581532ef154f5b0536c141825bdb3b56e652546796f00e0",
+    "reports/madrid_core/candidate_validation/movement_counts/evidence.json": "e545a5975307e4be119244bcf5603063163a7890cb975da1ca9ef76ec6dd8bda",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/geh_by_edge.csv": "2b7c9a2e1ad3748c44c9dd2058f8addebee03e088767eda0aa27bd7d166956d7",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed2/geh_by_edge.csv": "010365a78b598110f1131dc7afe83d16d65376ed4417d853461b7587f12d261c",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed_seed3/geh_by_edge.csv": "5ca0cdc4ab85d72bdaf8890b1244ae5a408fa1fa699a51f4e7cf18eeb34a09b6",
+    "reports/madrid_core/structural_retry/checks.json": "56c5340d2f170810b7d102b35a7077b731b50c1913518ed916de0ffb8875e688",
+    "reports/madrid_core/continuation/resume_baseline.json": "97edc38b2afcceff96097295bfe6bc6ac54c90f5316d25039567626ebf2b17d4",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "scripts/madrid_structural_retry_report.py": "bf92bee6b1fcd44da2aa686bef74b6d84e9b8b9306b2583ca6703764cdd76c76"
+  },
+  "spatial_target_passed": false,
+  "required_passing_roads": 29,
+  "unchanged_heldout_roads": 33,
+  "grouping_selected": "independent",
+  "movement_selected": "named_turns_unqualified_total",
+  "runs": [
+    {
+      "seed": 1,
+      "calibration_pass": 0.6641221374045801,
+      "heldout_pass": 0.42424242424242425,
+      "passing_roads": 14,
+      "collisions": 0,
+      "teleports": 134,
+      "not_inserted": 4834,
+      "waiting_veh_h": 556.7621916666667
+    },
+    {
+      "seed": 2,
+      "calibration_pass": 0.6793893129770993,
+      "heldout_pass": 0.42424242424242425,
+      "passing_roads": 14,
+      "collisions": 0,
+      "teleports": 139,
+      "not_inserted": 5439,
+      "waiting_veh_h": 653.1446416666668
+    },
+    {
+      "seed": 3,
+      "calibration_pass": 0.6564885496183206,
+      "heldout_pass": 0.42424242424242425,
+      "passing_roads": 14,
+      "collisions": 0,
+      "teleports": 125,
+      "not_inserted": 4797,
+      "waiting_veh_h": 603.2586083333334
+    }
+  ],
+  "checks": {
+    "passed": 177,
+    "skipped": 5,
+    "failed": 0
+  },
+  "application_files_unchanged": true,
+  "protected_files_checked": 117,
+  "app_model_replaced": false
+}

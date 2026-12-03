@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "6d6a6791d83bc21bb21e9a4d4c78f9c33c26980df6ab5f00f13cf0b21126fbef",
+  "model_sha256": {
+    "real_count_15min.joblib": "663533f1a90d3a673209082c5cae8be148e8c0d1c5b4f668308a2f679d65d210",
+    "real_count_30min.joblib": "df05d2a4afaa792b0992c9b3e339983c08ab52dc22ad77b1cec5696ea0798ba9",
+    "real_ocupacion_15min.joblib": "60f413835c80ae3484774908283512355f383f55814274c8df94f53f0b096225",
+    "real_ocupacion_30min.joblib": "64467c55dbe719c93e5c56e967acbae73d7f294f3b25f3d4b4b9d986cdc4ae8a",
+    "real_vmed_15min.joblib": "75ad5a7911a0d04655ead345e773d17351f8734dd1a90bf669990def247b8c9d",
+    "real_vmed_30min.joblib": "6453eeb469dc977b720e67ec8ea7b9b812c65dc0bfb64d0baa06b01dae6aeb2d"
+  },
+  "registered_at_utc": "2026-11-16T09:32:03.424717+00:00"
+}

@@ -1,0 +1,720 @@
+{
+ "pois": [
+  {
+   "id": "college_cet_madrid",
+   "name": "CET Madrid",
+   "kind": "college",
+   "lon": -3.672668,
+   "lat": 40.453528,
+   "edges": [
+    "48550960",
+    "-355775228",
+    "11476628#3",
+    "11476628#2"
+   ]
+  },
+  {
+   "id": "college_centro_privado_de_formaci_n_profesional_espec_fi",
+   "name": "Centro Privado de Formaci\u00f3n Profesional Espec\u00edfica Instituto de Formaci\u00f3n Empresarial de la C\u00e1mara Oficial de Comercio E Industria de Madrid",
+   "kind": "college",
+   "lon": -3.662119,
+   "lat": 40.457647,
+   "edges": [
+    "25878551#2",
+    "25878551#3",
+    "25898353",
+    "-25898139"
+   ]
+  },
+  {
+   "id": "college_colegio_mayor_somosierra",
+   "name": "Colegio Mayor Somosierra",
+   "kind": "college",
+   "lon": -3.672464,
+   "lat": 40.453656,
+   "edges": [
+    "48550960",
+    "11476628#3",
+    "-355775228",
+    "11476628#2"
+   ]
+  },
+  {
+   "id": "hospital_centro_m_dico_costa_rica",
+   "name": "Centro m\u00e9dico Costa Rica",
+   "kind": "hospital",
+   "lon": -3.668929,
+   "lat": 40.459267,
+   "edges": [
+    "29144142",
+    "43798325",
+    "29144138",
+    "67497998"
+   ]
+  },
+  {
+   "id": "hospital_cl_nica_san_miguel_hermanas_hospitalarias",
+   "name": "Cl\u00ednica San Miguel (Hermanas Hospitalarias)",
+   "kind": "hospital",
+   "lon": -3.659997,
+   "lat": 40.460106,
+   "edges": [
+    "1270450418#2",
+    "350217368#2",
+    "551621828#2",
+    "135652718#0"
+   ]
+  },
+  {
+   "id": "hospital_hospital_fraternidad_muprespa_habana",
+   "name": "Hospital Fraternidad-Muprespa Habana",
+   "kind": "hospital",
+   "lon": -3.681552,
+   "lat": 40.457015,
+   "edges": [
+    "13031872",
+    "-419117853#0",
+    "419117853#0",
+    "-455425170#2"
+   ]
+  },
+  {
+   "id": "hospital_hospital_san_rafael",
+   "name": "Hospital San Rafael",
+   "kind": "hospital",
+   "lon": -3.681787,
+   "lat": 40.452514,
+   "edges": [
+    "-32025056#1",
+    "13029019#1",
+    "-32025056#0",
+    "32025056#1"
+   ]
+  },
+  {
+   "id": "hospital_hospital_universitario_san_rafael",
+   "name": "Hospital Universitario San Rafael",
+   "kind": "hospital",
+   "lon": -3.680375,
+   "lat": 40.451248,
+   "edges": [
+    "131504884#1",
+    "87425113#0",
+    "-131504884#1",
+    "-87425098"
+   ]
+  },
+  {
+   "id": "hospital_hospital_virgen_del_mar",
+   "name": "Hospital Virgen del Mar",
+   "kind": "hospital",
+   "lon": -3.678722,
+   "lat": 40.459316,
+   "edges": [
+    "11498550",
+    "1362908786",
+    "1362908787",
+    "272812663"
+   ]
+  },
+  {
+   "id": "mall_mercado_de_chamart_n",
+   "name": "Mercado de Chamart\u00edn",
+   "kind": "mall",
+   "lon": -3.67831,
+   "lat": 40.45746,
+   "edges": [
+    "13024910#0",
+    "13024990#0",
+    "13025073#4",
+    "1052240647#1"
+   ]
+  },
+  {
+   "id": "mall_mercado_de_la_prosperidad",
+   "name": "Mercado de la Prosperidad",
+   "kind": "mall",
+   "lon": -3.674304,
+   "lat": 40.444478,
+   "edges": [
+    "14585829#0",
+    "14586048#3",
+    "-255327663#3",
+    "-255327663#4"
+   ]
+  },
+  {
+   "id": "metro_alfonso_xiii",
+   "name": "Alfonso XIII",
+   "kind": "metro",
+   "lon": -3.667892,
+   "lat": 40.448222,
+   "edges": [
+    "255327663#22",
+    "255327663#21",
+    "-255327663#21",
+    "255327677#3"
+   ]
+  },
+  {
+   "id": "metro_avenida_de_la_paz",
+   "name": "Avenida de la Paz",
+   "kind": "metro",
+   "lon": -3.662188,
+   "lat": 40.453217,
+   "edges": [
+    "44168192#1",
+    "-321674944",
+    "4683661#2",
+    "321674944"
+   ]
+  },
+  {
+   "id": "metro_colombia",
+   "name": "Colombia",
+   "kind": "metro",
+   "lon": -3.676961,
+   "lat": 40.457116,
+   "edges": [
+    "-1052240647#1",
+    "1052240648#0",
+    "1052240647#1",
+    "137355366#2"
+   ]
+  },
+  {
+   "id": "metro_concha_espina",
+   "name": "Concha Espina",
+   "kind": "metro",
+   "lon": -3.677608,
+   "lat": 40.451329,
+   "edges": [
+    "31783668#1",
+    "-31783668#1",
+    "31783668#2",
+    "-31783668#2"
+   ]
+  },
+  {
+   "id": "metro_cruz_del_rayo",
+   "name": "Cruz del Rayo",
+   "kind": "metro",
+   "lon": -3.678463,
+   "lat": 40.444483,
+   "edges": [
+    "44167990#3",
+    "44167990#4",
+    "1118034049#1",
+    "1118034049#0"
+   ]
+  },
+  {
+   "id": "metro_prosperidad",
+   "name": "Prosperidad",
+   "kind": "metro",
+   "lon": -3.674851,
+   "lat": 40.444209,
+   "edges": [
+    "131542530",
+    "511229547#0",
+    "43405606#1",
+    "14585829#0"
+   ]
+  },
+  {
+   "id": "school_alaria_serrano",
+   "name": "Alaria Serrano",
+   "kind": "school",
+   "lon": -3.681349,
+   "lat": 40.451283,
+   "edges": [
+    "87425113#0",
+    "-11477601#1",
+    "-11477601#0",
+    "11477601#0"
+   ]
+  },
+  {
+   "id": "school_cayena",
+   "name": "Cayena",
+   "kind": "school",
+   "lon": -3.671361,
+   "lat": 40.457046,
+   "edges": [
+    "13026060#3",
+    "-13026060#3",
+    "13025859#2",
+    "13025859#1"
+   ]
+  },
+  {
+   "id": "school_centro_cepal_2",
+   "name": "Centro Cepal 2",
+   "kind": "school",
+   "lon": -3.672848,
+   "lat": 40.447567,
+   "edges": [
+    "14586099#4",
+    "-14586343",
+    "14586343",
+    "14586099#5"
+   ]
+  },
+  {
+   "id": "school_centro_docente_extranjero_en_espa_a_colegio_libi",
+   "name": "Centro Docente Extranjero En Espa\u00f1a Colegio Libio de Madrid (libia, Alum. Extr.)",
+   "kind": "school",
+   "lon": -3.681823,
+   "lat": 40.445631,
+   "edges": [
+    "-14579126#0",
+    "14579126#0",
+    "915298936",
+    "11477764"
+   ]
+  },
+  {
+   "id": "school_centro_docente_extranjero_en_espa_a_saint_anne_s",
+   "name": "Centro Docente Extranjero En Espa\u00f1a Saint Anne's School (britanico)",
+   "kind": "school",
+   "lon": -3.674163,
+   "lat": 40.46047,
+   "edges": [
+    "-11506260#1",
+    "-67497992",
+    "11476737#0",
+    "11506260#1"
+   ]
+  },
+  {
+   "id": "school_centro_docente_extranjero_en_espa_a_union_chr_ti",
+   "name": "Centro Docente Extranjero en Espa\u00f1a Union-Chr\u00e9tienne de Saint Chaumond",
+   "kind": "school",
+   "lon": -3.680979,
+   "lat": 40.445875,
+   "edges": [
+    "14579126#0",
+    "-14579126#0",
+    "14579126#1",
+    "-14579126#1"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_especial_hospital_in",
+   "name": "Centro Privado de Educaci\u00f3n Especial Hospital Infantil San Rafael",
+   "kind": "school",
+   "lon": -3.68175,
+   "lat": 40.452279,
+   "edges": [
+    "-32025056#1",
+    "-32025056#0",
+    "32025056#0",
+    "32025056#1"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_especial_tao_centro_",
+   "name": "Centro Privado de Educaci\u00f3n Especial Tao (centro de Pedagog\u00eda Terap\u00e9utica)",
+   "kind": "school",
+   "lon": -3.66666,
+   "lat": 40.454767,
+   "edges": [
+    "-13027992#4",
+    "13027992#4",
+    "-359880588",
+    "-359880590#0"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_y_primaria_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil y Primaria Las Naciones",
+   "kind": "school",
+   "lon": -3.66655,
+   "lat": 40.455537,
+   "edges": [
+    "13028091#2",
+    "359880590#2",
+    "-359880590#2",
+    "359880590#1"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_y_primaria_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil y Primaria San Patricio",
+   "kind": "school",
+   "lon": -3.681692,
+   "lat": 40.450375,
+   "edges": [
+    "355524183",
+    "350062640#2",
+    "512124515",
+    "11477632#1"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria Fundaci\u00f3n Santamarca",
+   "kind": "school",
+   "lon": -3.673577,
+   "lat": 40.45062,
+   "edges": [
+    "-11476781#0",
+    "11476781#0",
+    "273100911",
+    "359880593"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria Nuestra Se\u00f1ora de la Merced",
+   "kind": "school",
+   "lon": -3.679931,
+   "lat": 40.459886,
+   "edges": [
+    "1362908786",
+    "1362908785#1",
+    "11506039#1",
+    "11506039#2"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria Sagrado Coraz\u00f3n",
+   "kind": "school",
+   "lon": -3.67099,
+   "lat": 40.459867,
+   "edges": [
+    "67497997#1",
+    "-67497997#1",
+    "11498661#0",
+    "421714255"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria San Francisco de Asis",
+   "kind": "school",
+   "lon": -3.680484,
+   "lat": 40.451012,
+   "edges": [
+    "-87425098",
+    "87425113#0",
+    "87425098",
+    "11477632#2"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria San Ram\u00f3n y San Antonio",
+   "kind": "school",
+   "lon": -3.679475,
+   "lat": 40.450191,
+   "edges": [
+    "1065358678#3",
+    "1065358678#1",
+    "87425098",
+    "-87425098"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria Santa Catalina de Sena",
+   "kind": "school",
+   "lon": -3.672775,
+   "lat": 40.460563,
+   "edges": [
+    "-67497991#1",
+    "67497991#1",
+    "24534549#0",
+    "-67497991#0"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria Sant\u00edsimo Sacramento",
+   "kind": "school",
+   "lon": -3.661278,
+   "lat": 40.46091,
+   "edges": [
+    "23488129#2",
+    "154695627#0",
+    "11349872",
+    "23488128#0"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_infantil_primaria_y_",
+   "name": "Centro Privado de Educaci\u00f3n Infantil, Primaria y Secundaria Wisdom School Madrid",
+   "kind": "school",
+   "lon": -3.679384,
+   "lat": 40.461355,
+   "edges": [
+    "11488964#0",
+    "11488982",
+    "11488991",
+    "11488964#1"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_primaria_y_secundari",
+   "name": "Centro Privado de Educaci\u00f3n Primaria y Secundaria Ram\u00f3n y Cajal",
+   "kind": "school",
+   "lon": -3.660909,
+   "lat": 40.460616,
+   "edges": [
+    "350217368#2",
+    "1296280065#2",
+    "154695627#0",
+    "357539270"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_secundaria_cumbre",
+   "name": "Centro Privado de Educaci\u00f3n Secundaria Cumbre",
+   "kind": "school",
+   "lon": -3.669948,
+   "lat": 40.459136,
+   "edges": [
+    "11498661#1",
+    "218801991#0",
+    "29144142",
+    "11498661#0"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_secundaria_fomento_f",
+   "name": "Centro Privado de Educaci\u00f3n Secundaria Fomento-Fundaci\u00f3n",
+   "kind": "school",
+   "lon": -3.664481,
+   "lat": 40.448764,
+   "edges": [
+    "-267650993#1",
+    "-267650993#0",
+    "267650993#1",
+    "267650988#3"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_secundaria_guzm_n_el",
+   "name": "Centro Privado de Educaci\u00f3n Secundaria Guzm\u00e1n el Bueno",
+   "kind": "school",
+   "lon": -3.673942,
+   "lat": 40.445108,
+   "edges": [
+    "14585940#1",
+    "14586048#3",
+    "23902709#1",
+    "14585940#2"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_educaci_n_secundaria_santa_ana",
+   "name": "Centro Privado de Educaci\u00f3n Secundaria Santa Ana",
+   "kind": "school",
+   "lon": -3.674118,
+   "lat": 40.460614,
+   "edges": [
+    "24534549#0",
+    "-67497992",
+    "-11506260#1",
+    "11476737#0"
+   ]
+  },
+  {
+   "id": "school_centro_privado_de_formaci_n_profesional_espec_fi",
+   "name": "Centro Privado de Formaci\u00f3n Profesional Espec\u00edfica Cesur-madrid",
+   "kind": "school",
+   "lon": -3.672492,
+   "lat": 40.444371,
+   "edges": [
+    "23712993#2",
+    "15100637#0",
+    "15100637#1",
+    "23712993#3"
+   ]
+  },
+  {
+   "id": "school_colegio_hispano_alem_n",
+   "name": "Colegio Hispano Alem\u00e1n",
+   "kind": "school",
+   "lon": -3.682172,
+   "lat": 40.450002,
+   "edges": [
+    "512124515",
+    "350062640#2",
+    "355524183",
+    "387396810"
+   ]
+  },
+  {
+   "id": "school_colegio_p_blico_nicol_s_salmer_n",
+   "name": "Colegio P\u00fablico Nicol\u00e1s Salmer\u00f3n",
+   "kind": "school",
+   "lon": -3.676523,
+   "lat": 40.448261,
+   "edges": [
+    "14586048#0",
+    "14585829#5",
+    "-14586074#0",
+    "14585829#4"
+   ]
+  },
+  {
+   "id": "school_colegio_de_educaci_n_infantil_y_primaria_luis_be",
+   "name": "Colegio de Educaci\u00f3n Infantil y Primaria Luis Bello",
+   "kind": "school",
+   "lon": -3.673355,
+   "lat": 40.443614,
+   "edges": [
+    "23712993#1",
+    "15090733#0",
+    "79290403",
+    "15102612#0"
+   ]
+  },
+  {
+   "id": "school_colegio_de_educaci_n_infantil_y_primaria_padre_p",
+   "name": "Colegio de Educaci\u00f3n Infantil y Primaria Padre Poveda",
+   "kind": "school",
+   "lon": -3.668326,
+   "lat": 40.451252,
+   "edges": [
+    "302644182",
+    "-302644182",
+    "272950582",
+    "14590565"
+   ]
+  },
+  {
+   "id": "school_colegio_de_educaci_n_infantil_y_primaria_pintor_",
+   "name": "Colegio de Educaci\u00f3n Infantil y Primaria Pintor Rosales",
+   "kind": "school",
+   "lon": -3.679125,
+   "lat": 40.444664,
+   "edges": [
+    "14579043#0",
+    "312055090",
+    "44167990#3",
+    "44167990#4"
+   ]
+  },
+  {
+   "id": "school_colegio_de_educaci_n_infantil_y_primaria_san_jua",
+   "name": "Colegio de Educaci\u00f3n Infantil y Primaria San Juan Bautista",
+   "kind": "school",
+   "lon": -3.659185,
+   "lat": 40.451302,
+   "edges": [
+    "23377658#0",
+    "-192162054",
+    "48374625#1",
+    "48374625#0"
+   ]
+  },
+  {
+   "id": "school_colegio_de_educaci_n_infantil_y_primaria_san_jua",
+   "name": "Colegio de Educaci\u00f3n Infantil y Primaria San Juan de la Cruz",
+   "kind": "school",
+   "lon": -3.679544,
+   "lat": 40.45933,
+   "edges": [
+    "11498550",
+    "1362908786",
+    "1362908785#1",
+    "272812663"
+   ]
+  },
+  {
+   "id": "school_eserp_madrid_business_school",
+   "name": "ESERP Madrid Business School",
+   "kind": "school",
+   "lon": -3.675365,
+   "lat": 40.458782,
+   "edges": [
+    "29156977#0",
+    "43798330",
+    "29157105",
+    "11102353"
+   ]
+  },
+  {
+   "id": "school_ice_pablo_vi",
+   "name": "ICE Pablo VI",
+   "kind": "school",
+   "lon": -3.666808,
+   "lat": 40.454552,
+   "edges": [
+    "32024572",
+    "-359880588",
+    "-13027992#4",
+    "-359880590#0"
+   ]
+  },
+  {
+   "id": "school_instituto_de_educaci_n_secundaria_clara_del_rey",
+   "name": "Instituto de Educaci\u00f3n Secundaria Clara del Rey",
+   "kind": "school",
+   "lon": -3.664056,
+   "lat": 40.446582,
+   "edges": [
+    "267650991#0",
+    "1491628847",
+    "267650987",
+    "14587389#1"
+   ]
+  },
+  {
+   "id": "school_instituto_de_educaci_n_secundaria_santamarca",
+   "name": "Instituto de Educaci\u00f3n Secundaria Santamarca",
+   "kind": "school",
+   "lon": -3.673828,
+   "lat": 40.456285,
+   "edges": [
+    "241922432#4",
+    "-137355360#0",
+    "137355360#0",
+    "-137355360#1"
+   ]
+  },
+  {
+   "id": "school_madrid_montessori_school",
+   "name": "Madrid Montessori School",
+   "kind": "school",
+   "lon": -3.681083,
+   "lat": 40.448935,
+   "edges": [
+    "11477632#0",
+    "350062640#1",
+    "11477632#1",
+    "350062640#2"
+   ]
+  },
+  {
+   "id": "school_sonnen_schule_alem_n",
+   "name": "Sonnen Schule (Alem\u00e1n)",
+   "kind": "school",
+   "lon": -3.682156,
+   "lat": 40.447804,
+   "edges": [
+    "11477471",
+    "-341243691#1",
+    "341243691#1",
+    "11477632#0"
+   ]
+  },
+  {
+   "id": "school_st_anne_s_school",
+   "name": "St. Anne's School",
+   "kind": "school",
+   "lon": -3.67403,
+   "lat": 40.460652,
+   "edges": [
+    "24534549#0",
+    "-67497991#0",
+    "-67497992",
+    "67497991#0"
+   ]
+  }
+ ],
+ "source": "OpenStreetMap (ODbL 1.0)"
+}

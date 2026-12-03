@@ -1,0 +1,23 @@
+{
+  "protocol_version": 1,
+  "registration_date": "2026-11-16",
+  "purpose": "Confirm the frozen uncertainty method on a previously unevaluated detector cohort",
+  "cohort": "All detector IDs in madrid_big_counts.parquet absent from madrid_core_counts.parquet",
+  "point_model_training": "Frozen core-only April-July models; no retraining or October/transfer-based selection",
+  "historical_context": "April-July readings at transfer detectors may build historical-profile input features; these do not refit the frozen model",
+  "selection_month": "2026-08",
+  "evaluation_start": "2026-09-01",
+  "evaluation_end_exclusive": "2026-10-01",
+  "nominal_coverage": 0.8,
+  "residual_window_days": 7,
+  "quantile_method": "higher",
+  "update_frequency": "daily before first issuance of the day",
+  "availability_rule": "Only errors whose target_time is strictly before issuance-day midnight",
+  "primary_coverage_acceptance_each_task": [0.78, 0.82],
+  "required_evaluation_days": 30,
+  "tasks": ["count15", "count30", "ocupacion15", "ocupacion30", "vmed15", "vmed30"],
+  "no_cohort_filter_by_performance": true,
+  "secondary_checks": ["daily coverage intervals", "day/night coverage", "width", "MAE", "number of unseen detector IDs"],
+  "scope": "Spatial transfer within Madrid and the same calendar period; does not replace an independent-month test",
+  "application_updates": "deferred"
+}

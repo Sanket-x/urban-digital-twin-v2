@@ -1,0 +1,22 @@
+{
+  "change": "Retry subsequent queued vehicles after the first failed insertion, keeping SUMO safety checks",
+  "seed": 1,
+  "original_gate": {
+    "roads_passing": 29,
+    "roads": 33,
+    "collisions": 0
+  },
+  "holdout_labels_used_in_design": false,
+  "inputs": {
+    "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/vehicles.rou.xml": "00f1d922ddee5bd265cf71b9a19cd54087d2be4531d5d9b156bba39df3aa60cf",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/actuated.add.xml": "0696726de444ddb5402003b722b9f18507e48ddbb523ee48e6600724f0fe4314",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/vtype.add.xml": "76178523e980c0f5b8775574bd379d99db4b6c01df6e8846045e9974d9b96359",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/edgedata.add.xml": "8dd943cec17b3e6e9a88dcf2db5e86ca2247229ea6c153e528e2244c975e38be",
+    "experiments/madrid/candidate_validation_2026-11-16/movement_counts/retimed/command.json": "f80875e22f557dc5f053affed9ba8233dc486710ff8b459bef7287467a48965b",
+    "scripts/madrid_insertion_retry.py": "bfb546e9fe1a969e06c3bc3f6c913d463adfee77198371a8cc230e4d4955e3df"
+  }
+}

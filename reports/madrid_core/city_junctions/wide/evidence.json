@@ -1,0 +1,246 @@
+{
+  "protocol": {
+    "inputs": {
+      "scripts/madrid_city_junctions.py": "6eb47c32392c2cc64fe442a3acb64aca7de58fe7fcf94482330366fa44b8a0e9",
+      "src/experiments/junction_signals.py": "b234a19671bae0c0717c7522d975c0264eb8bd02fef13c046414f60356ab4532",
+      "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+      "data/raw/madrid/signals/cabezas_semaforo_09-2026.csv": "42cd82ab0c1b11e10b1cfaba7c91270c7df062e6c3479babc9a1d0214c4135e0",
+      "reports/madrid_core/merge_verification_sites.json": "9e15e5a7ba082ab90fea7db85fac47f706ee0d8534389402b6eccf30ee5b5e86",
+      "data/raw/madrid_core_v5.osm": "cc5e199b0ac1deb501e9865be169e5c2e045b1294214f15c309199941c6b8418",
+      "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+      "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+      "experiments/madrid/city_junctions_2026-11-16/wide/candidate.net.xml": "854d99fe12cf220293814a7f1d080c4831bdcd6995c2858f7d275e26a675a7d5",
+      "experiments/madrid/city_junctions_2026-11-16/wide/balanced.add.xml": "d33114037659da3a49681d9661c84b1d588eae64dd7f7d0cfe5d2efac56b956b",
+      "experiments/madrid/city_junctions_2026-11-16/wide/route_weighted.add.xml": "754c015b0fdb9b49319ea2d426bb47318c41e26dd47ee9b9ed50351439fb5e51"
+    },
+    "associated_nodes": [
+      "1506821254",
+      "102582373",
+      "616736700",
+      "25925691",
+      "25925621",
+      "98989162",
+      "102582376"
+    ],
+    "radius_m": 15,
+    "installation_cutoff": "2026-04-01",
+    "plans": [
+      "balanced",
+      "route_weighted"
+    ],
+    "phase_assumption": "One merging approach green at a time; 60-second cycle; 3s amber, 1s all-red",
+    "signal_timing_measured": false,
+    "priority_field_verified": false,
+    "selection": "Zero collision events, then calibration-road GEH share and MAE",
+    "all_heldout_counts_excluded_from_fit_and_selection": true,
+    "app_model_replaced": false
+  },
+  "candidates": [
+    {
+      "run": "route_weighted",
+      "seed": 1,
+      "parameters": {
+        "tau": 1.2,
+        "minGap": 2.21,
+        "sigma": 0.3,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/city_junctions_2026-11-16/wide/candidate.net.xml": "854d99fe12cf220293814a7f1d080c4831bdcd6995c2858f7d275e26a675a7d5",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/city_junctions_2026-11-16/wide/route_weighted.add.xml": "754c015b0fdb9b49319ea2d426bb47318c41e26dd47ee9b9ed50351439fb5e51",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 218.67199999999866,
+      "collision_events": 0,
+      "teleports": 499,
+      "teleport_reasons": {
+        "total": "499",
+        "jam": "221",
+        "yield": "174",
+        "wrongLane": "104"
+      },
+      "not_inserted": 4390,
+      "still_running": 2479,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 987.0700250000003,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.4961832061068702,
+          "mae_vph": 204.0405534351145
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.42424242424242425,
+          "mae_vph": 307.80492424242425
+        }
+      }
+    },
+    {
+      "run": "balanced",
+      "seed": 1,
+      "parameters": {
+        "tau": 1.2,
+        "minGap": 2.21,
+        "sigma": 0.3,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/city_junctions_2026-11-16/wide/candidate.net.xml": "854d99fe12cf220293814a7f1d080c4831bdcd6995c2858f7d275e26a675a7d5",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/city_junctions_2026-11-16/wide/balanced.add.xml": "d33114037659da3a49681d9661c84b1d588eae64dd7f7d0cfe5d2efac56b956b",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 222.78199999999924,
+      "collision_events": 0,
+      "teleports": 373,
+      "teleport_reasons": {
+        "total": "373",
+        "jam": "148",
+        "yield": "126",
+        "wrongLane": "99"
+      },
+      "not_inserted": 6301,
+      "still_running": 1965,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 1131.9013444444445,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.5343511450381679,
+          "mae_vph": 213.1168893129771
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.3939393939393939,
+          "mae_vph": 305.9109848484849
+        }
+      }
+    }
+  ],
+  "selected": "balanced",
+  "seed_checks": [
+    {
+      "run": "balanced_seed2",
+      "seed": 2,
+      "parameters": {
+        "tau": 1.2,
+        "minGap": 2.21,
+        "sigma": 0.3,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/city_junctions_2026-11-16/wide/candidate.net.xml": "854d99fe12cf220293814a7f1d080c4831bdcd6995c2858f7d275e26a675a7d5",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/city_junctions_2026-11-16/wide/balanced.add.xml": "d33114037659da3a49681d9661c84b1d588eae64dd7f7d0cfe5d2efac56b956b",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 221.125,
+      "collision_events": 0,
+      "teleports": 321,
+      "teleport_reasons": {
+        "total": "321",
+        "jam": "140",
+        "yield": "91",
+        "wrongLane": "90"
+      },
+      "not_inserted": 5775,
+      "still_running": 1851,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 1110.5457472222222,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.5877862595419847,
+          "mae_vph": 188.4145992366412
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.42424242424242425,
+          "mae_vph": 304.3276515151515
+        }
+      }
+    },
+    {
+      "run": "balanced_seed3",
+      "seed": 3,
+      "parameters": {
+        "tau": 1.2,
+        "minGap": 2.21,
+        "sigma": 0.3,
+        "accel": 3.2,
+        "lcStrategic": 5,
+        "lcCooperative": 1,
+        "lcAssertive": 1.0,
+        "lcSpeedGain": 1,
+        "jmTimegapMinor": 1.0,
+        "impatience": 0
+      },
+      "inputs": {
+        "experiments/madrid/city_junctions_2026-11-16/wide/candidate.net.xml": "854d99fe12cf220293814a7f1d080c4831bdcd6995c2858f7d275e26a675a7d5",
+        "experiments/madrid/wide_route_validation_2026-11-16/vehicles.rou.xml": "28865caed70279d7b258d13f3ce57df8477e12303b5079302e8e84f7a70498e9",
+        "experiments/madrid/city_junctions_2026-11-16/wide/balanced.add.xml": "d33114037659da3a49681d9661c84b1d588eae64dd7f7d0cfe5d2efac56b956b",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "src/experiments/madrid_micro_runner.py": "214ae7fcd958790c5136ca49c515b17a1aa9c22342b99fd81683e645cd91be3e"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 230.5,
+      "collision_events": 0,
+      "teleports": 467,
+      "teleport_reasons": {
+        "total": "467",
+        "jam": "229",
+        "yield": "144",
+        "wrongLane": "94"
+      },
+      "not_inserted": 5812,
+      "still_running": 2373,
+      "loaded": 53016,
+      "peak_waiting_veh_h": 1150.7556,
+      "scores": {
+        "calibration": {
+          "roads": 131,
+          "geh_lt5_share": 0.5419847328244275,
+          "mae_vph": 199.31536259541986
+        },
+        "validation": {
+          "roads": 33,
+          "geh_lt5_share": 0.45454545454545453,
+          "mae_vph": 294.30492424242425
+        }
+      }
+    }
+  ],
+  "all_seeds_collision_free": true,
+  "spatial_target_passed": false,
+  "app_model_replaced": false
+}

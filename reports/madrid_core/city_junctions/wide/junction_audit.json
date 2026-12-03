@@ -1,0 +1,312 @@
+{
+  "sites": [
+    {
+      "junction": "1506821254",
+      "distance_m": 5.467074244207295,
+      "head_id": 11626,
+      "id_cruce": 220,
+      "installation_date": "1967-04-25 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": true,
+      "source_way_tags": {
+        "1052240648": {
+          "cycleway:right": "shared_lane",
+          "cycleway:right:lane": "pictogram",
+          "highway": "secondary",
+          "lanes": "3",
+          "lit": "yes",
+          "maxspeed": "50",
+          "name": "Calle del Pr\u00edncipe de Vergara",
+          "old_name": "Calle del General Mola",
+          "oneway": "yes",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "1052240660": {
+          "cycleway:right": "shared_lane",
+          "cycleway:right:lane": "pictogram",
+          "highway": "secondary",
+          "lanes": "3",
+          "lit": "yes",
+          "maxspeed": "50",
+          "name": "Calle del Pr\u00edncipe de Vergara",
+          "name:etymology:wikidata": "Q434529",
+          "old_name": "Calle del General Mola",
+          "oneway": "yes",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "13025248": {
+          "highway": "residential",
+          "maxspeed": "30",
+          "name": "Calle de Oruro",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    },
+    {
+      "junction": "102582373",
+      "distance_m": 11.766105601912061,
+      "head_id": 11647,
+      "id_cruce": 815,
+      "installation_date": "1978-01-01 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": true,
+      "source_way_tags": {
+        "1052240651": {
+          "highway": "tertiary",
+          "junction": "roundabout",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de Jos\u00e9 Mar\u00eda Soler",
+          "surface": "asphalt"
+        },
+        "11506719": {
+          "highway": "tertiary",
+          "junction": "circular",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de Jos\u00e9 Mar\u00eda Soler",
+          "surface": "asphalt"
+        },
+        "29144138": {
+          "cycleway:right": "shared_lane",
+          "cycleway:right:lane": "pictogram",
+          "highway": "tertiary",
+          "lanes": "2",
+          "maxspeed": "50",
+          "name": "Avenida de Alfonso XIII",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    },
+    {
+      "junction": "4539460337",
+      "distance_m": 58.87020192370148,
+      "head_id": 11621,
+      "id_cruce": 1585,
+      "installation_date": "1999-06-04 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": false,
+      "source_way_tags": {
+        "1052240659": {
+          "cycleway:right": "shared_lane",
+          "cycleway:right:lane": "pictogram",
+          "highway": "tertiary",
+          "name": "Calle de Serrano",
+          "name:etymology:wikidata": "Q515741",
+          "oneway": "yes",
+          "postal_code": "28016",
+          "surface": "asphalt"
+        },
+        "13029019": {
+          "highway": "residential",
+          "name": "Plaza Rep\u00fablica del Salvador",
+          "oneway": "yes",
+          "postal_code": "28006",
+          "surface": "asphalt"
+        },
+        "149789875": {
+          "cycleway:right": "shared_lane",
+          "cycleway:right:lane": "pictogram",
+          "highway": "tertiary",
+          "name": "Calle de Serrano",
+          "name:etymology:wikidata": "Q515741",
+          "oneway": "yes",
+          "postal_code": "28006",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    },
+    {
+      "junction": "616736700",
+      "distance_m": 6.375734374619709,
+      "head_id": 25632,
+      "id_cruce": 801,
+      "installation_date": "1978-01-01 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": true,
+      "source_way_tags": {
+        "1052240663": {
+          "cycleway:right": "no",
+          "highway": "secondary",
+          "junction": "roundabout",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de la Virgen Guadalupana",
+          "name:etymology:wikidata": "Q31877",
+          "surface": "asphalt"
+        },
+        "1052240664": {
+          "cycleway:right": "no",
+          "highway": "secondary",
+          "junction": "circular",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de la Virgen Guadalupana",
+          "name:etymology:wikidata": "Q31877",
+          "surface": "asphalt"
+        },
+        "358265077": {
+          "highway": "residential",
+          "lane_markings": "yes",
+          "lanes": "1",
+          "lit": "yes",
+          "name": "Calle de Marcenado",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    },
+    {
+      "junction": "25925691",
+      "distance_m": 6.164327022106294,
+      "head_id": 48666,
+      "id_cruce": 815,
+      "installation_date": "1978-01-01 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": true,
+      "source_way_tags": {
+        "11506719": {
+          "highway": "tertiary",
+          "junction": "circular",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de Jos\u00e9 Mar\u00eda Soler",
+          "surface": "asphalt"
+        },
+        "43798324": {
+          "highway": "tertiary",
+          "junction": "roundabout",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de Jos\u00e9 Mar\u00eda Soler",
+          "surface": "asphalt"
+        },
+        "8014193": {
+          "destination:street": "Plaza de Jose Mar\u00eda Soler",
+          "highway": "secondary_link",
+          "lanes": "2",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    },
+    {
+      "junction": "25925621",
+      "distance_m": 10.799755556969174,
+      "head_id": 11650,
+      "id_cruce": 815,
+      "installation_date": "1978-01-01 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": true,
+      "source_way_tags": {
+        "11506719": {
+          "highway": "tertiary",
+          "junction": "circular",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de Jos\u00e9 Mar\u00eda Soler",
+          "surface": "asphalt"
+        },
+        "172218070": {
+          "highway": "motorway_link",
+          "lanes": "2",
+          "maxspeed": "40",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    },
+    {
+      "junction": "98989162",
+      "distance_m": 6.238930547127137,
+      "head_id": 41500,
+      "id_cruce": 801,
+      "installation_date": "1978-01-01 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": true,
+      "source_way_tags": {
+        "317919403": {
+          "cycleway:right": "shared_lane",
+          "highway": "secondary",
+          "lanes": "2",
+          "maxspeed:lanes": "50|30",
+          "name": "Avenida de Ram\u00f3n y Cajal",
+          "name:etymology:wikidata": "Q150526",
+          "oneway": "yes",
+          "surface": "asphalt"
+        },
+        "45756880": {
+          "cycleway:right": "no",
+          "highway": "secondary",
+          "junction": "circular",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de la Virgen Guadalupana",
+          "name:etymology:wikidata": "Q31877",
+          "surface": "asphalt"
+        },
+        "45756886": {
+          "cycleway:right": "no",
+          "highway": "secondary",
+          "junction": "roundabout",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de la Virgen Guadalupana",
+          "name:etymology:wikidata": "Q31877",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    },
+    {
+      "junction": "102582376",
+      "distance_m": 13.711919511717538,
+      "head_id": 41566,
+      "id_cruce": 815,
+      "installation_date": "1978-01-01 00:00:00",
+      "head_type": "other",
+      "signal_association_within_15m": true,
+      "source_way_tags": {
+        "44884580": {
+          "highway": "tertiary",
+          "junction": "roundabout",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de Jos\u00e9 Mar\u00eda Soler",
+          "surface": "asphalt"
+        },
+        "44884581": {
+          "highway": "tertiary",
+          "junction": "roundabout",
+          "lanes": "4",
+          "maxspeed": "50",
+          "name": "Plaza de Jos\u00e9 Mar\u00eda Soler",
+          "surface": "asphalt"
+        },
+        "44884582": {
+          "highway": "tertiary",
+          "lanes": "2",
+          "maxspeed": "50",
+          "name": "Avenida de Alfonso XIII",
+          "oneway": "yes",
+          "surface": "asphalt"
+        }
+      },
+      "status": "Proximity supports a signal-association hypothesis; exact movement control/timing unverified"
+    }
+  ],
+  "source_inventory_rows": 58755,
+  "unusable_coordinate_or_installation_rows": 3700,
+  "associated_sites": 7,
+  "field_verified_priorities": false
+}

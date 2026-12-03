@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "reports/madrid_core/interval_confirmation/evidence.json": "b3bd26319740d125e0fba738427e0f40b87a5c850bd8beae487bf7567c939619",
+    "reports/madrid_core/queue_repair/seed_checks.json": "9e5ab507a5e5c609c00db58cd1e1d1a3fbdbc6a03bdc04e25721afc39fd1b665",
+    "reports/madrid_core/route_validation/evidence.json": "c4d1a9d9156410c7be6699b9c1d6e9bb2e45b49def39cf8bed607c0703c4ff7f",
+    "reports/madrid_core/temporary_count_dual/evidence.json": "0cff8f82b7e6cf04e51f52a71ed1b878a3fc733eabdcd403627214eebdc717b0",
+    "reports/madrid_core/identifiability_capacity/evidence.json": "cae381456b448a158c374acb4b10acbf36b234a7edf8e7b69192b9ca45e18d62",
+    "scripts/madrid_followup_report.py": "cb8dcf811170e31e3bfdd7745c6bbbeae74f58bb48066e454f6af29003e446dd"
+  },
+  "interval_confirmation_passed": true,
+  "waiting_reduction_pct": 68.73461074804676,
+  "teleport_reduction_pct": 74.86437613019892,
+  "spatial_target_passed": false,
+  "app_model_replaced": false,
+  "checks": {
+    "passed": 163,
+    "skipped": 5,
+    "failed": 0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "transport": "in-process ASGI",
+  "clients": 8,
+  "planned_seconds": 24,
+  "wall_seconds": 24.20299999999952,
+  "total_requests": 481,
+  "requests_per_10_seconds": {
+    "0": 93,
+    "1": 279,
+    "2": 109
+  },
+  "failures": {},
+  "paths": {
+    "/api/networks/madrid_core/observed/forecast": {
+      "requests": 120,
+      "median_ms": 109.00000000037835,
+      "p95_ms": 250.0
+    },
+    "/api/networks/madrid_core/observed?date=2026-09-30": {
+      "requests": 120,
+      "median_ms": 63.00000000010186,
+      "p95_ms": 290.550000000389
+    },
+    "/api/networks/madrid_core/geometry": {
+      "requests": 120,
+      "median_ms": 77.99999999997453,
+      "p95_ms": 239.64999999971016
+    },
+    "/api/cities": {
+      "requests": 121,
+      "median_ms": 63.00000000010186,
+      "p95_ms": 157.0000000001528
+    }
+  }
+}

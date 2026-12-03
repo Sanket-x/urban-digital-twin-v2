@@ -1,0 +1,197 @@
+[
+  {
+    "temporary_weight": 0.0,
+    "cv_geh_lt5_share": 0.3816793893129771,
+    "cv_mae_vph": 281.01142467792357,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.8722438990081826
+        },
+        "fallback_scale": 0.8174617850098619
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.9449058415866364
+        },
+        "fallback_scale": 0.9270260130065032
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2025": 1.1717465471667465
+        },
+        "fallback_scale": 1.1717465471667465
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 1.077650384695119
+        },
+        "fallback_scale": 0.9627856701667695
+      }
+    ]
+  },
+  {
+    "temporary_weight": 0.1,
+    "cv_geh_lt5_share": 0.3816793893129771,
+    "cv_mae_vph": 280.7505777646328,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.8722438990081826
+        },
+        "fallback_scale": 0.8174617850098619
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.9449058415866364
+        },
+        "fallback_scale": 0.9270260130065032
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2025": 1.1717465471667465
+        },
+        "fallback_scale": 1.1717465471667465
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 1.056881832638397
+        },
+        "fallback_scale": 0.9627856701667695
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 1.077650384695119
+        },
+        "fallback_scale": 0.9627856701667695
+      }
+    ]
+  },
+  {
+    "temporary_weight": 1.0,
+    "cv_geh_lt5_share": 0.3816793893129771,
+    "cv_mae_vph": 279.7548686572792,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.8722438990081826
+        },
+        "fallback_scale": 0.8174617850098619
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.9449058415866364
+        },
+        "fallback_scale": 0.9270260130065032
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2025": 1.1717465471667465
+        },
+        "fallback_scale": 1.1717465471667465
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 1.056881832638397
+        },
+        "fallback_scale": 0.9627856701667695
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 1.077650384695119
+        },
+        "fallback_scale": 0.9627856701667695
+      }
+    ]
+  },
+  {
+    "temporary_weight": 10.0,
+    "cv_geh_lt5_share": 0.37404580152671757,
+    "cv_mae_vph": 276.20575168656205,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.8722438990081826
+        },
+        "fallback_scale": 0.8174617850098619
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 0.9449058415866364
+        },
+        "fallback_scale": 0.9270260130065032
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2025": 1.1717465471667465
+        },
+        "fallback_scale": 1.1717465471667465
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 1.056881832638397
+        },
+        "fallback_scale": 0.9627856701667695
+      },
+      {
+        "success": false,
+        "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+        "year_scales": {
+          "2024": 0.12816553428042002,
+          "2025": 1.077650384695119
+        },
+        "fallback_scale": 0.9627856701667695
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "status": "completed_registered_temporal_confirmation",
+  "all_tasks_and_periods_passed": true,
+  "outcomes_inspected": true,
+  "all_tasks_and_periods_have_31_days": true,
+  "point_models_refitted": false,
+  "app_model_replaced": false,
+  "evidence_sha256": "76bb0f088d7b8d7ba631764b702e186958f85a7d7c12d2fba1005570be396341"
+}

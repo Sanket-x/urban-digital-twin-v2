@@ -1,0 +1,17 @@
+{
+  "browser": "157.0.8103.79",
+  "transport": "Chrome request interception to real FastAPI over stdio",
+  "routes": [],
+  "narrow_layouts": [],
+  "reports": [],
+  "forecast_replay": true,
+  "map_worker": true,
+  "invalid_city_fallback": true,
+  "worker_activity": [
+    {
+      "url": "http://udt.test/assets/maplibre-gl-worker-CMkqA50c.mjs",
+      "replies": 2,
+      "errors": 0
+    }
+  ]
+}

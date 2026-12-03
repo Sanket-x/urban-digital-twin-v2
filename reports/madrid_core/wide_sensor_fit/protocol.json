@@ -1,0 +1,29 @@
+{
+  "registered_at_utc": "2026-11-16T11:52:18.293339+00:00",
+  "inputs": {
+    "scripts/madrid_wide_sensor_fit.py": "106694fbcd2acc1e334d684b4175ad7d4e256b217b3c3b52665174a09e6b10fb",
+    "src/experiments/madrid_wide_context.py": "ff93dfb0495a5709204105b927e9b0183f866e66be01a7f9691892c316351dd1",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+    "experiments/madrid/big6/networks/madrid_big/network.net.xml": "66a30f0050f98d360282b0c32dc4b3b8d54db50cc72c2011c4043717409d47be",
+    "experiments/madrid/big6/networks/madrid_big/detectors.csv": "5553ef8f6aa76cf7408b660f19b1c9a7d843aeee8a4fd8bd8644cb6408be44a1",
+    "data/processed/madrid_big_counts.parquet": "e3621fed1974dfbc5f5b2deede5981708677492370e8b5fdcc8e9fd88642c4a2"
+  },
+  "candidates": [
+    "corridor_per_lane",
+    "ridge_log_100",
+    "forest_log",
+    "extra_log",
+    "extra_raw",
+    "hist_poisson"
+  ],
+  "training_dates": "Weekdays April-July 2026, 07:00-09:00",
+  "target": "Sum of four 08:00-09:00 per-slot medians, averaged over counters on a road",
+  "split": "Frozen original 131 calibration roads / 33 held-out roads",
+  "selection": "5-fold calibration-road GEH pass share, then MAE; seed 7",
+  "exclusion": "Entire wide road for every original held-out road; same exclusion in each calibration fold",
+  "reference_features": "Only permitted training labels; feature row's own wide road always excluded",
+  "status": "Additional development experiment; original spatial test previously inspected",
+  "scope": "Count estimation only; no simulation or application installation"
+}

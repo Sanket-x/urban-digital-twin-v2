@@ -1,0 +1,18 @@
+{
+  "window": "April\u2013October 2026, nonholiday weekdays from 08:00 to 09:00",
+  "same_spatial_cohort": [
+    6660,
+    6727
+  ],
+  "minimum_complete_mornings": 8,
+  "independent_in_space_only": true,
+  "inputs": {
+    "reports/madrid_core/completion_checks/archive_road_validation/protocol.json": "1e2e023a3cf3b02ae60bc2e1e3720be89c8101c884e42ccdf3a78e85185e83b0",
+    "scripts/madrid_archive_history.py": "fc5c2d3f6018b30fec7816581311f394588d885d40cbe20bc2f605d0346c683c",
+    "data/raw/madrid/traffic/04-2026.zip": "d9dcd8ed4cf17c75cd28b79704d1e286c7fd7547c056967560fe419277c0476c",
+    "data/raw/madrid/traffic/05-2026.zip": "cf7ed5db95d33623c4dcc31e78c2be6fa1bf4d5958ffca64a13624dc351a6c8b",
+    "data/raw/madrid/traffic/06-2026.zip": "f605b6bda216f99385b6ca8ffdf1ee25c3cf9952bf9dfa4015d38f79d32d023d",
+    "data/raw/madrid/traffic/07-2026.zip": "053a2306b71c5e5d64d05dfa8f1c8508a793fbde808a110e2618b4e0fd7bb27e",
+    "data/raw/madrid/traffic/08-2026.zip": "a5baada19dab854dab8b8c955e3d54ec403c4d35d23c8c69ed708571673140bc"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "protocol": {
+    "inputs": {
+      "scripts/madrid_route_quality_fit.py": "46568130b4059cbfd1222528afd2722c4a04b91c9c59ce285769b76b6420d79e",
+      "src/experiments/route_quality.py": "d5179782dc0e7a6be21daf5b098280b2883bb7fe15c6e2e298f7a2fc6f38d77a",
+      "src/experiments/entropy_routes.py": "f3ba4e85e19bf4fafd3e886ea7c44d2d7bea504cd7fffc7e655348c5dcbb6e9b",
+      "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+      "experiments/madrid/milestones/m1_2026-11-03/demand/edm2018_prior_pool.rou.xml": "55f57bec859c9a4931ea23ce03950b2358e3e66fef9afa894b5b6d5ae0ddab33",
+      "experiments/madrid/v6/base_wa/pool.rou.xml": "1b598495203003778bef4f90076af41c3884138ffc4d5413c3bd48053d1ccf83",
+      "experiments/madrid/edm/aforos_np_core.csv": "de396f13737bf8609ff953df4d9226ba1cb3a60b495bbafa46ccde548edb6017",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+      "reports/madrid_core/wide_sensor_fit/estimates.csv": "63fb4f3d30909e30434b3a229c1fb2ed1092bd1b4a326f5224547b4549442759",
+      "reports/madrid_core/wide_sensor_fit/crossvalidated_counts.csv": "fd20e5c77a4499bbccf7eeeea35d7e4db89286368aed4101d8ffdc28a088162d"
+    },
+    "candidates": [
+      "original",
+      "node_cycle_repair",
+      "detour_over_2_repair"
+    ],
+    "repair": "Legal free-flow fastest path with exact first/last road preserved; prior mass conserved",
+    "selection": "5-fold calibration-road GEH share, then MAE, seed 7",
+    "auxiliary_weight": 30,
+    "temporary_weight": 1,
+    "KL_weight": 0.03,
+    "selection_uses_heldout_counts": false,
+    "app_model_replaced": false,
+    "scope": "Routing assumptions tested in development; shortest paths are not observed trajectories"
+  },
+  "cv": [
+    {
+      "candidate": "original",
+      "geh_lt5_share": 0.4732824427480916,
+      "mae_vph": 218.8689257268331,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "primal_objective": 1299.393418967626,
+          "dual_objective": 1299.3934189676254,
+          "relative_duality_gap": 5.24953425477285e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 4.870547298807537e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1152.7756155775369,
+          "dual_objective": 1152.7756155775353,
+          "relative_duality_gap": 1.3806812935622601e-15,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 3.2989222464863133e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1217.9746594252708,
+          "dual_objective": 1217.974659425272,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 4.322867397377195e-09
+        },
+        {
+          "success": true,
+          "primal_objective": 1234.7990959266851,
+          "dual_objective": 1234.799095926685,
+          "relative_duality_gap": 1.8413819397283728e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 8,
+          "gradient_max": 5.053522897924267e-07
+        },
+        {
+          "success": true,
+          "primal_objective": 1322.7184526423086,
+          "dual_objective": 1322.7184526423096,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 5.8677531278306105e-08
+        }
+      ],
+      "routes": 7467
+    },
+    {
+      "candidate": "node_cycle_repair",
+      "geh_lt5_share": 0.4732824427480916,
+      "mae_vph": 218.57660188035044,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "primal_objective": 1301.5480286224074,
+          "dual_objective": 1301.5480286224079,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 9.176374660135878e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1152.573255546687,
+          "dual_objective": 1152.5732555466875,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 3.761646549804709e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1219.0410418199776,
+          "dual_objective": 1219.0410418199785,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 4.4842254354193756e-09
+        },
+        {
+          "success": true,
+          "primal_objective": 1236.8593864814484,
+          "dual_objective": 1236.8593864814488,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 8,
+          "gradient_max": 3.601270179842686e-07
+        },
+        {
+          "success": true,
+          "primal_objective": 1327.1257344002224,
+          "dual_objective": 1327.1257344002224,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 5.164245386879429e-08
+        }
+      ],
+      "routes": 7396
+    },
+    {
+      "candidate": "detour_over_2_repair",
+      "geh_lt5_share": 0.4732824427480916,
+      "mae_vph": 218.8689257268331,
+      "all_folds_converged": true,
+      "fold_diagnostics": [
+        {
+          "success": true,
+          "primal_objective": 1299.393418967626,
+          "dual_objective": 1299.3934189676254,
+          "relative_duality_gap": 5.24953425477285e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 4.870547298807537e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1152.7756155775369,
+          "dual_objective": 1152.7756155775353,
+          "relative_duality_gap": 1.3806812935622601e-15,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 3.2989222464863133e-10
+        },
+        {
+          "success": true,
+          "primal_objective": 1217.9746594252708,
+          "dual_objective": 1217.974659425272,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 9,
+          "gradient_max": 4.322867397377195e-09
+        },
+        {
+          "success": true,
+          "primal_objective": 1234.7990959266851,
+          "dual_objective": 1234.799095926685,
+          "relative_duality_gap": 1.8413819397283728e-16,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 8,
+          "gradient_max": 5.053522897924267e-07
+        },
+        {
+          "success": true,
+          "primal_objective": 1322.7184526423086,
+          "dual_objective": 1322.7184526423096,
+          "relative_duality_gap": 0.0,
+          "optimizer_message": "Optimization terminated successfully.",
+          "iterations": 10,
+          "gradient_max": 5.8677531278306105e-08
+        }
+      ],
+      "routes": 7467
+    }
+  ],
+  "selected": {
+    "candidate": "node_cycle_repair",
+    "geh_lt5_share": 0.4732824427480916,
+    "mae_vph": 218.57660188035044,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 1301.5480286224074,
+        "dual_objective": 1301.5480286224079,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 9.176374660135878e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1152.573255546687,
+        "dual_objective": 1152.5732555466875,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 3.761646549804709e-10
+      },
+      {
+        "success": true,
+        "primal_objective": 1219.0410418199776,
+        "dual_objective": 1219.0410418199785,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 9,
+        "gradient_max": 4.4842254354193756e-09
+      },
+      {
+        "success": true,
+        "primal_objective": 1236.8593864814484,
+        "dual_objective": 1236.8593864814488,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 8,
+        "gradient_max": 3.601270179842686e-07
+      },
+      {
+        "success": true,
+        "primal_objective": 1327.1257344002224,
+        "dual_objective": 1327.1257344002224,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 10,
+        "gradient_max": 5.164245386879429e-08
+      }
+    ],
+    "routes": 7396
+  },
+  "fit": {
+    "success": true,
+    "primal_objective": 1572.9454472107805,
+    "dual_objective": 1572.9454472107805,
+    "relative_duality_gap": 0.0,
+    "optimizer_message": "Optimization terminated successfully.",
+    "iterations": 9,
+    "gradient_max": 5.754019337389504e-09
+  },
+  "scores": {
+    "calibration": {
+      "roads": 131,
+      "geh_lt5_share": 0.9923664122137404,
+      "mae_vph": 22.432045457160807
+    },
+    "validation": {
+      "roads": 33,
+      "geh_lt5_share": 0.5151515151515151,
+      "mae_vph": 215.1563876297555
+    }
+  },
+  "simulated": false,
+  "app_model_replaced": false
+}

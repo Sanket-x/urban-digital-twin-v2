@@ -1,0 +1,36 @@
+{
+  "roads_scored": 1,
+  "results": [
+    {
+      "id": 10171,
+      "name": "PM20394",
+      "edge": "4297457",
+      "complete_mornings": 24,
+      "observed_vph": 950.125,
+      "seed": 1,
+      "simulated_vph": 137.0,
+      "geh": 34.87647389922174
+    },
+    {
+      "id": 10171,
+      "name": "PM20394",
+      "edge": "4297457",
+      "complete_mornings": 24,
+      "observed_vph": 950.125,
+      "seed": 2,
+      "simulated_vph": 126.0,
+      "geh": 35.5284880598223
+    },
+    {
+      "id": 10171,
+      "name": "PM20394",
+      "edge": "4297457",
+      "complete_mornings": 24,
+      "observed_vph": 950.125,
+      "seed": 3,
+      "simulated_vph": 131.0,
+      "geh": 35.23118279569893
+    }
+  ],
+  "source": "https://datos.madrid.es/FWProjects/egob/Catalogo/Transporte/Trafico/Ficheros/ManualVisualizaci%C3%B3nUbicaci%C3%B3nDispositivos.pdf"
+}

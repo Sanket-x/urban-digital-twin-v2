@@ -1,0 +1,6 @@
+{
+  "created_at_utc": "2026-11-16T09:46:41.690687+00:00",
+  "protocol_sha256": "6d6a6791d83bc21bb21e9a4d4c78f9c33c26980df6ab5f00f13cf0b21126fbef",
+  "code_sha256": "3c8d9f6c5696301e7f4a7584f7787ce87e7d7291803406e8ff8abd17e466a17f",
+  "clock_rule": "Exclude all ambiguous/nonexistent Europe/Madrid local labels; never guess DST folds"
+}

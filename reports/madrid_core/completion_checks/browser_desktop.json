@@ -1,0 +1,10 @@
+{
+  "browser": "157.0.8103.79",
+  "transport": "Chrome request interception to real FastAPI over stdio",
+  "routes": [],
+  "narrow_layouts": [],
+  "reports": [],
+  "forecast_replay": false,
+  "map_worker": false,
+  "invalid_city_fallback": true
+}

@@ -1,0 +1,346 @@
+{
+  "created_at": "2026-11-16T08:46:22.881757+00:00",
+  "app_model_replaced": false,
+  "integrity": [
+    {
+      "path": "experiments/madrid/milestones/m1_2026-11-03",
+      "files_checked": 71,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "path": "experiments/madrid/milestones/m2_2026-11-04",
+      "files_checked": 73,
+      "failures": [],
+      "passed": true
+    }
+  ],
+  "criterion": "GEH < 5 on at least 85% of held-out roads, every tested seed",
+  "release_gates": {
+    "meso": false,
+    "micro": false
+  },
+  "legacy_micro_physical_quality": {
+    "source": "experiments/madrid/micro/search2/s1_07/stats.xml",
+    "sha256": "c52ada7100205f5272d1ffd4b956b022b791d6fc7c8dad0aa7bf67ba334bcedc",
+    "collision_events": 104046,
+    "tau_seconds": 0.7,
+    "step_seconds": 1.0,
+    "passed": false,
+    "note": "Simulator collision events, not unique real-world accidents. tau is below the time step; compatibility experiments are required."
+  },
+  "runs": [
+    {
+      "run": "fit2p",
+      "model": "meso",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.9847328244274809,
+      "median_geh": 0.9745188307941293,
+      "mae_vph": 42.533874045801525,
+      "sim_over_observed": 0.9671162416555852,
+      "teleports": 0,
+      "not_inserted": 226,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p/geh_by_edge.csv",
+      "sha256": "ddc269d69c4b7266b167d8c7462395b199dcd717b5ae32688feca03323054e13"
+    },
+    {
+      "run": "fit2p",
+      "model": "meso",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.42424242424242425,
+      "median_geh": 8.176336652558806,
+      "mae_vph": 269.40340909090907,
+      "sim_over_observed": 0.8616290236084956,
+      "teleports": 0,
+      "not_inserted": 226,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p/geh_by_edge.csv",
+      "sha256": "ddc269d69c4b7266b167d8c7462395b199dcd717b5ae32688feca03323054e13"
+    },
+    {
+      "run": "fit2p_s2",
+      "model": "meso",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.9847328244274809,
+      "median_geh": 0.8373958671272169,
+      "mae_vph": 36.24666030534351,
+      "sim_over_observed": 0.9741083301607054,
+      "teleports": 0,
+      "not_inserted": 255,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p_s2/geh_by_edge.csv",
+      "sha256": "599b0d6fc422a0957c582cfccf4e36d5169d055d7f57f993811c2eda852c3be6"
+    },
+    {
+      "run": "fit2p_s2",
+      "model": "meso",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.42424242424242425,
+      "median_geh": 8.13997697123591,
+      "mae_vph": 267.4109848484849,
+      "sim_over_observed": 0.870648391803749,
+      "teleports": 0,
+      "not_inserted": 255,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p_s2/geh_by_edge.csv",
+      "sha256": "599b0d6fc422a0957c582cfccf4e36d5169d055d7f57f993811c2eda852c3be6"
+    },
+    {
+      "run": "fit2p_s3",
+      "model": "meso",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.9694656488549618,
+      "median_geh": 0.840432619358608,
+      "mae_vph": 39.233301526717554,
+      "sim_over_observed": 0.9708931315683232,
+      "teleports": 0,
+      "not_inserted": 312,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p_s3/geh_by_edge.csv",
+      "sha256": "3295262fceb19dda589141200c74d0077171322a844dbdb9f5f8a20bbdcec21f"
+    },
+    {
+      "run": "fit2p_s3",
+      "model": "meso",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.45454545454545453,
+      "median_geh": 8.875370458307685,
+      "mae_vph": 271.97159090909093,
+      "sim_over_observed": 0.8657396206178367,
+      "teleports": 0,
+      "not_inserted": 312,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p_s3/geh_by_edge.csv",
+      "sha256": "3295262fceb19dda589141200c74d0077171322a844dbdb9f5f8a20bbdcec21f"
+    },
+    {
+      "run": "fit2p_s4",
+      "model": "meso",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.9694656488549618,
+      "median_geh": 0.8070015006618851,
+      "mae_vph": 41.71040076335878,
+      "sim_over_observed": 0.9578483348697124,
+      "teleports": 0,
+      "not_inserted": 314,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p_s4/geh_by_edge.csv",
+      "sha256": "16c4d8c92476d3c897f189fac03b9c5e0f6c7df963f0f906fb8a44cc45445dcb"
+    },
+    {
+      "run": "fit2p_s4",
+      "model": "meso",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.45454545454545453,
+      "median_geh": 8.666224568741688,
+      "mae_vph": 273.5776515151515,
+      "sim_over_observed": 0.8611900278113814,
+      "teleports": 0,
+      "not_inserted": 314,
+      "source": "experiments/madrid/milestones/m1_2026-11-03/results/fit2p_s4/geh_by_edge.csv",
+      "sha256": "16c4d8c92476d3c897f189fac03b9c5e0f6c7df963f0f906fb8a44cc45445dcb"
+    },
+    {
+      "run": "micro_search2_s1_07",
+      "model": "micro",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.8549618320610687,
+      "median_geh": 1.9709254347315524,
+      "mae_vph": 70.95658396946565,
+      "sim_over_observed": 0.9201181730747697,
+      "teleports": 91,
+      "not_inserted": 27,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_search2_s1_07/geh_by_edge.csv",
+      "sha256": "00a079e26bfb85d309aaa869f8e4c598d3ce81d82aff92ef2ab6f6e3f1ce3bc0"
+    },
+    {
+      "run": "micro_search2_s1_07",
+      "model": "micro",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.42424242424242425,
+      "median_geh": 7.397838109870681,
+      "mae_vph": 260.842803030303,
+      "sim_over_observed": 0.8214808625269695,
+      "teleports": 91,
+      "not_inserted": 27,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_search2_s1_07/geh_by_edge.csv",
+      "sha256": "00a079e26bfb85d309aaa869f8e4c598d3ce81d82aff92ef2ab6f6e3f1ce3bc0"
+    },
+    {
+      "run": "micro_seeds_sumo2",
+      "model": "micro",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.8015267175572519,
+      "median_geh": 2.1707317073170733,
+      "mae_vph": 81.48520992366412,
+      "sim_over_observed": 0.9063567357260496,
+      "teleports": 124,
+      "not_inserted": 73,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_sumo2/geh_by_edge.csv",
+      "sha256": "10b58113592f261d4e2613c63a596a6002c77cef41fbb17bbd9eb0fe122879ff"
+    },
+    {
+      "run": "micro_seeds_sumo2",
+      "model": "micro",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.3939393939393939,
+      "median_geh": 7.674498893452313,
+      "mae_vph": 262.0246212121212,
+      "sim_over_observed": 0.8102266066373172,
+      "teleports": 124,
+      "not_inserted": 73,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_sumo2/geh_by_edge.csv",
+      "sha256": "10b58113592f261d4e2613c63a596a6002c77cef41fbb17bbd9eb0fe122879ff"
+    },
+    {
+      "run": "micro_seeds_sumo3",
+      "model": "micro",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.7786259541984732,
+      "median_geh": 2.315281293432231,
+      "mae_vph": 86.0787213740458,
+      "sim_over_observed": 0.900352449198107,
+      "teleports": 141,
+      "not_inserted": 117,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_sumo3/geh_by_edge.csv",
+      "sha256": "2acf4e7abb13c92038fcf925a2e9365695c390a651762e1a400c88b38f4a08ee"
+    },
+    {
+      "run": "micro_seeds_sumo3",
+      "model": "micro",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.36363636363636365,
+      "median_geh": 8.058838162755658,
+      "mae_vph": 265.87310606060606,
+      "sim_over_observed": 0.7898332564259257,
+      "teleports": 141,
+      "not_inserted": 117,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_sumo3/geh_by_edge.csv",
+      "sha256": "2acf4e7abb13c92038fcf925a2e9365695c390a651762e1a400c88b38f4a08ee"
+    },
+    {
+      "run": "micro_seeds_draw2",
+      "model": "micro",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.8702290076335878,
+      "median_geh": 1.6629943593513627,
+      "mae_vph": 72.16269083969466,
+      "sim_over_observed": 0.9163606518282508,
+      "teleports": 101,
+      "not_inserted": 213,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_draw2/geh_by_edge.csv",
+      "sha256": "d2e6532c77fb36c955cde181a928bbc1e7dfe70b454ab4046a9dd87418ba7fdb"
+    },
+    {
+      "run": "micro_seeds_draw2",
+      "model": "micro",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.3939393939393939,
+      "median_geh": 6.572173945875813,
+      "mae_vph": 254.0776515151515,
+      "sim_over_observed": 0.8268286295099959,
+      "teleports": 101,
+      "not_inserted": 213,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_draw2/geh_by_edge.csv",
+      "sha256": "d2e6532c77fb36c955cde181a928bbc1e7dfe70b454ab4046a9dd87418ba7fdb"
+    },
+    {
+      "run": "micro_seeds_draw3",
+      "model": "micro",
+      "set": "calibration",
+      "roads": 131,
+      "geh_lt5_share": 0.8473282442748091,
+      "median_geh": 1.4754344204572958,
+      "mae_vph": 70.23520992366412,
+      "sim_over_observed": 0.9210091317208515,
+      "teleports": 71,
+      "not_inserted": 193,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_draw3/geh_by_edge.csv",
+      "sha256": "a451c7abc42bff668725f41d25c3f23cb8c54b698a3bfa49aaa2baf7563145b8"
+    },
+    {
+      "run": "micro_seeds_draw3",
+      "model": "micro",
+      "set": "validation",
+      "roads": 33,
+      "geh_lt5_share": 0.3939393939393939,
+      "median_geh": 6.659900475231715,
+      "mae_vph": 257.98674242424244,
+      "sim_over_observed": 0.8221194018682264,
+      "teleports": 71,
+      "not_inserted": 193,
+      "source": "experiments/madrid/milestones/m2_2026-11-04/results/micro_seeds_draw3/geh_by_edge.csv",
+      "sha256": "a451c7abc42bff668725f41d25c3f23cb8c54b698a3bfa49aaa2baf7563145b8"
+    }
+  ],
+  "summary": [
+    {
+      "model": "meso",
+      "set": "calibration",
+      "runs": 4,
+      "mean_geh_lt5": 0.9770992366412213,
+      "min_geh_lt5": 0.9694656488549618,
+      "max_geh_lt5": 0.9847328244274809
+    },
+    {
+      "model": "meso",
+      "set": "validation",
+      "runs": 4,
+      "mean_geh_lt5": 0.4393939393939394,
+      "min_geh_lt5": 0.42424242424242425,
+      "max_geh_lt5": 0.45454545454545453
+    },
+    {
+      "model": "micro",
+      "set": "calibration",
+      "runs": 5,
+      "mean_geh_lt5": 0.8305343511450382,
+      "min_geh_lt5": 0.7786259541984732,
+      "max_geh_lt5": 0.8702290076335878
+    },
+    {
+      "model": "micro",
+      "set": "validation",
+      "runs": 5,
+      "mean_geh_lt5": 0.3939393939393939,
+      "min_geh_lt5": 0.36363636363636365,
+      "max_geh_lt5": 0.42424242424242425
+    }
+  ],
+  "holdout_status": "Repeatedly reported spatial validation set; not a pristine final test",
+  "later_days": {
+    "method": "Fixed April-July fitted profile vs September weekdays, 08:00-09:00; NOT a day-specific replay",
+    "days": 22,
+    "mean_share": {
+      "calibration": 0.6222663203608512,
+      "validation": 0.2873318170314833
+    },
+    "quality": {
+      "raw_rows": 3176924,
+      "usable_values": 2769658,
+      "excluded_values": 407266,
+      "detectors": 184,
+      "first": "2026-04-01 00:00:00",
+      "last": "2026-09-30 23:45:00",
+      "full_integration_required": true
+    }
+  },
+  "inputs": {
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "scripts/madrid_audit.py": "b144dfcc015abce9660f1768aee2d5899d219317c4e1738aa0b18ff2f2209277",
+    "src/experiments/madrid_validation.py": "330b34bd9606fcfeabc076e64837cebdbdfa85981870dd2c27413ba55aeeb71b",
+    "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+    "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+    "experiments/madrid/milestones/m2_2026-11-04/results/micro_search2_s1_07/geh_by_edge.csv": "00a079e26bfb85d309aaa869f8e4c598d3ce81d82aff92ef2ab6f6e3f1ce3bc0"
+  }
+}

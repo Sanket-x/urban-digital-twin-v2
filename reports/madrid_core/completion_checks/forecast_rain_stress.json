@@ -1,0 +1,87 @@
+{
+  "study": "September\u2013October 2026, Hortaleza rain cut-off 0.2 mm/hour. Initially frozen models, retrospective regime test.",
+  "matching": "Same detector, month, weekday, 15-minute slot; two or more dry dates; wet dates equally weighted",
+  "outcome": "Rain is used only to select forecast outcomes after predictions. It is not a model feature.",
+  "models": {
+    "real_count_15min.joblib": "663533f1a90d3a673209082c5cae8be148e8c0d1c5b4f668308a2f679d65d210",
+    "real_count_30min.joblib": "df05d2a4afaa792b0992c9b3e339983c08ab52dc22ad77b1cec5696ea0798ba9",
+    "real_ocupacion_15min.joblib": "60f413835c80ae3484774908283512355f383f55814274c8df94f53f0b096225",
+    "real_ocupacion_30min.joblib": "64467c55dbe719c93e5c56e967acbae73d7f294f3b25f3d4b4b9d986cdc4ae8a",
+    "real_vmed_15min.joblib": "75ad5a7911a0d04655ead345e773d17351f8734dd1a90bf669990def247b8c9d",
+    "real_vmed_30min.joblib": "6453eeb469dc977b720e67ec8ea7b9b812c65dc0bfb64d0baa06b01dae6aeb2d"
+  },
+  "inputs": {
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "data/processed/madrid_core_counts_october.parquet": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+    "data/raw/madrid/weather/hourly_from_2025.csv": "50a404ee8187cb6414a9295a430cfe4b777440474f1d84718110100dba395bda",
+    "scripts/madrid_forecast_rain_stress.py": "407b623675c9594c3d09d4760f39d3bed866a2d4b3439711780b9971f5341a1a"
+  },
+  "results": [
+    {
+      "target": "count",
+      "ahead": 15,
+      "shared_wet_hours": 28,
+      "wet_days": 10,
+      "scored_rows": 16079,
+      "wet_mae": 12.86860164735686,
+      "dry_mae": 11.665016101580244,
+      "wet_persistence_mae": 16.052603521297094,
+      "wet_improvement_pct": 19.834800440414536
+    },
+    {
+      "target": "count",
+      "ahead": 30,
+      "shared_wet_hours": 28,
+      "wet_days": 10,
+      "scored_rows": 16055,
+      "wet_mae": 14.465288274494819,
+      "dry_mae": 12.797719733859278,
+      "wet_persistence_mae": 21.91089486970356,
+      "wet_improvement_pct": 33.98129852516368
+    },
+    {
+      "target": "ocupacion",
+      "ahead": 15,
+      "shared_wet_hours": 28,
+      "wet_days": 10,
+      "scored_rows": 16079,
+      "wet_mae": 1.9087099463177015,
+      "dry_mae": 1.7377176272300023,
+      "wet_persistence_mae": 2.2925234939606733,
+      "wet_improvement_pct": 16.741967908031206
+    },
+    {
+      "target": "ocupacion",
+      "ahead": 30,
+      "shared_wet_hours": 28,
+      "wet_days": 10,
+      "scored_rows": 16055,
+      "wet_mae": 2.04251921494365,
+      "dry_mae": 1.8183563790369763,
+      "wet_persistence_mae": 2.7900907454608794,
+      "wet_improvement_pct": 26.793807037761496
+    },
+    {
+      "target": "vmed",
+      "ahead": 15,
+      "shared_wet_hours": 28,
+      "wet_days": 10,
+      "scored_rows": 1966,
+      "wet_mae": 4.38927505195287,
+      "dry_mae": 3.204103861387761,
+      "wet_persistence_mae": 4.835532422160165,
+      "wet_improvement_pct": 9.228712192316134
+    },
+    {
+      "target": "vmed",
+      "ahead": 30,
+      "shared_wet_hours": 28,
+      "wet_days": 10,
+      "scored_rows": 1959,
+      "wet_mae": 5.037583092139035,
+      "dry_mae": 3.646062033597379,
+      "wet_persistence_mae": 6.131029392141231,
+      "wet_improvement_pct": 17.834628250254003
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[project]
+name = "urban-digital-twin"
+version = "1.0.0"
+description = "AI Digital Twin for Urban Infrastructure: traffic simulation, congestion prediction and intervention optimisation (B.Tech CSE capstone prototype)"
+requires-python = ">=3.10,<3.13"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["frontend", "site", "data", "networks", "experiments", "reports"]
+
+[tool.ruff.lint]
+# pyflakes, pycodestyle, bugbear; long lines are allowed (table-like code and messages)
+select = ["E", "F", "W", "B"]
+ignore = ["E501", "B905"]   # zip(strict=) would change behaviour of existing pairwise loops

@@ -1,0 +1,270 @@
+{
+  "protocol": {
+    "protocol_version": 1,
+    "registration_date": "2026-11-16",
+    "purpose": "Confirm the frozen uncertainty method on a previously unevaluated detector cohort",
+    "cohort": "All detector IDs in madrid_big_counts.parquet absent from madrid_core_counts.parquet",
+    "point_model_training": "Frozen core-only April-July models; no retraining or October/transfer-based selection",
+    "historical_context": "April-July readings at transfer detectors may build historical-profile input features; these do not refit the frozen model",
+    "selection_month": "2026-08",
+    "evaluation_start": "2026-09-01",
+    "evaluation_end_exclusive": "2026-10-01",
+    "nominal_coverage": 0.8,
+    "residual_window_days": 7,
+    "quantile_method": "higher",
+    "update_frequency": "daily before first issuance of the day",
+    "availability_rule": "Only errors whose target_time is strictly before issuance-day midnight",
+    "primary_coverage_acceptance_each_task": [
+      0.78,
+      0.82
+    ],
+    "required_evaluation_days": 30,
+    "tasks": [
+      "count15",
+      "count30",
+      "ocupacion15",
+      "ocupacion30",
+      "vmed15",
+      "vmed30"
+    ],
+    "no_cohort_filter_by_performance": true,
+    "secondary_checks": [
+      "daily coverage intervals",
+      "day/night coverage",
+      "width",
+      "MAE",
+      "number of unseen detector IDs"
+    ],
+    "scope": "Spatial transfer within Madrid and the same calendar period; does not replace an independent-month test",
+    "application_updates": "deferred"
+  },
+  "registered_at_utc": "2026-11-16T09:38:52.677073+00:00",
+  "inputs": {
+    "config/madrid_interval_transfer_confirmation.json": "18ea05da113ee3d40f92b60e2d905fdae8e102a8f9f1dc464b3dec464eabd3f9",
+    "scripts/madrid_interval_confirmation.py": "d1ca66f31aaf15f948e036c135b6270eee4f2a0e3373a2b9419ab4faa0c07ece",
+    "data/processed/madrid_big_counts.parquet": "e3621fed1974dfbc5f5b2deede5981708677492370e8b5fdcc8e9fd88642c4a2",
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "src/experiments/madrid_validation.py": "330b34bd9606fcfeabc076e64837cebdbdfa85981870dd2c27413ba55aeeb71b",
+    "scripts/madrid_online_intervals.py": "22fba404a8f82281b20ca4f4f65a1d111a23155905622268b5a54500147b1861"
+  },
+  "models": {
+    "reports/madrid_core/validation/models/real_count_15min.joblib": "663533f1a90d3a673209082c5cae8be148e8c0d1c5b4f668308a2f679d65d210",
+    "reports/madrid_core/validation/models/real_count_30min.joblib": "df05d2a4afaa792b0992c9b3e339983c08ab52dc22ad77b1cec5696ea0798ba9",
+    "reports/madrid_core/validation/models/real_ocupacion_15min.joblib": "60f413835c80ae3484774908283512355f383f55814274c8df94f53f0b096225",
+    "reports/madrid_core/validation/models/real_ocupacion_30min.joblib": "64467c55dbe719c93e5c56e967acbae73d7f294f3b25f3d4b4b9d986cdc4ae8a",
+    "reports/madrid_core/validation/models/real_vmed_15min.joblib": "75ad5a7911a0d04655ead345e773d17351f8734dd1a90bf669990def247b8c9d",
+    "reports/madrid_core/validation/models/real_vmed_30min.joblib": "6453eeb469dc977b720e67ec8ea7b9b812c65dc0bfb64d0baa06b01dae6aeb2d"
+  },
+  "cohort_raw_detectors": 331,
+  "excluded_core_detector_ids": 184,
+  "results": [
+    {
+      "coverage": 0.7980355289406236,
+      "mean_width": 32.52078772722165,
+      "days": 30,
+      "detectors": 321,
+      "n": 802557,
+      "daily_coverage_ci95": [
+        0.7902554502470662,
+        0.8074416069248233
+      ],
+      "daytime_coverage": 0.7225444760399723,
+      "night_coverage": 0.8861317968020131,
+      "point_forecast": {
+        "mae": 12.069022303957938,
+        "rmse": 23.838211956550047,
+        "r2": 0.9808765344331613,
+        "n": 802557
+      },
+      "target": "count",
+      "horizon_minutes": 15,
+      "quality": {
+        "raw_rows": 5519688,
+        "usable_values": 4807655,
+        "excluded_values": 712033,
+        "detectors": 331,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-09-30 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 1982,
+        "purged_boundary_rows": 633,
+        "scored_rows": 4803372
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.7999927602804018,
+      "mean_width": 34.94901599564912,
+      "days": 30,
+      "detectors": 321,
+      "n": 801136,
+      "daily_coverage_ci95": [
+        0.7920265367398198,
+        0.8095088878649136
+      ],
+      "daytime_coverage": 0.7274348204173615,
+      "night_coverage": 0.885564045995272,
+      "point_forecast": {
+        "mae": 13.131379613827619,
+        "rmse": 26.613488513698037,
+        "r2": 0.9761118802603321,
+        "n": 801136
+      },
+      "target": "count",
+      "horizon_minutes": 30,
+      "quality": {
+        "raw_rows": 5519688,
+        "usable_values": 4807655,
+        "excluded_values": 712033,
+        "detectors": 331,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-09-30 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 1982,
+        "purged_boundary_rows": 1263,
+        "scored_rows": 4797466
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.7916123091568574,
+      "mean_width": 3.523587238126635,
+      "days": 30,
+      "detectors": 321,
+      "n": 802557,
+      "daily_coverage_ci95": [
+        0.7756796104598652,
+        0.8127405486853923
+      ],
+      "daytime_coverage": 0.6923708754532056,
+      "night_coverage": 0.9074247079852467,
+      "point_forecast": {
+        "mae": 1.8476511659150987,
+        "rmse": 4.247641634781592,
+        "r2": 0.7754697303575145,
+        "n": 802557
+      },
+      "target": "ocupacion",
+      "horizon_minutes": 15,
+      "quality": {
+        "raw_rows": 5519688,
+        "usable_values": 4807655,
+        "excluded_values": 712033,
+        "detectors": 331,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-09-30 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 1982,
+        "purged_boundary_rows": 633,
+        "scored_rows": 4803372
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.7928716222963392,
+      "mean_width": 3.701058873972806,
+      "days": 30,
+      "detectors": 321,
+      "n": 801136,
+      "daily_coverage_ci95": [
+        0.7767634925311874,
+        0.8138707323703966
+      ],
+      "daytime_coverage": 0.6938064691730502,
+      "night_coverage": 0.9097042189535994,
+      "point_forecast": {
+        "mae": 1.9495764016154489,
+        "rmse": 4.526243144868107,
+        "r2": 0.7447550432095218,
+        "n": 801136
+      },
+      "target": "ocupacion",
+      "horizon_minutes": 30,
+      "quality": {
+        "raw_rows": 5519688,
+        "usable_values": 4807655,
+        "excluded_values": 712033,
+        "detectors": 331,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-09-30 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 1982,
+        "purged_boundary_rows": 1263,
+        "scored_rows": 4797466
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.7894227980276516,
+      "mean_width": 8.406829286081262,
+      "days": 30,
+      "detectors": 20,
+      "n": 51715,
+      "daily_coverage_ci95": [
+        0.7595161665342866,
+        0.8181133925602381
+      ],
+      "daytime_coverage": 0.8102720533465754,
+      "night_coverage": 0.7644332964883939,
+      "point_forecast": {
+        "mae": 3.3018963464694786,
+        "rmse": 5.995817277354194,
+        "r2": 0.8880736252251559,
+        "n": 51715
+      },
+      "target": "vmed",
+      "horizon_minutes": 15,
+      "quality": {
+        "raw_rows": 5519688,
+        "usable_values": 330124,
+        "excluded_values": 5189564,
+        "detectors": 331,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-09-30 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 5176447,
+        "purged_boundary_rows": 633,
+        "scored_rows": 328586
+      },
+      "passed": true
+    },
+    {
+      "coverage": 0.7905826203364181,
+      "mean_width": 10.009578243994492,
+      "days": 30,
+      "detectors": 20,
+      "n": 51543,
+      "daily_coverage_ci95": [
+        0.7595697319880376,
+        0.8202842442133623
+      ],
+      "daytime_coverage": 0.7993948024207903,
+      "night_coverage": 0.7800281413891613,
+      "point_forecast": {
+        "mae": 3.851526937822995,
+        "rmse": 7.020441363140877,
+        "r2": 0.8457464750498619,
+        "n": 51543
+      },
+      "target": "vmed",
+      "horizon_minutes": 30,
+      "quality": {
+        "raw_rows": 5519688,
+        "usable_values": 330124,
+        "excluded_values": 5189564,
+        "detectors": 331,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-09-30 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 5176447,
+        "purged_boundary_rows": 1263,
+        "scored_rows": 327822
+      },
+      "passed": true
+    }
+  ],
+  "confirmation_passed": true,
+  "scope": "Preregistered spatial detector-cohort confirmation within Madrid; October temporal test remains separate",
+  "point_models_refitted": false,
+  "app_model_replaced": false
+}

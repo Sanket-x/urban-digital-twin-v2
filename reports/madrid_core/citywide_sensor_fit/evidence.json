@@ -1,0 +1,85 @@
+{
+  "protocol": {
+    "inputs": {
+      "scripts/madrid_citywide_sensor_fit.py": "af94fcc976af4faeea0ee1b0ebb9cbc11017bdbe64fb14cddea665e0a0aa755f",
+      "src/experiments/madrid_wide_context.py": "ff93dfb0495a5709204105b927e9b0183f866e66be01a7f9691892c316351dd1",
+      "experiments/madrid/edm/region_orig.net.xml": "09ec48e7e637aa8972565cab9655670ccaa32741e473ebb20b44ef07b4978cdc",
+      "experiments/madrid/milestones/m1_2026-11-03/network/network.net.xml": "f875d88215fc4e68517576f036b83ccaec21a0490959970168672c3b405b3178",
+      "experiments/madrid/milestones/m1_2026-11-03/network/detectors.csv": "cb4f7e6b6f95d278f56aac5d4f6c2698f3b5d2485eba81a91adc596c328e4c57",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+      "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+      "reports/madrid_core/citywide_prior/outside_references.csv": "a8a6323fed395cec2acb2126cc7c0001eb81ea884c7da70c26c3aca402dcfdf4",
+      "reports/madrid_core/citywide_inputs/detectors.csv": "e26481e3c806331413e9c9263f7c91c297ce39838915282aab96d72bd2f9ebbc",
+      "reports/madrid_core/citywide_prior/evidence.json": "1670d0625147caa5e36cd5c4f81a8dcefc602a81263598d18745e57ec6758de1"
+    },
+    "candidates": [
+      "corridor_per_lane",
+      "ridge_log_100",
+      "forest_log",
+      "extra_log",
+      "extra_raw",
+      "hist_poisson"
+    ],
+    "selection": "Original five calibration-road folds, GEH pass then MAE",
+    "references": "Citywide outside-core counters plus permitted original calibration roads",
+    "features": "Same wide_context feature rule; detailed core geometry and regional outside geometry",
+    "dates": "Original April-July weekday 08:00-09:00 targets",
+    "heldout_counts_fit_or_select": false,
+    "heldout_road_groups": 33,
+    "scope": "Development count estimator, not simulated traffic or a fresh spatial test",
+    "app_model_replaced": false
+  },
+  "cv": [
+    {
+      "model": "corridor_per_lane",
+      "geh_lt5_share": 0.3435114503816794,
+      "mae_vph": 296.68492297686043
+    },
+    {
+      "model": "ridge_log_100",
+      "geh_lt5_share": 0.31297709923664124,
+      "mae_vph": 300.5630305318594
+    },
+    {
+      "model": "forest_log",
+      "geh_lt5_share": 0.31297709923664124,
+      "mae_vph": 322.28032121131173
+    },
+    {
+      "model": "extra_log",
+      "geh_lt5_share": 0.29770992366412213,
+      "mae_vph": 315.4383704323152
+    },
+    {
+      "model": "extra_raw",
+      "geh_lt5_share": 0.33587786259541985,
+      "mae_vph": 266.78761489281874
+    },
+    {
+      "model": "hist_poisson",
+      "geh_lt5_share": 0.31297709923664124,
+      "mae_vph": 258.6834028717199
+    }
+  ],
+  "selected": {
+    "model": "corridor_per_lane",
+    "geh_lt5_share": 0.3435114503816794,
+    "mae_vph": 296.68492297686043
+  },
+  "outside_reference_roads": 1833,
+  "selection_sha256": "ce2a0018b39ac229b8299c26c1e19c335e7ff108f38ab9d994114b022615761b",
+  "scores": {
+    "calibration": {
+      "roads": 131,
+      "geh_lt5_share": 0.3435114503816794,
+      "mae_vph": 297.26741911402695
+    },
+    "validation": {
+      "roads": 33,
+      "geh_lt5_share": 0.48484848484848486,
+      "mae_vph": 261.6550139103774
+    }
+  },
+  "simulated": false,
+  "app_model_replaced": false
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "KL_weight": 0.03,
+    "geh_lt5_share": 0.2700490998363339,
+    "mae_vph": 399.67886466232216,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 73056.62558844422,
+        "dual_objective": 73056.6255884442,
+        "relative_duality_gap": 1.991867966958032e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 26,
+        "gradient_max": 5.826593429958393e-08,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 74050.45071854781,
+        "dual_objective": 74050.45071854783,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "A bad approximation caused failure to predict improvement.",
+        "iterations": 33,
+        "gradient_max": 2.2028976154331303e-07,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 73013.40475683587,
+        "dual_objective": 73013.40475683585,
+        "relative_duality_gap": 1.9930470681144934e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 30,
+        "gradient_max": 1.0917643677998967e-08,
+        "solver": "matrix-free trust-krylov dual"
+      }
+    ]
+  },
+  {
+    "KL_weight": 0.3,
+    "geh_lt5_share": 0.2591380250954719,
+    "mae_vph": 376.6918537197021,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 169324.41444580088,
+        "dual_objective": 169324.41444580076,
+        "relative_duality_gap": 6.875282705566257e-16,
+        "optimizer_message": "A bad approximation caused failure to predict improvement.",
+        "iterations": 20,
+        "gradient_max": 1.4714688270078824e-06,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 182531.13579089683,
+        "dual_objective": 182531.13579089683,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 21,
+        "gradient_max": 1.4567191897185694e-09,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 174919.90060976383,
+        "dual_objective": 174919.90060976383,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "A bad approximation caused failure to predict improvement.",
+        "iterations": 37,
+        "gradient_max": 1.5432829414407934e-06,
+        "solver": "matrix-free trust-krylov dual"
+      }
+    ]
+  },
+  {
+    "KL_weight": 0.003,
+    "geh_lt5_share": 0.2624113475177305,
+    "mae_vph": 423.2692064771073,
+    "all_folds_converged": true,
+    "fold_diagnostics": [
+      {
+        "success": true,
+        "primal_objective": 56163.194683181995,
+        "dual_objective": 56163.19468318196,
+        "relative_duality_gap": 6.477514015386132e-16,
+        "optimizer_message": "A bad approximation caused failure to predict improvement.",
+        "iterations": 84,
+        "gradient_max": 7.773356975881995e-07,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 54744.25092749185,
+        "dual_objective": 54744.25092749185,
+        "relative_duality_gap": 0.0,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 76,
+        "gradient_max": 1.0705259345655804e-08,
+        "solver": "matrix-free trust-krylov dual"
+      },
+      {
+        "success": true,
+        "primal_objective": 55142.06555251038,
+        "dual_objective": 55142.065552510365,
+        "relative_duality_gap": 2.638986240823611e-16,
+        "optimizer_message": "Optimization terminated successfully.",
+        "iterations": 77,
+        "gradient_max": 4.623237193079888e-08,
+        "solver": "matrix-free trust-krylov dual"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "constraints": "Only original instrumented roads supply history and live inputs; different OSM ways, similar heading/road class, at least two nearby donor OSM ways",
+  "model": "Inverse-distance weighted donor forecasts; fixed 0.65 damping of donor's current deviation from its historical profile",
+  "limit_metres": 1000,
+  "minimum_donors": 2,
+  "targets_used_only_as_labels": true,
+  "test": "October 2026 at withheld wide-network detector sites",
+  "inputs": {
+    "data/processed/madrid_core_counts.parquet": "f51d972f53d53630d107a06f2c5f50a05f709077697282560eba2de1eb1f56bb",
+    "data/processed/madrid_core_counts_october.parquet": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+    "data/raw/madrid/traffic/10-2026.zip": "62ad3308180ff5495ca3978fd5c18e0cec5c9cc20a493740f4a025b96c16f6ed",
+    "experiments/madrid/big6/networks/madrid_big/detectors.csv": "5553ef8f6aa76cf7408b660f19b1c9a7d843aeee8a4fd8bd8644cb6408be44a1",
+    "experiments/madrid/big6/networks/madrid_big/network.net.xml": "66a30f0050f98d360282b0c32dc4b3b8d54db50cc72c2011c4043717409d47be",
+    "scripts/madrid_virtual_unsensed.py": "0eba11374d470a0c9dd32387b93488caa0cf53df2b6b8195d646b567a4d80f55"
+  }
+}

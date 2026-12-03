@@ -1,0 +1,21 @@
+{
+  "name": "Showcase 24-hour weekday (mixed traffic)",
+  "network_id": "greater_noida",
+  "vehicles_per_hour": 3600,
+  "seed": 1,
+  "demand_profile": "diurnal",
+  "demand_level": null,
+  "demand_duration": 86400,
+  "max_duration": 88200,
+  "incident": null,
+  "response": {"name": "none", "compliance": 1.0, "period": 120, "min_gain": 0.1, "split": []},
+  "signal_plan": "default",
+  "clock_start": 0.0,
+  "day_type": "weekday",
+  "vehicle_mix": "india_mixed",
+  "weather": "clear",
+  "extra_incidents": [],
+  "events": [],
+  "policy": null,
+  "emergency": null
+}

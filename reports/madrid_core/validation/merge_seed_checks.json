@@ -1,0 +1,141 @@
+{
+  "selection": "Geometry-only candidate fixed before seed 2/3; no test-seed retuning",
+  "app_model_replaced": false,
+  "results": [
+    {
+      "case": {
+        "name": "merge_tau10",
+        "step_length": 0.5,
+        "tau": 1.0,
+        "lcAssertive": 1.0,
+        "impatience": 0,
+        "jmTimegapMinor": 1.0
+      },
+      "seed": 1,
+      "inputs": {
+        "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+        "experiments/madrid/milestones/m1_2026-11-03/demand/vehicles_fit2p_seed1.rou.xml": "5f0afc7cafa8a21f87f338555f982da195681b5adf2b51ccbc89527c9aad22b9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "experiments/madrid/micro/search2/s1_07/vtype.add.xml": "de04d1cbe400b1e6c323a90582dc75d6bdb334530782be17bdb29afb157619cd",
+        "scripts/madrid_merge_trial.py": "7253c4db0904415a4109be4f5309d7aa1e13085cfa826df37a5df1127abb7fa4"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 255.42200000000003,
+      "teleports": 348,
+      "collision_events": 0,
+      "emergency_braking": 70,
+      "not_inserted": 2263,
+      "loaded": 51972,
+      "calibration": {
+        "roads": 131,
+        "geh_lt5_share": 0.648854961832061,
+        "median_geh": 2.4210819077936296,
+        "mae_vph": 150.65314885496184,
+        "sim_over_observed": 0.8173480301158549
+      },
+      "validation": {
+        "roads": 33,
+        "geh_lt5_share": 0.45454545454545453,
+        "median_geh": 6.388453594698762,
+        "mae_vph": 292.8125,
+        "sim_over_observed": 0.7385106568724044
+      },
+      "physical_quality_passed": true,
+      "spatial_gate_passed": false
+    },
+    {
+      "case": {
+        "name": "merge_tau10",
+        "step_length": 0.5,
+        "tau": 1.0,
+        "lcAssertive": 1.0,
+        "impatience": 0,
+        "jmTimegapMinor": 1.0
+      },
+      "seed": 2,
+      "inputs": {
+        "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+        "experiments/madrid/milestones/m1_2026-11-03/demand/vehicles_fit2p_seed1.rou.xml": "5f0afc7cafa8a21f87f338555f982da195681b5adf2b51ccbc89527c9aad22b9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "experiments/madrid/micro/search2/s1_07/vtype.add.xml": "de04d1cbe400b1e6c323a90582dc75d6bdb334530782be17bdb29afb157619cd",
+        "scripts/madrid_merge_trial.py": "7253c4db0904415a4109be4f5309d7aa1e13085cfa826df37a5df1127abb7fa4"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 580.6089999999999,
+      "teleports": 379,
+      "collision_events": 0,
+      "emergency_braking": 58,
+      "not_inserted": 1309,
+      "loaded": 51972,
+      "calibration": {
+        "roads": 131,
+        "geh_lt5_share": 0.5419847328244275,
+        "median_geh": 4.087224978164282,
+        "mae_vph": 151.83635496183206,
+        "sim_over_observed": 0.8166410737988552
+      },
+      "validation": {
+        "roads": 33,
+        "geh_lt5_share": 0.3939393939393939,
+        "median_geh": 7.163023141353112,
+        "mae_vph": 286.9412878787879,
+        "sim_over_observed": 0.7447763241584875
+      },
+      "physical_quality_passed": true,
+      "spatial_gate_passed": false
+    },
+    {
+      "case": {
+        "name": "merge_tau10",
+        "step_length": 0.5,
+        "tau": 1.0,
+        "lcAssertive": 1.0,
+        "impatience": 0,
+        "jmTimegapMinor": 1.0
+      },
+      "seed": 3,
+      "inputs": {
+        "experiments/madrid/merge_2026-11-16/candidate.net.xml": "0b9e5ab028f0e00338d05045a6ea15693c3f8cea46d29f4fd8d9dfa6ef28f445",
+        "experiments/madrid/milestones/m1_2026-11-03/demand/vehicles_fit2p_seed1.rou.xml": "5f0afc7cafa8a21f87f338555f982da195681b5adf2b51ccbc89527c9aad22b9",
+        "experiments/madrid/micro/search2/s1_07/plan.add.xml": "9cabbc135dbd91340cd38907f7d6908067e23c7a050cf50c49503d9f89d25235",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/targets.csv": "2271e19df94e81aa10ab68a958b362e24a1ba6c425e27bb0643a0fb782b9828f",
+        "experiments/madrid/milestones/m1_2026-11-03/targets/sets.json": "6d0713e7ebb40fb83ba7c3321a544859b053c8a2b5bf7ee64e84be218f7bc0c5",
+        "experiments/madrid/micro/search2/s1_07/vtype.add.xml": "de04d1cbe400b1e6c323a90582dc75d6bdb334530782be17bdb29afb157619cd",
+        "scripts/madrid_merge_trial.py": "7253c4db0904415a4109be4f5309d7aa1e13085cfa826df37a5df1127abb7fa4"
+      },
+      "sumo_version": "Eclipse SUMO sumo 1.27.1",
+      "seconds": 552.5310000000004,
+      "teleports": 379,
+      "collision_events": 0,
+      "emergency_braking": 80,
+      "not_inserted": 2446,
+      "loaded": 51972,
+      "calibration": {
+        "roads": 131,
+        "geh_lt5_share": 0.5877862595419847,
+        "median_geh": 2.868633986342446,
+        "mae_vph": 169.42414122137404,
+        "sim_over_observed": 0.7941153149859608
+      },
+      "validation": {
+        "roads": 33,
+        "geh_lt5_share": 0.42424242424242425,
+        "median_geh": 6.556824452633673,
+        "mae_vph": 305.7443181818182,
+        "sim_over_observed": 0.7207911901525261
+      },
+      "physical_quality_passed": true,
+      "spatial_gate_passed": false
+    }
+  ],
+  "all_seeds_zero_collisions": true,
+  "release_gate_passed": false,
+  "inputs": {
+    "scripts/madrid_merge_check.py": "55475a34c495e5f2b66d05895249f0203a45fdb51c920d9fcecb1a03229131bb"
+  },
+  "limitation": "Zipper priorities are a geometry sensitivity hypothesis; real junction rules remain unverified"
+}

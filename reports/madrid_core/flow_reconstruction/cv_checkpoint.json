@@ -1,0 +1,215 @@
+[
+  {
+    "prior_weight": 0.01,
+    "balance_weight": 0.1,
+    "cv_geh_lt5_share": 0.16030534351145037,
+    "cv_mae_vph": 416.8827289137031,
+    "optimizer_failures": [],
+    "seconds": 8.657000000000153
+  },
+  {
+    "prior_weight": 0.1,
+    "balance_weight": 0.1,
+    "cv_geh_lt5_share": 0.16030534351145037,
+    "cv_mae_vph": 444.844600955974,
+    "optimizer_failures": [],
+    "seconds": 1.5619999999998981
+  },
+  {
+    "prior_weight": 0.1,
+    "balance_weight": 10.0,
+    "cv_geh_lt5_share": 0.1297709923664122,
+    "cv_mae_vph": 424.9623943055262,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 9561.7345903132,
+        "prior_scale": 0.5203706749507427,
+        "node_imbalance_l1": 5185.187792842349
+      }
+    ],
+    "seconds": 119.67199999999957
+  },
+  {
+    "prior_weight": 0.01,
+    "balance_weight": 10.0,
+    "cv_geh_lt5_share": 0.17557251908396945,
+    "cv_mae_vph": 386.6302369060653,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 2084.1792044345098,
+        "prior_scale": 0.47819857308558034,
+        "node_imbalance_l1": 2506.8723798885458
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 2541.0890184473205,
+        "prior_scale": 0.5132415770123713,
+        "node_imbalance_l1": 1623.6832432047615
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 2516.8305377702404,
+        "prior_scale": 0.5203706749507427,
+        "node_imbalance_l1": 2028.3131435925243
+      }
+    ],
+    "seconds": 243.59400000000005
+  },
+  {
+    "prior_weight": 1.0,
+    "balance_weight": 0.1,
+    "cv_geh_lt5_share": 0.1984732824427481,
+    "cv_mae_vph": 458.079179275882,
+    "optimizer_failures": [],
+    "seconds": 0.7349999999996726
+  },
+  {
+    "prior_weight": 1.0,
+    "balance_weight": 10.0,
+    "cv_geh_lt5_share": 0.16793893129770993,
+    "cv_mae_vph": 446.4154018953148,
+    "optimizer_failures": [],
+    "seconds": 3.1710000000002765
+  },
+  {
+    "prior_weight": 0.01,
+    "balance_weight": 1000.0,
+    "cv_geh_lt5_share": 0.06870229007633588,
+    "cv_mae_vph": 644.1177356497186,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 11924.835681129382,
+        "prior_scale": 0.47819857308558034,
+        "node_imbalance_l1": 137.7269732283992
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 15922.60485208271,
+        "prior_scale": 0.5132415770123713,
+        "node_imbalance_l1": 182.797552261821
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 15215.201044474812,
+        "prior_scale": 0.5170675300377466,
+        "node_imbalance_l1": 122.61654225386891
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 15093.713277772278,
+        "prior_scale": 0.5284162168885874,
+        "node_imbalance_l1": 151.37308921038576
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 19925.7212934531,
+        "prior_scale": 0.5203706749507427,
+        "node_imbalance_l1": 257.5582008648973
+      }
+    ],
+    "seconds": 266.5789999999997
+  },
+  {
+    "prior_weight": 0.1,
+    "balance_weight": 1000.0,
+    "cv_geh_lt5_share": 0.11450381679389313,
+    "cv_mae_vph": 567.9932080819565,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 18012.076955627617,
+        "prior_scale": 0.47819857308558034,
+        "node_imbalance_l1": 175.93808819166566
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 23677.438118827387,
+        "prior_scale": 0.5132415770123713,
+        "node_imbalance_l1": 182.27093079120112
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 29111.582442965326,
+        "prior_scale": 0.5170675300377466,
+        "node_imbalance_l1": 255.36991686508384
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 17811.434155903622,
+        "prior_scale": 0.5284162168885874,
+        "node_imbalance_l1": 158.88494080384172
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 29039.022505116183,
+        "prior_scale": 0.5203706749507427,
+        "node_imbalance_l1": 258.78664907519
+      }
+    ],
+    "seconds": 177.85900000000038
+  },
+  {
+    "prior_weight": 1.0,
+    "balance_weight": 1000.0,
+    "cv_geh_lt5_share": 0.183206106870229,
+    "cv_mae_vph": 452.6451465603637,
+    "optimizer_failures": [
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 24900.645217699166,
+        "prior_scale": 0.47819857308558034,
+        "node_imbalance_l1": 739.643373952561
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 29550.727828731255,
+        "prior_scale": 0.5132415770123713,
+        "node_imbalance_l1": 693.5618677101368
+      },
+      {
+        "success": false,
+        "status": 0,
+        "iterations": 150,
+        "cost": 29336.923713209148,
+        "prior_scale": 0.5284162168885874,
+        "node_imbalance_l1": 761.004182244433
+      }
+    ],
+    "seconds": 67.53200000000015
+  }
+]

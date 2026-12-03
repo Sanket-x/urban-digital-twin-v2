@@ -1,0 +1,192 @@
+{
+  "status": "completed",
+  "protocol": {
+    "protocol_version": 1,
+    "created_before_october_download": true,
+    "registration_date": "2026-11-16",
+    "purpose": "Independent temporal confirmation of the frozen past-only interval method",
+    "train_end_exclusive": "2026-08-01",
+    "selection_month": "2026-08",
+    "development_month": "2026-09",
+    "confirmation_start": "2026-10-01",
+    "confirmation_end_exclusive": "2026-11-01",
+    "point_models": "Frozen reports/madrid_core/validation/models; do not retrain or select against October",
+    "targets": [
+      "count",
+      "ocupacion",
+      "vmed"
+    ],
+    "horizons_minutes": [
+      15,
+      30
+    ],
+    "nominal_coverage": 0.8,
+    "residual_window_days": 7,
+    "minimum_past_residuals": 100,
+    "quantile_method": "higher",
+    "update_frequency": "daily before the first issuance of the day",
+    "availability_rule": "Use only residuals with target_time strictly before issuance-day midnight",
+    "primary_coverage_acceptance_each_task": [
+      0.78,
+      0.82
+    ],
+    "required_confirmation_days": 31,
+    "secondary_checks": [
+      "interval width",
+      "daily coverage bootstrap",
+      "day/night breakdown",
+      "point MAE versus frozen persistence"
+    ],
+    "speed_scope": "Positive reported M-30 speeds, same as the original benchmark; zeros excluded explicitly",
+    "download_url": "https://datos.madrid.es/dataset/208627-0-transporte-ptomedida-historico/resource/208627-162-transporte-ptomedida-historico/download/208627-162-transporte-ptomedida-historico.zip",
+    "source_page": "https://datos.madrid.es/dataset/208627-0-transporte-ptomedida-historico/resource/208627-162-transporte-ptomedida-historico",
+    "source_licence": "CC BY 4.0, Ayuntamiento de Madrid",
+    "application_updates": "deferred"
+  },
+  "results": [
+    {
+      "target": "count",
+      "horizon_minutes": 15,
+      "coverage": 0.800168856864805,
+      "mean_width": 34.0233958992323,
+      "days": 31,
+      "n": 465483,
+      "detectors": 178,
+      "quality": {
+        "raw_rows": 3708249,
+        "usable_values": 3236008,
+        "excluded_values": 472241,
+        "detectors": 184,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-10-31 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 122622,
+        "purged_boundary_rows": 365,
+        "scored_rows": 3232478
+      },
+      "passed": true
+    },
+    {
+      "target": "count",
+      "horizon_minutes": 30,
+      "coverage": 0.8004333769151404,
+      "mean_width": 36.950595737845134,
+      "days": 31,
+      "n": 464261,
+      "detectors": 178,
+      "quality": {
+        "raw_rows": 3708249,
+        "usable_values": 3236008,
+        "excluded_values": 472241,
+        "detectors": 184,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-10-31 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 122622,
+        "purged_boundary_rows": 728,
+        "scored_rows": 3226314
+      },
+      "passed": true
+    },
+    {
+      "target": "ocupacion",
+      "horizon_minutes": 15,
+      "coverage": 0.8005856282613973,
+      "mean_width": 4.076834383735274,
+      "days": 31,
+      "n": 465483,
+      "detectors": 178,
+      "quality": {
+        "raw_rows": 3708249,
+        "usable_values": 3236008,
+        "excluded_values": 472241,
+        "detectors": 184,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-10-31 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 122622,
+        "purged_boundary_rows": 365,
+        "scored_rows": 3232478
+      },
+      "passed": true
+    },
+    {
+      "target": "ocupacion",
+      "horizon_minutes": 30,
+      "coverage": 0.8006875442908191,
+      "mean_width": 4.2920999984455195,
+      "days": 31,
+      "n": 464261,
+      "detectors": 178,
+      "quality": {
+        "raw_rows": 3708249,
+        "usable_values": 3236008,
+        "excluded_values": 472241,
+        "detectors": 184,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-10-31 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 122622,
+        "purged_boundary_rows": 728,
+        "scored_rows": 3226314
+      },
+      "passed": true
+    },
+    {
+      "target": "vmed",
+      "horizon_minutes": 15,
+      "coverage": 0.7992444580808469,
+      "mean_width": 8.703983619193588,
+      "days": 31,
+      "n": 52148,
+      "detectors": 20,
+      "quality": {
+        "raw_rows": 3708249,
+        "usable_values": 375536,
+        "excluded_values": 3332713,
+        "detectors": 184,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-10-31 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 3310045,
+        "purged_boundary_rows": 365,
+        "scored_rows": 373428
+      },
+      "passed": true
+    },
+    {
+      "target": "vmed",
+      "horizon_minutes": 30,
+      "coverage": 0.7986980470706059,
+      "mean_width": 9.751296822176368,
+      "days": 31,
+      "n": 51922,
+      "detectors": 20,
+      "quality": {
+        "raw_rows": 3708249,
+        "usable_values": 375536,
+        "excluded_values": 3332713,
+        "detectors": 184,
+        "first": "2026-04-01 00:00:00",
+        "last": "2026-10-31 23:45:00",
+        "full_integration_required": true,
+        "unsupported_detector_rows": 3310045,
+        "purged_boundary_rows": 728,
+        "scored_rows": 372353
+      },
+      "passed": true
+    }
+  ],
+  "confirmation_passed": true,
+  "ambiguous_clock_rows_excluded": 728,
+  "point_models_refitted": false,
+  "app_model_replaced": false,
+  "inputs": {
+    "config/madrid_october_confirmation.json": "6d6a6791d83bc21bb21e9a4d4c78f9c33c26980df6ab5f00f13cf0b21126fbef",
+    "data/processed/madrid_core_counts_october.parquet": "2c10fa320f12ff15e0eedfc641c7afdd3bc9b721191f7ceb80abf2071e33bac2",
+    "scripts/madrid_october_confirm.py": "3c8d9f6c5696301e7f4a7584f7787ce87e7d7291803406e8ff8abd17e466a17f",
+    "reports/madrid_core/confirmation_october/clock_quality_registration.json": "576c4b52bb3351cb42690c98d92093bb85c78c668d4ab03d719f09d4006d4387",
+    "scripts/madrid_online_intervals.py": "22fba404a8f82281b20ca4f4f65a1d111a23155905622268b5a54500147b1861",
+    "src/experiments/madrid_validation.py": "330b34bd9606fcfeabc076e64837cebdbdfa85981870dd2c27413ba55aeeb71b"
+  }
+}

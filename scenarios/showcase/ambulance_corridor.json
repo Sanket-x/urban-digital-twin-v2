@@ -1,0 +1,32 @@
+{
+  "network_id": "greater_noida",
+  "seed": 1,
+  "demand_level": null,
+  "signal_plan": "default",
+  "response": {
+    "name": "none",
+    "compliance": 1.0,
+    "period": 120,
+    "min_gain": 0.1,
+    "split": []
+  },
+  "extra_incidents": [],
+  "events": [],
+  "policy": null,
+  "emergency": {
+    "origin": "1224011864",
+    "destination": "-87159138#3",
+    "depart": 1500,
+    "preemption": true
+  },
+  "day_type": "weekday",
+  "incident": null,
+  "name": "Showcase ambulance green corridor",
+  "vehicles_per_hour": 2750,
+  "demand_profile": "peaked",
+  "demand_duration": 3600,
+  "max_duration": 5400,
+  "clock_start": null,
+  "vehicle_mix": "car_only",
+  "weather": "clear"
+}

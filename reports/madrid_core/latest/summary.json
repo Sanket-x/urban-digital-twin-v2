@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "reports/madrid_core/stratified_intervals/september_evidence.json": "f4ea95cebc9771c9fae135411a19c6774fee2bb97ca07fb6b26066b8ea65606b",
+    "reports/madrid_core/wide_sensor_fit/evidence.json": "3ff77abfb1c2c256e2f949ab0f34f880d863b6c1fec96ce46f22d819c69ee1b8",
+    "reports/madrid_core/wide_route_fit/evidence.json": "d1b453ac14a2d33315e323281eeb695ffa91943d1612f1fe5032c27e4aec347a",
+    "reports/madrid_core/wide_route_validation/evidence.json": "29cc2d0dbe0af1aed4b118ba05749f7cce7ee538d31845ccc24bec86f36601ca",
+    "reports/madrid_core/capacity_fit/evidence.json": "42da34b8f479e027b58c4408c449e6613222837d076ce86fccab7ddb661990bb",
+    "reports/madrid_core/wide_safety_check/evidence.json": "3a5b780456113cb4ab3898f4fef2f0941f19c3f7aeb5adf0ea2ceaf17eeb2595",
+    "reports/madrid_core/route_validation/evidence.json": "c4d1a9d9156410c7be6699b9c1d6e9bb2e45b49def39cf8bed607c0703c4ff7f",
+    "scripts/madrid_latest_report.py": "88143288be0329f41a54caa14cd1dc40cac7941c4731b47c001b859336d99d7f",
+    "scripts/madrid_followup_report.py": "cb8dcf811170e31e3bfdd7745c6bbbeae74f58bb48066e454f6af29003e446dd",
+    "reports/madrid_core/validation/core_tests.xml": "4f94350c1a4c78510e8019a67bea9e22d324180db38619e6cb8986c7d08b7d99",
+    "reports/madrid_core/EXTERNAL_DATA_REVIEW.md": "2ce15fb3dc15e577bdbf99bfe49c6984001a7e730b898877a5f415c55096782e",
+    "reports/madrid_core/merge_verification_sites.json": "9e15e5a7ba082ab90fea7db85fac47f706ee0d8534389402b6eccf30ee5b5e86",
+    "reports/madrid_core/continuation/summary.json": "f681e787aaaea7bc6688a66cf4d9b93617e1f2abdd6f23ed96e94eb3d7a2c461"
+  },
+  "uncertainty_development_all_checks_passed": true,
+  "uncertainty_coverage_range": [
+    0.7850293930727678,
+    0.800891586325429
+  ],
+  "october_confirmed": false,
+  "wide_route_heldout_seed_shares": [
+    0.48484848484848486,
+    0.48484848484848486,
+    0.48484848484848486
+  ],
+  "conservative_heldout_seed_shares": [
+    0.45454545454545453,
+    0.5151515151515151,
+    0.42424242424242425
+  ],
+  "conservative_all_seeds_collision_free": true,
+  "spatial_target_passed": false,
+  "checks": {
+    "passed": 163,
+    "skipped": 5,
+    "failed": 0
+  },
+  "app_model_replaced": false
+}

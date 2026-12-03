@@ -1,0 +1,252 @@
+{
+ "pois": [
+  {
+   "id": "college_innovative_group_of_colleges",
+   "name": "Innovative Group of Colleges",
+   "kind": "college",
+   "lon": 77.497568,
+   "lat": 28.460003,
+   "edges": [
+    "87159084#0",
+    "-87159084#0",
+    "63575361#1",
+    "63575361#2"
+   ]
+  },
+  {
+   "id": "college_janhit_institute_of_education_and_information",
+   "name": "Janhit Institute of education and information",
+   "kind": "college",
+   "lon": 77.506393,
+   "lat": 28.467726,
+   "edges": [
+    "-87176949",
+    "-87176893",
+    "-87159138#5",
+    "87159138#5"
+   ]
+  },
+  {
+   "id": "college_ram_eesh_institute_of_vocational_and_technical_e",
+   "name": "Ram-Eesh Institute of Vocational and Technical Education",
+   "kind": "college",
+   "lon": 77.499616,
+   "lat": 28.476503,
+   "edges": [
+    "-87159138#1",
+    "87159138#1",
+    "-87159138#2",
+    "661337729"
+   ]
+  },
+  {
+   "id": "expo_india_expo_mart",
+   "name": "India Expo Mart",
+   "kind": "expo",
+   "lon": 77.500029,
+   "lat": 28.461252,
+   "edges": [
+    "1238529391",
+    "-1238529391",
+    "63575266#1",
+    "63575266#2"
+   ]
+  },
+  {
+   "id": "hospital_astha_hospital",
+   "name": "Astha Hospital",
+   "kind": "hospital",
+   "lon": 77.519714,
+   "lat": 28.478844,
+   "edges": [
+    "63608403#1",
+    "661360232",
+    "63608416",
+    "1066360982"
+   ]
+  },
+  {
+   "id": "hospital_bakson_hospital",
+   "name": "Bakson Hospital",
+   "kind": "hospital",
+   "lon": 77.501962,
+   "lat": 28.467575,
+   "edges": [
+    "-87176893",
+    "-87176949",
+    "87159139",
+    "-1238530285"
+   ]
+  },
+  {
+   "id": "hospital_green_city_hospital",
+   "name": "Green City Hospital",
+   "kind": "hospital",
+   "lon": 77.526978,
+   "lat": 28.483704,
+   "edges": [
+    "86602399#0",
+    "1083714420",
+    "86602399#1",
+    "86601783#1"
+   ]
+  },
+  {
+   "id": "hospital_kailash_hospital_greater_noida",
+   "name": "Kailash Hospital Greater Noida",
+   "kind": "hospital",
+   "lon": 77.50535,
+   "lat": 28.470777,
+   "edges": [
+    "-87159138#3",
+    "87159138#3",
+    "63217143#1",
+    "-87159138#4"
+   ]
+  },
+  {
+   "id": "hospital_kailash_institute_of_naturopathy_ayurveda_and_yo",
+   "name": "Kailash Institute Of Naturopathy Ayurveda And Yoga",
+   "kind": "hospital",
+   "lon": 77.50514,
+   "lat": 28.470364,
+   "edges": [
+    "-87159138#3",
+    "-87176893",
+    "87159138#3",
+    "-87176949"
+   ]
+  },
+  {
+   "id": "hospital_navin_hospital_noida",
+   "name": "Navin Hospital, Noida",
+   "kind": "hospital",
+   "lon": 77.518637,
+   "lat": 28.477538,
+   "edges": [
+    "652138106",
+    "-652138106",
+    "63608432#1",
+    "63608399#2"
+   ]
+  },
+  {
+   "id": "hospital_nimt_hospital",
+   "name": "Nimt Hospital",
+   "kind": "hospital",
+   "lon": 77.508376,
+   "lat": 28.467246,
+   "edges": [
+    "-87159138#5",
+    "87159138#5",
+    "-87159138#6",
+    "87159138#6"
+   ]
+  },
+  {
+   "id": "mall_ansal_plaza",
+   "name": "Ansal Plaza",
+   "kind": "mall",
+   "lon": 77.507889,
+   "lat": 28.464474,
+   "edges": [
+    "415522928#1",
+    "-415522928#1",
+    "1224011864",
+    "-87176893"
+   ]
+  },
+  {
+   "id": "mall_harsha_mall",
+   "name": "Harsha Mall",
+   "kind": "mall",
+   "lon": 77.512945,
+   "lat": 28.472118,
+   "edges": [
+    "652138105",
+    "63223318#1",
+    "63223299#1",
+    "652138108"
+   ]
+  },
+  {
+   "id": "mall_msx_mall",
+   "name": "MSX Mall",
+   "kind": "mall",
+   "lon": 77.527929,
+   "lat": 28.457944,
+   "edges": [
+    "170654335#0",
+    "170654333#1",
+    "170642047#2",
+    "-170642047#2"
+   ]
+  },
+  {
+   "id": "metro_alpha_1",
+   "name": "Alpha 1",
+   "kind": "metro",
+   "lon": 77.512737,
+   "lat": 28.471034,
+   "edges": [
+    "652138105",
+    "63223318#1",
+    "63223299#1",
+    "652138108"
+   ]
+  },
+  {
+   "id": "metro_delta_1",
+   "name": "Delta 1",
+   "kind": "metro",
+   "lon": 77.525731,
+   "lat": 28.478477,
+   "edges": [
+    "63608424#0",
+    "86631226#2",
+    "1075741837",
+    "86631226#1"
+   ]
+  },
+  {
+   "id": "metro_knowledge_park_ii",
+   "name": "Knowledge Park II",
+   "kind": "metro",
+   "lon": 77.500318,
+   "lat": 28.457058,
+   "edges": [
+    "570885464",
+    "63595421#1",
+    "63575343",
+    "63575381"
+   ]
+  },
+  {
+   "id": "metro_pari_chowk",
+   "name": "Pari Chowk",
+   "kind": "metro",
+   "lon": 77.50822,
+   "lat": 28.463235,
+   "edges": [
+    "1224011864",
+    "-1224011864",
+    "63575334#1",
+    "-415522928#1"
+   ]
+  },
+  {
+   "id": "school_father_agnel_school",
+   "name": "Father Agnel School",
+   "kind": "school",
+   "lon": 77.512542,
+   "lat": 28.48065,
+   "edges": [
+    "-1381877130",
+    "1381877130",
+    "63217086#0",
+    "63217086#1"
+   ]
+  }
+ ],
+ "source": "OpenStreetMap (ODbL 1.0)"
+}
