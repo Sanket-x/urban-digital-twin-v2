@@ -47,10 +47,18 @@ class SumoInstallation:
 
     @property
     def version(self) -> str:
-        out = subprocess.run([str(self.binary("sumo")), "--version"], capture_output=True,
-                             text=True, timeout=30, check=False)
-        first = (out.stdout or "").splitlines()
-        return first[0].strip() if first else "unknown"
+        return self.get_version()
+
+    def get_version(self, timeout: float = 30) -> str:
+        return _read_version(self.binary("sumo"), timeout)
+
+
+@functools.lru_cache(maxsize=4)
+def _read_version(binary: Path, timeout: float) -> str:
+    out = subprocess.run([str(binary), "--version"], capture_output=True,
+                         text=True, timeout=timeout, check=False)
+    first = (out.stdout or "").splitlines()
+    return first[0].strip() if first else "unknown"
 
 
 def _candidate_homes() -> list[Path]:

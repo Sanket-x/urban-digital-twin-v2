@@ -3,6 +3,8 @@
 Read-only against the committed study network and the local run registry; no
 simulation is started (job creation is only tested for input validation).
 """
+import subprocess
+
 import numpy as np
 import pandas as pd
 import pytest
@@ -31,6 +33,19 @@ def test_status_and_config(client):
     assert [lv["id"] for lv in c["levels"]] == ["low", "medium", "peak"]
     assert {r["id"] for r in c["responses"]} == {"none", "broadcast", "dynamic", "predictive"}
     assert len(c["sites"]) == 3
+
+
+def test_status_recovers_from_sumo_version_timeout(client, monkeypatch):
+    from src.simulation import sumo_env
+
+    class SlowSumo:
+        def get_version(self, timeout):
+            raise subprocess.TimeoutExpired("sumo --version", timeout)
+
+    monkeypatch.setattr(sumo_env, "find_sumo", SlowSumo)
+    response = client.get("/api/status")
+    assert response.status_code == 200
+    assert response.json()["sumo"] == {"ok": False, "version": "SUMO version check timed out"}
 
 
 def test_geometry_matches_network(client):

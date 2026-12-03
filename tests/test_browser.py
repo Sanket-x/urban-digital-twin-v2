@@ -85,6 +85,8 @@ def cities(base_url):
 def _open(browser, base_url, city_id, path, width=1280):
     """Open a page for a city; return (page, problems) where problems lists JS errors and failed requests."""
     ctx = browser.new_context(viewport={"width": width, "height": 800})
+    # The app's fallback fonts are enough for these tests and keep navigation independent of the CDN.
+    ctx.route("https://fonts.googleapis.com/**", lambda route: route.fulfill(content_type="text/css", body=""))
     ctx.add_init_script(f"localStorage.setItem('udt-city', '{city_id}')")
     page = ctx.new_page()
     problems: list[str] = []
@@ -94,7 +96,7 @@ def _open(browser, base_url, city_id, path, width=1280):
     page.on("requestfailed", lambda r: not any(h in r.url for h in EXTERNAL) and r.failure != "net::ERR_ABORTED"
             and problems.append(f"request failed: {r.url} {r.failure}"))
     page.on("response", lambda r: r.status >= 500 and problems.append(f"HTTP {r.status}: {r.url}"))
-    page.goto(base_url + path, wait_until="load")
+    page.goto(base_url + path, wait_until="domcontentloaded")
     page.wait_for_selector("main", timeout=15_000)
     page.wait_for_timeout(2500)          # lazy page chunks, data queries and the first map frames
     return page, problems
@@ -117,17 +119,20 @@ def test_every_page_of_every_city_opens(browser, base_url, cities):
 
 
 def test_map_draws_and_its_worker_loads(browser, base_url, cities):
-    city = next((c for c in cities if c.get("simulation_ready")), None)
-    if city is None:
-        pytest.skip("no simulation-ready city")
-    page, problems = _open(browser, base_url, city["id"], "/live")
-    page.wait_for_timeout(2000)
-    assert page.locator("canvas").count() >= 1
-    workers = page.evaluate("performance.getEntriesByType('resource').filter(r => r.name.includes('maplibre-gl-worker'))"
-                            ".map(r => r.responseStatus)")
-    assert workers and all(s == 200 for s in workers), workers
-    assert not problems, "\n".join(problems)
-    page.context.close()
+    assert cities, "no cities listed"
+    page, problems = _open(browser, base_url, cities[0]["id"], "/")
+    try:
+        page.locator(".maplibregl-canvas").wait_for()
+        worker = page.wait_for_function(
+            "() => performance.getEntriesByType('resource').find(r => r.name.includes('maplibre-gl-worker'))"
+            "?.name"
+        ).json_value()
+        response = page.request.get(worker)
+        assert response.ok
+        assert response.headers["content-type"].split(";")[0] == "text/javascript"
+        assert not problems, "\n".join(problems)
+    finally:
+        page.context.close()
 
 
 def test_report_page(browser, base_url, cities):
@@ -148,6 +153,31 @@ def test_unknown_stored_city_falls_back(browser, base_url, cities):
     assert page.evaluate("localStorage.getItem('udt-city')") == cities[0]["id"]
     assert not problems, "\n".join(problems)
     page.context.close()
+
+
+def test_start_here_opens_madrid_forecast_from_noida(browser, base_url, cities):
+    import httpx
+
+    madrid = next((c for c in cities if c["id"] == "madrid_core" and c.get("has_real_data")), None)
+    if madrid is None:
+        pytest.skip("Madrid observations are not installed")
+    days = httpx.get(f"{base_url}/api/networks/madrid_core/observed/days").json()
+    sample = days.get("forecast_replay")
+    if sample is None:
+        pytest.skip("Saved Madrid forecast is not installed")
+
+    page, problems = _open(browser, base_url, "greater_noida", "/start")
+    try:
+        page.get_by_role("link", name="Open forecast example").click()
+        pw.expect(page.get_by_label("Day", exact=True)).to_have_value(sample["day"], timeout=20_000)
+        pw.expect(page.get_by_label("Traffic detector")).to_have_value(str(sample["detector"]))
+        pw.expect(page.get_by_text(f"For {sample['day']} 08:45 Madrid time", exact=True)).to_be_visible()
+        page.get_by_role("button", name="+30 min", exact=True).click()
+        pw.expect(page.get_by_text(f"For {sample['day']} 09:00 Madrid time", exact=True)).to_be_visible()
+        assert page.evaluate("localStorage.getItem('udt-city')") == "madrid_core"
+        assert not problems, "\n".join(problems)
+    finally:
+        page.context.close()
 
 
 def test_narrow_screen_has_no_horizontal_scroll(browser, base_url, cities):

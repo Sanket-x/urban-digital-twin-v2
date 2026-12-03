@@ -14,6 +14,7 @@ import functools
 import json
 import logging
 import math
+import mimetypes
 import os
 import re
 import subprocess
@@ -172,9 +173,11 @@ def status() -> dict:
 
     try:
         sumo = find_sumo()
-        sumo_info = {"ok": True, "version": sumo.version}
+        sumo_info = {"ok": True, "version": sumo.get_version(timeout=5)}
     except SumoNotFoundError as exc:
         sumo_info = {"ok": False, "version": str(exc)}
+    except subprocess.TimeoutExpired:
+        sumo_info = {"ok": False, "version": "SUMO version check timed out"}
     runs = registry().runs()
     return _clean({
         "sumo": sumo_info, "backend": get_backend()[1],
@@ -854,6 +857,8 @@ app.include_router(realdata_router)
 
 # ------------------------------------------------------- frontend (built)
 if FRONTEND_DIST.exists():
+    # Module workers require a JavaScript MIME type. Windows can get this mapping from the registry.
+    mimetypes.add_type("text/javascript", ".mjs")
     app.mount("/assets", StaticFiles(directory=FRONTEND_DIST / "assets"), name="assets")
 
     @app.get("/{full_path:path}")
